@@ -603,15 +603,7 @@ export default function ResidentialHvacPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Client Feedback"
-        heading="Our Client Testimonials"
-        reviews={TESTIMONIALS.map((r: any) => ({
-          id: r.id,
-          name: r.author || r.name,
-          location: r.location || 'Verified Customer',
-          service: r.service,
-          rating: r.rating ?? 5,
-          comment: r.quote || r.comment,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ========================================================================= */}
@@ -648,7 +640,7 @@ export default function ResidentialHvacPage() {
             </Link>
 
             <Link
-              href="/queens"
+              href="/service-areas/new-york-city/queens"
               className="flex items-center justify-between p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group shadow-sm"
             >
               <div className="flex items-center gap-3">
@@ -661,7 +653,7 @@ export default function ResidentialHvacPage() {
             </Link>
 
             <Link
-              href="/suffolk-county"
+              href="/service-areas/suffolk-county"
               className="flex items-center justify-between p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group shadow-sm"
             >
               <div className="flex items-center gap-3">

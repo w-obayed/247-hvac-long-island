@@ -1,0 +1,235 @@
+[
+  {
+    "manufacturerId": "bosch",
+    "serviceIds": [
+      "SRV-085",
+      "SRV-045",
+      "SRV-046",
+      "SRV-036",
+      "SRV-038",
+      "SRV-042",
+      "SRV-024",
+      "SRV-054",
+      "SRV-055",
+      "SRV-056",
+      "SRV-029",
+      "SRV-030",
+      "SRV-031",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "fujitsu",
+    "serviceIds": [
+      "SRV-047",
+      "SRV-060",
+      "SRV-048",
+      "SRV-045",
+      "SRV-046",
+      "SRV-086",
+      "SRV-054",
+      "SRV-055",
+      "SRV-056",
+      "SRV-029",
+      "SRV-031",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "daikin",
+    "serviceIds": [
+      "SRV-047",
+      "SRV-060",
+      "SRV-048",
+      "SRV-068",
+      "SRV-045",
+      "SRV-046",
+      "SRV-054",
+      "SRV-055",
+      "SRV-056",
+      "SRV-043",
+      "SRV-064",
+      "SRV-079",
+      "SRV-083"
+    ]
+  },
+  {
+    "manufacturerId": "mitsubishi",
+    "serviceIds": [
+      "SRV-047",
+      "SRV-060",
+      "SRV-048",
+      "SRV-068",
+      "SRV-045",
+      "SRV-046",
+      "SRV-054",
+      "SRV-055",
+      "SRV-056",
+      "SRV-029",
+      "SRV-031",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "carrier",
+    "serviceIds": [
+      "SRV-055",
+      "SRV-054",
+      "SRV-056",
+      "SRV-059",
+      "SRV-043",
+      "SRV-044",
+      "SRV-045",
+      "SRV-064",
+      "SRV-065",
+      "SRV-029",
+      "SRV-030",
+      "SRV-079",
+      "SRV-083"
+    ]
+  },
+  {
+    "manufacturerId": "trane",
+    "serviceIds": [
+      "SRV-055",
+      "SRV-054",
+      "SRV-056",
+      "SRV-043",
+      "SRV-044",
+      "SRV-045",
+      "SRV-064",
+      "SRV-065",
+      "SRV-067",
+      "SRV-029",
+      "SRV-030",
+      "SRV-079",
+      "SRV-083"
+    ]
+  },
+  {
+    "manufacturerId": "amana",
+    "serviceIds": [
+      "SRV-055",
+      "SRV-054",
+      "SRV-056",
+      "SRV-043",
+      "SRV-044",
+      "SRV-045",
+      "SRV-029",
+      "SRV-030",
+      "SRV-031",
+      "SRV-069",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "goodman",
+    "serviceIds": [
+      "SRV-055",
+      "SRV-054",
+      "SRV-056",
+      "SRV-043",
+      "SRV-044",
+      "SRV-045",
+      "SRV-029",
+      "SRV-030",
+      "SRV-031",
+      "SRV-069",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "tcl",
+    "serviceIds": [
+      "SRV-047",
+      "SRV-060",
+      "SRV-054",
+      "SRV-055",
+      "SRV-056",
+      "SRV-045",
+      "SRV-069",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "rheem",
+    "serviceIds": [
+      "SRV-089",
+      "SRV-090",
+      "SRV-091",
+      "SRV-023",
+      "SRV-024",
+      "SRV-025",
+      "SRV-043",
+      "SRV-044",
+      "SRV-045",
+      "SRV-054",
+      "SRV-055",
+      "SRV-056",
+      "SRV-079"
+    ]
+  },
+  {
+    "manufacturerId": "navien",
+    "serviceIds": [
+      "SRV-024",
+      "SRV-023",
+      "SRV-025",
+      "SRV-042",
+      "SRV-036",
+      "SRV-037",
+      "SRV-038",
+      "SRV-049",
+      "SRV-050",
+      "SRV-029",
+      "SRV-031"
+    ]
+  },
+  {
+    "manufacturerId": "weil-mclain",
+    "serviceIds": [
+      "SRV-088",
+      "SRV-036",
+      "SRV-037",
+      "SRV-038",
+      "SRV-039",
+      "SRV-040",
+      "SRV-041",
+      "SRV-049",
+      "SRV-050",
+      "SRV-035",
+      "SRV-029",
+      "SRV-031"
+    ]
+  },
+  {
+    "manufacturerId": "williamson",
+    "serviceIds": [
+      "SRV-036",
+      "SRV-037",
+      "SRV-038",
+      "SRV-039",
+      "SRV-040",
+      "SRV-043",
+      "SRV-044",
+      "SRV-035",
+      "SRV-029",
+      "SRV-030",
+      "SRV-031"
+    ]
+  },
+  {
+    "manufacturerId": "a-o-smith",
+    "serviceIds": [
+      "SRV-092",
+      "SRV-023",
+      "SRV-024",
+      "SRV-025",
+      "SRV-007",
+      "SRV-008",
+      "SRV-009",
+      "SRV-010",
+      "SRV-013"
+    ]
+  }
+]

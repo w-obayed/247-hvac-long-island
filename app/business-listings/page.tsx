@@ -260,14 +260,22 @@ export default function BusinessListingsPage() {
                 >
                   <div>
                     <div className="flex items-start justify-between gap-3 mb-3">
-                      <div className="w-10 h-10 rounded-xl bg-[#EAF4FF] text-[#003399] flex items-center justify-center flex-shrink-0 font-heading font-black text-sm">
+                      <div
+                        className={`w-28 h-12 rounded-xl flex items-center justify-center flex-shrink-0 p-2 ${
+                          listing.logo
+                            ? 'bg-white border border-slate-200/80'
+                            : 'bg-[#EAF4FF] border border-[#006BFF]/15 text-[#003399]'
+                        }`}
+                      >
                         {listing.logo ? (
-                          <div className="relative w-7 h-7">
+                          <div className="relative w-full h-full flex items-center justify-center">
                             <Image
                               src={listing.logo}
                               alt={`${listing.platformName} logo`}
                               fill
+                              sizes="112px"
                               className="object-contain object-center"
+                              unoptimized={listing.logo.endsWith('.svg')}
                             />
                           </div>
                         ) : (

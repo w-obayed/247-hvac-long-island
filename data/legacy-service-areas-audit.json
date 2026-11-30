@@ -1,0 +1,422 @@
+[
+  {
+    "slug": "arverne",
+    "legacyUrl": "/service-areas/arverne",
+    "targetUrl": "/service-areas/new-york-city/queens/arverne",
+    "matchedRouteId": "LOC-0385",
+    "seoTitle": "Arverne HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Arverne, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "baldwin",
+    "legacyUrl": "/service-areas/baldwin",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/baldwin",
+    "matchedRouteId": "LOC-0023",
+    "seoTitle": "Baldwin HVAC Services | Heating & AC Repair in Baldwin, NY",
+    "metaDescription": "We are the top HVAC contractors in Baldwin and provide our 24/7 emergency service. Outstanding fast and reliable heating, air conditioning, and boiler repairs in Baldwin, NY.",
+    "h1Snippet": "Baldwin",
+    "redirectRequired": true
+  },
+  {
+    "slug": "bronx",
+    "legacyUrl": "/service-areas/bronx",
+    "targetUrl": "/service-areas/new-york-city/the-bronx",
+    "matchedRouteId": "LOC-0007",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": "If one room feels warm while another stays cold, your system may be dealing with airflow restrictions, duct issues, thermostat problems, or equipment that is not balanced correctly.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "brooklyn",
+    "legacyUrl": "/service-areas/brooklyn",
+    "targetUrl": "/service-areas/new-york-city/brooklyn",
+    "matchedRouteId": "LOC-0006",
+    "seoTitle": "Brooklyn HVAC Repair, Installation & 24/7 Service | 247 HVAC",
+    "metaDescription": "Trusted 24/7 residential and commercial HVAC repair, AC installation, furnace, boiler, and mini-split services across Central, Eastern, Northern, Northwestern, South, Southern, and Southwestern Brooklyn.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "cambria-heights",
+    "legacyUrl": "/service-areas/cambria-heights",
+    "targetUrl": "/service-areas/new-york-city/queens/cambria-heights",
+    "matchedRouteId": "LOC-0397",
+    "seoTitle": "Cambria Heights HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Cambria Heights, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "cedarhurst",
+    "legacyUrl": "/service-areas/cedarhurst",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/cedarhurst",
+    "matchedRouteId": "LOC-0030",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "east-meadow",
+    "legacyUrl": "/service-areas/east-meadow",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/east-meadow",
+    "matchedRouteId": "LOC-0033",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "east-rockaway",
+    "legacyUrl": "/service-areas/east-rockaway",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/east-rockaway",
+    "matchedRouteId": "LOC-0034",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "elmont",
+    "legacyUrl": "/service-areas/elmont",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/elmont",
+    "matchedRouteId": "LOC-0035",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "far-rockaway",
+    "legacyUrl": "/service-areas/far-rockaway",
+    "targetUrl": "/service-areas/new-york-city/queens/far-rockaway",
+    "matchedRouteId": "LOC-0405",
+    "seoTitle": "Far Rockaway HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Far Rockaway, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "farmingdale",
+    "legacyUrl": "/service-areas/farmingdale",
+    "targetUrl": "/service-areas/nassau-county/town-of-oyster-bay/farmingdale",
+    "matchedRouteId": "LOC-0130",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "floral-park",
+    "legacyUrl": "/service-areas/floral-park",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/floral-park",
+    "matchedRouteId": "LOC-0036",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "franklin-square",
+    "legacyUrl": "/service-areas/franklin-square",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/franklin-square",
+    "matchedRouteId": "LOC-0037",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "freeport",
+    "legacyUrl": "/service-areas/freeport",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/freeport",
+    "matchedRouteId": "LOC-0038",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "garden-city",
+    "legacyUrl": "/service-areas/garden-city",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/garden-city",
+    "matchedRouteId": "LOC-0039",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "hempstead",
+    "legacyUrl": "/service-areas/hempstead",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/hempstead",
+    "matchedRouteId": "LOC-0042",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "hewlett",
+    "legacyUrl": "/service-areas/hewlett",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/hewlett",
+    "matchedRouteId": "LOC-0043",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "hewlett-harbor",
+    "legacyUrl": "/service-areas/hewlett-harbor",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/hewlett-harbor",
+    "matchedRouteId": "LOC-0045",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "howard-beach",
+    "legacyUrl": "/service-areas/howard-beach",
+    "targetUrl": "/service-areas/new-york-city/queens/howard-beach",
+    "matchedRouteId": "LOC-0416",
+    "seoTitle": "Howard Beach HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Howard Beach, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "inwood",
+    "legacyUrl": "/service-areas/inwood",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/inwood",
+    "matchedRouteId": "LOC-0047",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "laurelton",
+    "legacyUrl": "/service-areas/laurelton",
+    "targetUrl": "/service-areas/new-york-city/queens/laurelton",
+    "matchedRouteId": "LOC-0424",
+    "seoTitle": "Laurelton HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Laurelton, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "lawrence",
+    "legacyUrl": "/service-areas/lawrence",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/lawrence",
+    "matchedRouteId": "LOC-0050",
+    "seoTitle": "AC Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "long-beach",
+    "legacyUrl": "/service-areas/long-beach",
+    "targetUrl": "/service-areas/nassau-county/independent-cities/long-beach",
+    "matchedRouteId": "LOC-0154",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "lynbrook",
+    "legacyUrl": "/service-areas/lynbrook",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/lynbrook",
+    "matchedRouteId": "LOC-0053",
+    "seoTitle": "Air Conditioner Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "malverne",
+    "legacyUrl": "/service-areas/malverne",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/malverne",
+    "matchedRouteId": "LOC-0054",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "manhattan",
+    "legacyUrl": "/service-areas/manhattan",
+    "targetUrl": "/service-areas/new-york-city/manhattan",
+    "matchedRouteId": "LOC-0004",
+    "seoTitle": "Manhattan HVAC Repair, Installation & 24/7 Service | 247 HVAC",
+    "metaDescription": "Trusted 24/7 residential and commercial HVAC repair, AC installation, furnace, boiler, and mini-split services across Uptown, Midtown, and Downtown Manhattan.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "nassau",
+    "legacyUrl": "/service-areas/nassau",
+    "targetUrl": "/service-areas/nassau-county",
+    "matchedRouteId": "LOC-0001",
+    "seoTitle": null,
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "nassau-county",
+    "legacyUrl": "/service-areas/nassau-county",
+    "targetUrl": "/service-areas/nassau-county",
+    "matchedRouteId": "LOC-0001",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": "Nassau County",
+    "redirectRequired": false
+  },
+  {
+    "slug": "north-new-hyde-park",
+    "legacyUrl": "/service-areas/north-new-hyde-park",
+    "targetUrl": "/service-areas/nassau-county/town-of-north-hempstead/north-new-hyde-park",
+    "matchedRouteId": "LOC-0104",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "north-woodmere",
+    "legacyUrl": "/service-areas/north-woodmere",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/north-woodmere",
+    "matchedRouteId": "LOC-0062",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "oceanside",
+    "legacyUrl": "/service-areas/oceanside",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/oceanside",
+    "matchedRouteId": "LOC-0063",
+    "seoTitle": "AC Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "ozone-park",
+    "legacyUrl": "/service-areas/ozone-park",
+    "targetUrl": "/service-areas/new-york-city/queens/ozone-park",
+    "matchedRouteId": "LOC-0434",
+    "seoTitle": "Ozone Park HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Ozone Park, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "queens",
+    "legacyUrl": "/service-areas/queens",
+    "targetUrl": "/service-areas/new-york-city/queens",
+    "matchedRouteId": "LOC-0005",
+    "seoTitle": null,
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "rockville-centre",
+    "legacyUrl": "/service-areas/rockville-centre",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/rockville-centre",
+    "matchedRouteId": "LOC-0065",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "rosedale",
+    "legacyUrl": "/service-areas/rosedale",
+    "targetUrl": "/service-areas/new-york-city/queens/rosedale",
+    "matchedRouteId": "LOC-0444",
+    "seoTitle": "Rosedale HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Rosedale, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "springfield-gardens",
+    "legacyUrl": "/service-areas/springfield-gardens",
+    "targetUrl": "/service-areas/new-york-city/queens/springfield-gardens",
+    "matchedRouteId": "LOC-0448",
+    "seoTitle": "Springfield Gardens HVAC Services | 24/7 Heating & Cooling Repair | 247 HVAC",
+    "metaDescription": "Top-rated 24/7 emergency HVAC repair, AC installation, furnace service, and boiler repair in Springfield Gardens, Queens NY. Call (516) 717-7515 for fast local dispatch.",
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "suffolk",
+    "legacyUrl": "/service-areas/suffolk",
+    "targetUrl": "/service-areas/suffolk-county",
+    "matchedRouteId": "LOC-0002",
+    "seoTitle": null,
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "suffolk-county",
+    "legacyUrl": "/service-areas/suffolk-county",
+    "targetUrl": "/service-areas/suffolk-county",
+    "matchedRouteId": "LOC-0002",
+    "seoTitle": null,
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": false
+  },
+  {
+    "slug": "valley-stream",
+    "legacyUrl": "/service-areas/valley-stream",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/valley-stream",
+    "matchedRouteId": "LOC-0073",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "wantagh",
+    "legacyUrl": "/service-areas/wantagh",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/wantagh",
+    "matchedRouteId": "LOC-0074",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "west-hempstead",
+    "legacyUrl": "/service-areas/west-hempstead",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/west-hempstead",
+    "matchedRouteId": "LOC-0075",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  },
+  {
+    "slug": "woodmere",
+    "legacyUrl": "/service-areas/woodmere",
+    "targetUrl": "/service-areas/nassau-county/town-of-hempstead/woodmere",
+    "matchedRouteId": "LOC-0076",
+    "seoTitle": "Air Conditioners Installation & Replacement",
+    "metaDescription": null,
+    "h1Snippet": null,
+    "redirectRequired": true
+  }
+]

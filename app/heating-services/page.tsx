@@ -814,13 +814,7 @@ export default function HeatingServicesPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Client Feedback"
-        heading="Our Client Testimonials"
-        reviews={HEATING_TESTIMONIALS.map((t) => ({
-          id: t.id,
-          name: `- ${t.author}`,
-          location: 'Verified Customer',
-          comment: t.quote,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================

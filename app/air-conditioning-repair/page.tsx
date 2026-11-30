@@ -755,13 +755,7 @@ export default function AirConditioningRepairPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Verified Feedback"
-        heading="Our Client Testimonials"
-        reviews={AC_TESTIMONIALS.map((t) => ({
-          id: t.id,
-          name: `— ${t.author}`,
-          location: 'Verified Customer',
-          comment: t.quote,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================

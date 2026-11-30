@@ -9,15 +9,51 @@ interface SliderLogo {
   alt: string;
 }
 
-// 18 manufacturer brand logos in exact sequential order from brand-logo-1 to brand-logo-18
-const MANUFACTURER_LOGOS: SliderLogo[] = Array.from({ length: 18 }, (_, i) => ({
-  id: i + 1,
-  src: `/slider-images/brand-logo-${i + 1}.webp`,
-  alt: `HVAC Manufacturer Partner Brand Logo ${i + 1}`,
-}));
+const CERTIFIED_PARTNER_LOGOS: SliderLogo[] = [
+  {
+    id: 19,
+    src: '/247 havc/logo/logo-1.jpg',
+    alt: 'Bosch Home Comfort PRO',
+  },
+  {
+    id: 20,
+    src: '/247 havc/logo/logo-2.jpg',
+    alt: 'Daikin Comfort PRO',
+  },
+  {
+    id: 21,
+    src: '/247 havc/logo/logo-3.jpg',
+    alt: 'Bosch 2025 Gold Home Comfort PRO',
+  },
+  {
+    id: 22,
+    src: '/247 havc/logo/logo-4.jpg',
+    alt: 'Fujitsu Airstage Contractor Elite Plus',
+  },
+  {
+    id: 23,
+    src: '/247 havc/logo/logo-5.jpg',
+    alt: 'Daikin Design PRO Ductless',
+  },
+  {
+    id: 24,
+    src: '/247 havc/logo/logo-6.jpg',
+    alt: 'Daikin Design PRO VRV',
+  },
+];
+
+// Unified top-bar carousel: 18 manufacturer brand logos + 6 certified partner logos (24 total)
+const MANUFACTURER_LOGOS: SliderLogo[] = [
+  ...Array.from({ length: 18 }, (_, i) => ({
+    id: i + 1,
+    src: `/slider-images/brand-logo-${i + 1}.webp`,
+    alt: `HVAC Manufacturer Partner Brand Logo ${i + 1}`,
+  })),
+  ...CERTIFIED_PARTNER_LOGOS,
+];
 
 export default function ManufacturerStrip() {
-  // Duplicate the 18 logos to create a seamless infinite continuous marquee loop
+  // Duplicate the 24 logos to create a seamless infinite continuous marquee loop
   const duplicatedLogos = [...MANUFACTURER_LOGOS, ...MANUFACTURER_LOGOS];
 
   return (

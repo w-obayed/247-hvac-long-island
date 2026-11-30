@@ -45,3 +45,25 @@ ehthumbs.db
 *.swo
 *~
 config.bat
+
+# Next.js build output
+.next/
+
+# Dependencies
+node_modules/
+
+# Temporary files
+.tmp/
+
+# Local environment variables
+.env.local
+.env.*.local
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Local project documentation
+PROJECT_ANALYTICS_REPORT.md
+
+# Local migration spreadsheet
+HVAC_Website_Migration*

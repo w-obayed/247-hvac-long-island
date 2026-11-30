@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Inter, Roboto_Condensed } from 'next/font/google';
 import './globals.css';
 
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     siteName: '247 HVAC of Long Island',
     images: [
       {
-        url: '/images/logo.png',
+        url: '/logo.png',
         width: 1024,
         height: 682,
         alt: '247 HVAC of Long Island Official Logo',
@@ -71,8 +72,8 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'HVACBusiness',
     name: '247 HVAC of Long Island',
-    image: 'https://www.247hvaclongisland.com/images/hero-hvac.jpg',
-    logo: 'https://www.247hvaclongisland.com/images/logo.png',
+    image: 'https://www.247hvaclongisland.com/image-website/ac-installation.jpg',
+    logo: 'https://www.247hvaclongisland.com/logo.png',
     telephone: '+1-516-717-7515',
     email: 'info@247hvaclongisland.com',
     address: {
@@ -122,6 +123,11 @@ export default function RootLayout({
       </head>
       <body className="antialiased min-h-screen flex flex-col bg-white text-slate-800 font-body">
         {children}
+        <Script
+          id="elfsight-platform"
+          src="https://elfsightcdn.com/platform.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

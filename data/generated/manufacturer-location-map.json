@@ -1,0 +1,72 @@
+[
+  {
+    "manufacturerId": "bosch",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0005", "LOC-0006", "LOC-0004"]
+  },
+  {
+    "manufacturerId": "fujitsu",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0005", "LOC-0006", "LOC-0004"]
+  },
+  {
+    "manufacturerId": "daikin",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0005", "LOC-0006", "LOC-0004"]
+  },
+  {
+    "manufacturerId": "mitsubishi",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0011", "LOC-0013", "LOC-0005", "LOC-0006", "LOC-0004"]
+  },
+  {
+    "manufacturerId": "carrier",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0012", "LOC-0015", "LOC-0005", "LOC-0006"]
+  },
+  {
+    "manufacturerId": "trane",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0011", "LOC-0013", "LOC-0016", "LOC-0005", "LOC-0004"]
+  },
+  {
+    "manufacturerId": "amana",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0012", "LOC-0014", "LOC-0005", "LOC-0006"]
+  },
+  {
+    "manufacturerId": "goodman",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0011", "LOC-0012", "LOC-0015", "LOC-0005", "LOC-0006"]
+  },
+  {
+    "manufacturerId": "tcl",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0005", "LOC-0006", "LOC-0007", "LOC-0008"]
+  },
+  {
+    "manufacturerId": "rheem",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0013", "LOC-0005", "LOC-0006"]
+  },
+  {
+    "manufacturerId": "navien",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0005", "LOC-0006", "LOC-0004"]
+  },
+  {
+    "manufacturerId": "weil-mclain",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0013", "LOC-0005", "LOC-0006"]
+  },
+  {
+    "manufacturerId": "williamson",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0011", "LOC-0012", "LOC-0015", "LOC-0005", "LOC-0006"]
+  },
+  {
+    "manufacturerId": "a-o-smith",
+    "regionRouteIds": ["LOC-0001", "LOC-0002", "LOC-0003"],
+    "featuredLocationRouteIds": ["LOC-0009", "LOC-0010", "LOC-0011", "LOC-0005", "LOC-0006", "LOC-0004"]
+  }
+]

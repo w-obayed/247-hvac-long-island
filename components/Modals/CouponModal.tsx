@@ -121,7 +121,7 @@ export default function CouponModal({
         {/* 1. Company Logo at the Top */}
         <div className="flex justify-center mb-3">
           <Image
-            src="/images/logo.png"
+            src="/logo.png"
             alt="247 HVAC of Long Island"
             width={180}
             height={60}

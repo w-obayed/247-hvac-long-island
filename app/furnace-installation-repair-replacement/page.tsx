@@ -710,15 +710,7 @@ export default function FurnaceInstallationRepairReplacementPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Verified Customer Feedback"
-        heading="Our Client Testimonials"
-        reviews={FURNACE_TESTIMONIALS.map((r: any) => ({
-          id: r.id,
-          name: r.author || r.name,
-          location: r.location || 'Verified Customer',
-          service: r.service,
-          rating: r.rating ?? 5,
-          comment: r.quote || r.comment,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================

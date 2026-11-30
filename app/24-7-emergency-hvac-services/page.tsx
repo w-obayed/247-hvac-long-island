@@ -31,6 +31,7 @@ import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
 import TestimonialsSection from '@/components/TestimonialsSection';
+import AllLocationsDirectory from '@/components/service-areas/AllLocationsDirectory';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
 
@@ -44,8 +45,12 @@ import ServiceAreaModal from '@/components/Modals/ServiceAreaModal';
 
 import { HVAC_SERVICES, ServiceItem } from '@/components/ServicesSection';
 import { SERVICE_AREAS, ServiceAreaItem } from '@/components/ServiceAreasSection';
-import { NassauSeal, QueensSeal, SuffolkSeal } from '@/components/CountyEmblems';
+import { getAllManufacturers } from '@/lib/manufacturers';
 import { PHONE_NUMBER, PHONE_TEL, BUSINESS_LOCATION } from '@/lib/utils';
+
+const MANUFACTURER_PATH_BY_NAME = new Map(
+  getAllManufacturers().map((m) => [m.name.toLowerCase(), m.canonicalPath])
+);
 
 const EMERGENCY_BRANDS = [
   { name: 'Mitsubishi', image: '/image-website/Mitsubisi_gajjhf.png' },
@@ -319,18 +324,66 @@ export default function EmergencyHvacServicesPage() {
          ============================================================== */}
       <section className="py-16 sm:py-20 bg-slate-50 border-t border-b border-slate-200">
         <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
-            <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
-              Immediate Response
-            </span>
-            {/* Exact Heading */}
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight mb-4 font-heading">
-              Trust Us With 24-7 EMERGENCY HVAC SERVICES
-            </h2>
-            {/* Exact Description */}
-            <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed">
-              While some repairs can wait, heating and cooling equipment are vital for day-to-day activities, and a malfunction can cause major inconveniences and major problems if left untended. We have technicians available for HVAC emergencies that occur whenever you least expect them. Our goal is to make sure you experience minimal disruption.
-            </p>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-12 sm:mb-16">
+            <div className="lg:col-span-7">
+              <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
+                Immediate Response
+              </span>
+              {/* Exact Heading */}
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight mb-4 font-heading">
+                Trust Us With 24-7 EMERGENCY HVAC SERVICES
+              </h2>
+              {/* Exact Description */}
+              <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed mb-6">
+                While some repairs can wait, heating and cooling equipment are vital for day-to-day activities, and a malfunction can cause major inconveniences and major problems if left untended. We have technicians available for HVAC emergencies that occur whenever you least expect them. Our goal is to make sure you experience minimal disruption.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 font-heading">
+                <Link
+                  href="/heating-service/heating-repair"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-royal text-xs font-bold text-navy hover:text-royal transition-colors shadow-xs"
+                >
+                  <span>Emergency Heating Repair</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  href="/cooling-service/ac-repair"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-royal text-xs font-bold text-navy hover:text-royal transition-colors shadow-xs"
+                >
+                  <span>Emergency AC Repair</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  href="/plumbing-service/plumbing-repair"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-royal text-xs font-bold text-navy hover:text-royal transition-colors shadow-xs"
+                >
+                  <span>Emergency Plumbing Repair</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="relative rounded-3xl overflow-hidden shadow-lg border border-slate-200 bg-white">
+                <div className="relative h-64 sm:h-80 w-full">
+                  <Image
+                    src="/247 havc/car-247-havc/IMG-20261130-WA0004.jpg"
+                    alt="247 HVAC of Long Island emergency service dispatch vehicle ready for 24/7 heating and cooling repairs"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 42vw"
+                  />
+                </div>
+                <div className="px-5 py-3.5 bg-white border-t border-slate-100 flex items-center justify-between gap-3">
+                  <span className="text-xs font-extrabold text-navy font-heading">
+                    24/7 Mobile Dispatch Fleet
+                  </span>
+                  <span className="text-xs font-bold text-brightRed font-heading">
+                    Long Island &amp; NYC
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Exact Highlights Grid */}
@@ -463,85 +516,13 @@ export default function EmergencyHvacServicesPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Client Feedback"
-        heading="Our Client Testimonials"
-        reviews={EMERGENCY_TESTIMONIALS.map((r: any) => ({
-          id: r.id,
-          name: r.author || r.name,
-          location: r.location || 'Verified Customer',
-          service: r.service,
-          rating: r.rating ?? 5,
-          comment: r.quote || r.comment,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================
-          5. SERVICE AREAS SECTION
+          5. SERVICE AREAS SECTION (All Canonical Locations)
          ============================================================== */}
-      <section className="py-16 sm:py-20 bg-white border-b border-slate-200">
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center mb-10">
-            <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
-              Local Service Coverage
-            </span>
-            {/* Exact Heading */}
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight mb-4 font-heading">
-              Long Island Areas We Do 24-7 EMERGENCY HVAC SERVICES
-            </h2>
-          </div>
-
-          {/* Exact Links: Nassau, Queens, Suffolk */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto mb-10 font-heading">
-            <Link
-              href="/service-areas/nassau-county"
-              className="flex items-center justify-between p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group"
-            >
-              <div className="flex items-center gap-3">
-                <NassauSeal className="w-8 h-8 flex-shrink-0" />
-                <span className="font-bold text-navy group-hover:text-royal transition-colors text-base">
-                  Nassau Areas »
-                </span>
-              </div>
-              <ChevronRight className="w-5 h-5 text-slate-400 group-hover:text-royal transition-colors" />
-            </Link>
-
-            <Link
-              href="/service-areas#queens"
-              className="flex items-center justify-between p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group"
-            >
-              <div className="flex items-center gap-3">
-                <QueensSeal className="w-8 h-8 flex-shrink-0" />
-                <span className="font-bold text-navy group-hover:text-royal transition-colors text-base">
-                  Queens Areas »
-                </span>
-              </div>
-              <ChevronRight className="w-5 h-5 text-slate-400 group-hover:text-royal transition-colors" />
-            </Link>
-
-            <Link
-              href="/service-areas#suffolk"
-              className="flex items-center justify-between p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group"
-            >
-              <div className="flex items-center gap-3">
-                <SuffolkSeal className="w-8 h-8 flex-shrink-0" />
-                <span className="font-bold text-navy group-hover:text-royal transition-colors text-base">
-                  Suffolk Areas »
-                </span>
-              </div>
-              <ChevronRight className="w-5 h-5 text-slate-400 group-hover:text-royal transition-colors" />
-            </Link>
-          </div>
-
-          <div className="text-center">
-            <Link
-              href="/service-areas"
-              className="inline-flex items-center gap-2 text-sm font-bold text-royal hover:text-royal-hover uppercase tracking-wider font-heading"
-            >
-              <span>Explore All Towns & Neighborhoods Across Long Island</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      <AllLocationsDirectory />
 
       {/* ==============================================================
           6. BRANDS SECTION
@@ -563,28 +544,34 @@ export default function EmergencyHvacServicesPage() {
 
           {/* Brands Grid (Reusing existing design from other service pages) */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-5xl mx-auto">
-            {EMERGENCY_BRANDS.map((brand) => (
-              <div
-                key={brand.name}
-                className="bg-white rounded-xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md flex items-center justify-center h-24 sm:h-28 transition-all group"
-              >
-                {brand.image ? (
-                  <div className="relative w-full h-12 sm:h-14">
-                    <Image
-                      src={brand.image}
-                      alt={`${brand.name} Emergency HVAC Service`}
-                      fill
-                      className="object-contain object-center transition-all duration-300"
-                      sizes="(max-width: 640px) 50vw, 25vw"
-                    />
-                  </div>
-                ) : (
-                  <span className="text-lg sm:text-xl font-black text-slate-700 group-hover:text-navy transition-colors font-heading tracking-wide">
-                    {brand.name}
-                  </span>
-                )}
-              </div>
-            ))}
+            {EMERGENCY_BRANDS.map((brand) => {
+              const href =
+                MANUFACTURER_PATH_BY_NAME.get(brand.name.toLowerCase()) || '/manufacturers';
+              return (
+                <Link
+                  key={brand.name}
+                  href={href}
+                  aria-label={`${brand.name} HVAC Equipment & Service`}
+                  className="bg-white rounded-xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-royal/40 flex items-center justify-center h-24 sm:h-28 transition-all group"
+                >
+                  {brand.image ? (
+                    <div className="relative w-full h-12 sm:h-14">
+                      <Image
+                        src={brand.image}
+                        alt={`${brand.name} Emergency HVAC Service`}
+                        fill
+                        className="object-contain object-center transition-all duration-300"
+                        sizes="(max-width: 640px) 50vw, 25vw"
+                      />
+                    </div>
+                  ) : (
+                    <span className="text-lg sm:text-xl font-black text-slate-700 group-hover:text-navy transition-colors font-heading tracking-wide">
+                      {brand.name}
+                    </span>
+                  )}
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>

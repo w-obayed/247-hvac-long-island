@@ -810,30 +810,7 @@ export default function BoilerInstallationRepairPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Verified Customer Feedback"
-        heading="Our Client Testimonials"
-        reviews={[
-          {
-            id: '1',
-            name: '— md jahid',
-            location: 'Verified Customer',
-            comment:
-              'Moved into a new house that needed the HVAC system updated. Great team! Clean, efficient, came with everything they needed and left the work area clean!',
-          },
-          {
-            id: '2',
-            name: '— Dale Hall',
-            location: 'Verified Customer',
-            comment:
-              'Highly professional, friendly and affordable service. I had a cooling & heating system installed at my art school a couple of weeks ago and I am so pleased to have... read more',
-          },
-          {
-            id: '3',
-            name: '— K Red',
-            location: 'Verified Customer',
-            comment:
-              'Ridiculously great service! Really unparalleled. Our central air conditioner broke in the hottest week of July 2021. I googled "24 hour a/c repair service" and came up with this company---called... read more',
-          },
-        ]}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================

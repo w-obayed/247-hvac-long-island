@@ -22,7 +22,7 @@ export default function BrandLogo({
   return (
     <div className={`inline-flex items-center select-none ${className}`}>
       <Image
-        src="/images/logo.png"
+        src="/logo.png"
         alt="247 HVAC of Long Island"
         width={1024}
         height={682}

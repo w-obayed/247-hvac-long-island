@@ -230,12 +230,12 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
                 </Link>
               </li>
               <li>
-                <Link href="/queens" className="hover:text-electric transition-colors">
+                <Link href="/service-areas/new-york-city/queens" className="hover:text-electric transition-colors">
                   Queens (8 Towns)
                 </Link>
               </li>
               <li>
-                <Link href="/suffolk-county" className="hover:text-electric transition-colors">
+                <Link href="/service-areas/suffolk-county" className="hover:text-electric transition-colors">
                   Suffolk County, NY
                 </Link>
               </li>

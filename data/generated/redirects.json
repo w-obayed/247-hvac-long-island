@@ -1,0 +1,464 @@
+[
+  {
+    "source": "/residential-hvac",
+    "destination": "/residential-service",
+    "permanent": true,
+    "reason": "AUD-002: Consolidate & 301"
+  },
+  {
+    "source": "/services/residential",
+    "destination": "/residential-service",
+    "permanent": true,
+    "reason": "AUD-002: Consolidate & 301"
+  },
+  {
+    "source": "/commercial-hvac",
+    "destination": "/commercial-service",
+    "permanent": true,
+    "reason": "AUD-003: Consolidate & 301"
+  },
+  {
+    "source": "/services/commercial",
+    "destination": "/commercial-service",
+    "permanent": true,
+    "reason": "AUD-003: Consolidate & 301"
+  },
+  {
+    "source": "/ac-repair",
+    "destination": "/cooling-service/ac-repair",
+    "permanent": true,
+    "reason": "AUD-004: Consolidate & 301"
+  },
+  {
+    "source": "/heating-repair",
+    "destination": "/heating-service/heating-repair",
+    "permanent": true,
+    "reason": "AUD-005: Consolidate & 301"
+  },
+  {
+    "source": "/furnace-boiler-repair",
+    "destination": "/heating-service/heating-repair",
+    "permanent": true,
+    "reason": "AUD-005: Consolidate & 301"
+  },
+  {
+    "source": "/nassau-county-hvac",
+    "destination": "/service-areas/nassau-county",
+    "permanent": true,
+    "reason": "AUD-006: Map to New Hub & 301"
+  },
+  {
+    "source": "/locations/nassau",
+    "destination": "/service-areas/nassau-county",
+    "permanent": true,
+    "reason": "AUD-006: Map to New Hub & 301"
+  },
+  {
+    "source": "/about",
+    "destination": "/about-us",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/contact-us",
+    "destination": "/contact",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/emergency-hvac-services",
+    "destination": "/24-7-emergency-hvac-services",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/air-conditioner-installation-replacement",
+    "destination": "/air-conditioners-installation-replacement",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/air-conditioners-repair-maintenance",
+    "destination": "/air-conditioning-repair",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/air-duct-cleaning",
+    "destination": "/air-duct-and-ventilation-cleaning-service",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/furnace-installation-repair",
+    "destination": "/furnace-installation-repair-replacement",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/mini-splits",
+    "destination": "/mini-splits-ductless-heat-pumps-air-conditioners",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/water-heater-installation-repair",
+    "destination": "/water-heater-installation-repair-replacement",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical"
+  },
+  {
+    "source": "/suffolk",
+    "destination": "/service-areas/suffolk-county",
+    "permanent": true,
+    "reason": "Legacy alias -> canonical Suffolk hub"
+  },
+  {
+    "source": "/queens",
+    "destination": "/service-areas/new-york-city/queens",
+    "permanent": true,
+    "reason": "Legacy root location -> canonical Queens hub"
+  },
+  {
+    "source": "/suffolk-county",
+    "destination": "/service-areas/suffolk-county",
+    "permanent": true,
+    "reason": "Legacy root location -> canonical Suffolk hub"
+  },
+  {
+    "source": "/service-areas/arverne",
+    "destination": "/service-areas/new-york-city/queens/arverne",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (arverne)"
+  },
+  {
+    "source": "/service-areas/baldwin",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/baldwin",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (baldwin)"
+  },
+  {
+    "source": "/service-areas/bronx",
+    "destination": "/service-areas/new-york-city/the-bronx",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (bronx)"
+  },
+  {
+    "source": "/service-areas/brooklyn",
+    "destination": "/service-areas/new-york-city/brooklyn",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (brooklyn)"
+  },
+  {
+    "source": "/service-areas/cambria-heights",
+    "destination": "/service-areas/new-york-city/queens/cambria-heights",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (cambria-heights)"
+  },
+  {
+    "source": "/service-areas/cedarhurst",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/cedarhurst",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (cedarhurst)"
+  },
+  {
+    "source": "/service-areas/east-meadow",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/east-meadow",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (east-meadow)"
+  },
+  {
+    "source": "/service-areas/east-rockaway",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/east-rockaway",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (east-rockaway)"
+  },
+  {
+    "source": "/service-areas/elmont",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/elmont",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (elmont)"
+  },
+  {
+    "source": "/service-areas/far-rockaway",
+    "destination": "/service-areas/new-york-city/queens/far-rockaway",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (far-rockaway)"
+  },
+  {
+    "source": "/service-areas/farmingdale",
+    "destination": "/service-areas/nassau-county/town-of-oyster-bay/farmingdale",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (farmingdale)"
+  },
+  {
+    "source": "/service-areas/floral-park",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/floral-park",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (floral-park)"
+  },
+  {
+    "source": "/service-areas/franklin-square",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/franklin-square",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (franklin-square)"
+  },
+  {
+    "source": "/service-areas/freeport",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/freeport",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (freeport)"
+  },
+  {
+    "source": "/service-areas/garden-city",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/garden-city",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (garden-city)"
+  },
+  {
+    "source": "/service-areas/hempstead",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/hempstead",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (hempstead)"
+  },
+  {
+    "source": "/service-areas/hewlett",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/hewlett",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (hewlett)"
+  },
+  {
+    "source": "/service-areas/hewlett-harbor",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/hewlett-harbor",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (hewlett-harbor)"
+  },
+  {
+    "source": "/service-areas/howard-beach",
+    "destination": "/service-areas/new-york-city/queens/howard-beach",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (howard-beach)"
+  },
+  {
+    "source": "/service-areas/inwood",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/inwood",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (inwood)"
+  },
+  {
+    "source": "/service-areas/laurelton",
+    "destination": "/service-areas/new-york-city/queens/laurelton",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (laurelton)"
+  },
+  {
+    "source": "/service-areas/lawrence",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/lawrence",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (lawrence)"
+  },
+  {
+    "source": "/service-areas/long-beach",
+    "destination": "/service-areas/nassau-county/independent-cities/long-beach",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (long-beach)"
+  },
+  {
+    "source": "/service-areas/lynbrook",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/lynbrook",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (lynbrook)"
+  },
+  {
+    "source": "/service-areas/malverne",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/malverne",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (malverne)"
+  },
+  {
+    "source": "/service-areas/manhattan",
+    "destination": "/service-areas/new-york-city/manhattan",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (manhattan)"
+  },
+  {
+    "source": "/service-areas/nassau",
+    "destination": "/service-areas/nassau-county",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (nassau)"
+  },
+  {
+    "source": "/service-areas/north-new-hyde-park",
+    "destination": "/service-areas/nassau-county/town-of-north-hempstead/north-new-hyde-park",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (north-new-hyde-park)"
+  },
+  {
+    "source": "/service-areas/north-woodmere",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/north-woodmere",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (north-woodmere)"
+  },
+  {
+    "source": "/service-areas/oceanside",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/oceanside",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (oceanside)"
+  },
+  {
+    "source": "/service-areas/ozone-park",
+    "destination": "/service-areas/new-york-city/queens/ozone-park",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (ozone-park)"
+  },
+  {
+    "source": "/service-areas/queens",
+    "destination": "/service-areas/new-york-city/queens",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (queens)"
+  },
+  {
+    "source": "/service-areas/rockville-centre",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/rockville-centre",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (rockville-centre)"
+  },
+  {
+    "source": "/service-areas/rosedale",
+    "destination": "/service-areas/new-york-city/queens/rosedale",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (rosedale)"
+  },
+  {
+    "source": "/service-areas/springfield-gardens",
+    "destination": "/service-areas/new-york-city/queens/springfield-gardens",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (springfield-gardens)"
+  },
+  {
+    "source": "/service-areas/suffolk",
+    "destination": "/service-areas/suffolk-county",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (suffolk)"
+  },
+  {
+    "source": "/service-areas/valley-stream",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/valley-stream",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (valley-stream)"
+  },
+  {
+    "source": "/service-areas/wantagh",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/wantagh",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (wantagh)"
+  },
+  {
+    "source": "/service-areas/west-hempstead",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/west-hempstead",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (west-hempstead)"
+  },
+  {
+    "source": "/service-areas/woodmere",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/woodmere",
+    "permanent": true,
+    "reason": "Legacy static service-area migration (woodmere)"
+  },
+  {
+    "source": "/arverne",
+    "destination": "/service-areas/new-york-city/queens/arverne",
+    "permanent": true,
+    "reason": "Legacy root location alias (arverne)"
+  },
+  {
+    "source": "/bronx",
+    "destination": "/service-areas/new-york-city/the-bronx",
+    "permanent": true,
+    "reason": "Legacy root location alias (bronx)"
+  },
+  {
+    "source": "/cambria-heights",
+    "destination": "/service-areas/new-york-city/queens/cambria-heights",
+    "permanent": true,
+    "reason": "Legacy root location alias (cambria-heights)"
+  },
+  {
+    "source": "/far-rockaway",
+    "destination": "/service-areas/new-york-city/queens/far-rockaway",
+    "permanent": true,
+    "reason": "Legacy root location alias (far-rockaway)"
+  },
+  {
+    "source": "/howard-beach",
+    "destination": "/service-areas/new-york-city/queens/howard-beach",
+    "permanent": true,
+    "reason": "Legacy root location alias (howard-beach)"
+  },
+  {
+    "source": "/laurelton",
+    "destination": "/service-areas/new-york-city/queens/laurelton",
+    "permanent": true,
+    "reason": "Legacy root location alias (laurelton)"
+  },
+  {
+    "source": "/nassau-county",
+    "destination": "/service-areas/nassau-county",
+    "permanent": true,
+    "reason": "Legacy root location alias (nassau-county)"
+  },
+  {
+    "source": "/nassau",
+    "destination": "/service-areas/nassau-county",
+    "permanent": true,
+    "reason": "Legacy root location alias (nassau)"
+  },
+  {
+    "source": "/oceanside",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/oceanside",
+    "permanent": true,
+    "reason": "Legacy root location alias (oceanside)"
+  },
+  {
+    "source": "/ozone-park",
+    "destination": "/service-areas/new-york-city/queens/ozone-park",
+    "permanent": true,
+    "reason": "Legacy root location alias (ozone-park)"
+  },
+  {
+    "source": "/rockville-centre",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/rockville-centre",
+    "permanent": true,
+    "reason": "Legacy root location alias (rockville-centre)"
+  },
+  {
+    "source": "/rosedale",
+    "destination": "/service-areas/new-york-city/queens/rosedale",
+    "permanent": true,
+    "reason": "Legacy root location alias (rosedale)"
+  },
+  {
+    "source": "/springfield-gardens",
+    "destination": "/service-areas/new-york-city/queens/springfield-gardens",
+    "permanent": true,
+    "reason": "Legacy root location alias (springfield-gardens)"
+  },
+  {
+    "source": "/valley-stream",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/valley-stream",
+    "permanent": true,
+    "reason": "Legacy root location alias (valley-stream)"
+  },
+  {
+    "source": "/wantagh",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/wantagh",
+    "permanent": true,
+    "reason": "Legacy root location alias (wantagh)"
+  },
+  {
+    "source": "/west-hempstead",
+    "destination": "/service-areas/nassau-county/town-of-hempstead/west-hempstead",
+    "permanent": true,
+    "reason": "Legacy root location alias (west-hempstead)"
+  }
+]

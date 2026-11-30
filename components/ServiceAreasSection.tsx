@@ -105,16 +105,16 @@ export default function ServiceAreasSection({ onSelectArea }: ServiceAreasSectio
                 <Link href="/service-areas/nassau-county" className="inline-flex items-center gap-1 text-xs font-bold text-brightYellow hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
                   Nassau Areas &raquo;
                 </Link>
-                <Link href="/queens" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
+                <Link href="/service-areas/new-york-city/queens" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
                   Queens Areas &raquo;
                 </Link>
-                <Link href="/suffolk-county" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
+                <Link href="/service-areas/suffolk-county" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
                   Suffolk Areas &raquo;
                 </Link>
-                <Link href="/service-areas/brooklyn" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
+                <Link href="/service-areas/new-york-city/brooklyn" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
                   Brooklyn Areas &raquo;
                 </Link>
-                <Link href="/service-areas/manhattan" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
+                <Link href="/service-areas/new-york-city/manhattan" className="inline-flex items-center gap-1 text-xs font-bold text-electric hover:underline bg-white/10 hover:bg-white/20 px-2.5 py-1 rounded-md transition-colors">
                   Manhattan Areas &raquo;
                 </Link>
               </div>
@@ -317,10 +317,10 @@ export default function ServiceAreasSection({ onSelectArea }: ServiceAreasSectio
                     area.id === 'suffolk'
                       ? '/service-areas/suffolk-county'
                       : area.id === 'queens'
-                      ? '/service-areas/queens'
+                      ? '/service-areas/new-york-city/queens'
                       : area.id === 'brooklyn'
-                      ? '/service-areas/brooklyn'
-                      : '/service-areas/manhattan'
+                      ? '/service-areas/new-york-city/brooklyn'
+                      : '/service-areas/new-york-city/manhattan'
                   }
                   className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-navy hover:bg-royal text-white text-sm sm:text-sm font-bold transition-all shadow-sm font-heading uppercase tracking-wider min-h-[44px]"
                 >

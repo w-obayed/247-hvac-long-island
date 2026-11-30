@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { PHONE_NUMBER, PHONE_TEL } from '@/lib/utils';
-import { SERVICE_AREAS_CATEGORIES, NASSAU_COUNTY_LOCATIONS, QUEENS_LOCATIONS } from '@/data/serviceAreasData';
+import { getNavbarPillars, getNavbarServiceAreas } from '@/lib/routing';
 
 interface NavbarProps {
   onSelectService?: (serviceName: string) => void;
@@ -33,38 +33,24 @@ export default function Navbar({
 
   const isAboutActive = pathname === '/about-us' || pathname === '/about';
 
-  const isResidentialActive = pathname === '/residential' || pathname === '/residential-hvac';
-
-  const isCommercialActive = pathname === '/commercial' || pathname === '/commercial-hvac';
-
   const isContactActive = pathname === '/contact' || pathname === '/contact-us';
 
-  const isHeatingActive =
-    pathname === '/heating-services' ||
-    pathname.startsWith('/furnace-installation-repair') ||
-    pathname.startsWith('/boiler-installation-repair') ||
-    pathname.startsWith('/water-heater-installation-repair');
-
-  const isCoolingActive =
-    pathname === '/cooling-services' ||
-    pathname.startsWith('/air-conditioner') ||
-    pathname.startsWith('/air-conditioning') ||
-    pathname.startsWith('/mini-splits');
+  const NAVBAR_PILLARS = getNavbarPillars();
+  const NAVBAR_REGIONS = getNavbarServiceAreas();
 
   const isAreasActive =
-    pathname === '/service-areas' ||
-    pathname.startsWith('/service-areas/') ||
-    pathname === '/queens' ||
-    pathname === '/nassau-county' ||
-    pathname === '/nassau' ||
-    pathname === '/suffolk-county' ||
-    pathname === '/suffolk';
+    pathname === '/service-areas' || pathname.startsWith('/service-areas/');
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
+  const [activeAreaRegion, setActiveAreaRegion] = useState<string>(
+    NAVBAR_REGIONS[0]?.regionSlug || 'nassau-county'
+  );
+  const [mobileAreaRegion, setMobileAreaRegion] = useState<string | null>(
+    NAVBAR_REGIONS[0]?.regionSlug || 'nassau-county'
+  );
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeAreaTab, setActiveAreaTab] = useState<string>('nassau');
   const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -95,43 +81,6 @@ export default function Navbar({
     setMobileSubmenu((prev) => (prev === name ? null : name));
   };
 
-  const HEADER_SERVICE_AREAS = SERVICE_AREAS_CATEGORIES
-    .filter((area) => area.id !== 'brooklyn' && area.id !== 'manhattan')
-    .map((area) => (area.id === 'suffolk' ? { ...area, locations: [] } : area));
-
-  const AREA_DETAILS = {
-    nassau: {
-      name: 'Nassau County',
-      time: '30-45 Min Dispatch',
-      towns: ['Hempstead', 'Garden City', 'Oyster Bay', 'North Hempstead', 'Long Beach', 'Glen Cove', 'Mineola', 'Great Neck', 'Levittown', 'Massapequa'],
-      desc: 'Complete residential and commercial HVAC service across all North and South Shore Nassau County communities.',
-    },
-    suffolk: {
-      name: 'Suffolk County',
-      time: '35-50 Min Dispatch',
-      towns: ['Huntington', 'Babylon', 'Islip', 'Smithtown', 'Brookhaven', 'Riverhead', 'Commack', 'Hauppauge', 'Patchogue', 'Melville'],
-      desc: 'Rapid emergency heating & cooling repair across Western and Central Suffolk County.',
-    },
-    queens: {
-      name: 'Queens',
-      time: '30-45 Min Dispatch',
-      towns: ['Flushing', 'Astoria', 'Bayside', 'Forest Hills', 'Long Island City', 'Whitestone', 'Howard Beach', 'Middle Village'],
-      desc: 'Fast, dependable HVAC installation & furnace/boiler repair for Queens homeowners and businesses.',
-    },
-    brooklyn: {
-      name: 'Brooklyn',
-      time: '35-55 Min Dispatch',
-      towns: ['Bay Ridge', 'Park Slope', 'Williamsburg', 'Flatbush', 'Brooklyn Heights', 'Dyker Heights', 'Sheepshead Bay'],
-      desc: 'Full-service heating, ductless mini-split, and air conditioning solutions for Brooklyn brownstones & commercial spaces.',
-    },
-    manhattan: {
-      name: 'Manhattan',
-      time: '45-60 Min Dispatch',
-      towns: ['Upper East Side', 'Upper West Side', 'Midtown', 'Financial District', 'Chelsea', 'Greenwich Village', 'Harlem'],
-      desc: 'Licensed technicians specializing in high-rise, brownstone, and luxury residential HVAC systems.',
-    },
-  };
-
   return (
     <nav
       ref={navRef}
@@ -144,373 +93,268 @@ export default function Navbar({
           {/* ========================================================= */}
           {/* 1. LARGE DESKTOP (Above 1280px / xl:): Single Horizontal Row */}
           {/* ========================================================= */}
-          <div className="hidden xl:flex items-center justify-between w-full text-[15px] 2xl:text-[18px] font-semibold tracking-wide">
+          <div className="hidden xl:flex items-center justify-between w-full text-[14px] 2xl:text-[16px] font-semibold tracking-wide">
             {/* Left Nav items */}
-            <div className="flex items-center space-x-0.5 2xl:space-x-3 whitespace-nowrap">
+            <div className="flex items-center space-x-0.5 2xl:space-x-1.5 whitespace-nowrap">
               {/* Home */}
               <Link
                 href="/"
-                className={`px-2 2xl:px-3 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
+                className={`px-1.5 2xl:px-2.5 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
                   isHomeActive ? 'text-white font-bold' : 'text-slate-100'
                 }`}
               >
                 <span>Home</span>
                 {isHomeActive && (
-                  <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
+                  <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
                 )}
               </Link>
 
               {/* About */}
               <Link
                 href="/about-us"
-                className={`px-2 2xl:px-3 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
+                className={`px-1.5 2xl:px-2.5 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
                   isAboutActive ? 'text-white font-bold' : 'text-slate-100'
                 }`}
               >
                 <span>About</span>
                 {isAboutActive && (
-                  <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
+                  <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
                 )}
               </Link>
 
-              {/* Heating Services (Dropdown with Direct Link & Hover) */}
-              <div
-                className="relative group flex items-center"
-                onMouseEnter={() => setActiveDropdown('heating')}
-              >
-                <Link
-                  href="/heating-services"
-                  onClick={() => setActiveDropdown(null)}
-                  className={`px-2 2xl:px-3 py-2 rounded-md flex items-center gap-1.5 hover:text-electric transition-colors relative whitespace-nowrap ${
-                    isHeatingActive
-                      ? 'text-white font-bold'
-                      : activeDropdown === 'heating'
-                      ? 'text-electric'
-                      : 'text-slate-100'
-                  }`}
-                  aria-expanded={activeDropdown === 'heating'}
-                >
-                  <span>Heating Services</span>
-                  <ChevronDown
-                    className={`w-3.5 h-3.5 text-white transition-transform duration-200 ${
-                      activeDropdown === 'heating' ? 'rotate-180 text-electric' : ''
-                    }`}
-                  />
-                  {isHeatingActive && (
-                    <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
-                  )}
-                </Link>
+              {/* 6 Service Pillars (Data-Driven from services.json & navigation.json) */}
+              {NAVBAR_PILLARS.map((pillar) => {
+                const isPillarActive =
+                  pathname === pillar.hubHref || pathname.startsWith(`/${pillar.pillarSlug}/`);
+                const isOpen = activeDropdown === pillar.pillarSlug;
 
-                {activeDropdown === 'heating' && (
+                return (
                   <div
-                    onMouseLeave={() => setActiveDropdown(null)}
-                    className="absolute left-0 top-full mt-1 w-80 bg-white rounded-xl shadow-2xl border border-slate-100 py-2 text-slate-800 z-50 animate-fadeIn"
+                    key={pillar.pillarSlug}
+                    className="relative group flex items-center"
+                    onMouseEnter={() => setActiveDropdown(pillar.pillarSlug)}
                   >
-                    <div className="px-4 py-2 border-b border-slate-100 bg-slate-50/70 flex items-center justify-between">
-                      <p className="text-xs font-bold uppercase tracking-wider text-royal font-heading">
-                        Heating Solutions
-                      </p>
-                      <Link
-                        href="/heating-services"
-                        onClick={() => setActiveDropdown(null)}
-                        className={`text-[11px] font-bold font-heading hover:underline ${
-                          pathname === '/heating-services' ? 'text-electric underline' : 'text-royal'
+                    <Link
+                      href={pillar.hubHref}
+                      onClick={(e) => {
+                        if (!isOpen) {
+                          e.preventDefault();
+                          toggleDropdown(pillar.pillarSlug);
+                        } else {
+                          setActiveDropdown(null);
+                        }
+                      }}
+                      className={`px-1.5 2xl:px-2.5 py-2 rounded-md flex items-center gap-1 hover:text-electric transition-colors relative whitespace-nowrap ${
+                        isPillarActive
+                          ? 'text-white font-bold'
+                          : isOpen
+                          ? 'text-electric'
+                          : 'text-slate-100'
+                      }`}
+                      aria-expanded={isOpen}
+                    >
+                      <span>{pillar.pillarName}</span>
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 text-white transition-transform duration-200 ${
+                          isOpen ? 'rotate-180 text-electric' : ''
                         }`}
+                      />
+                      {isPillarActive && (
+                        <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
+                      )}
+                    </Link>
+
+                    {isOpen && (
+                      <div
+                        onMouseLeave={() => setActiveDropdown(null)}
+                        className="absolute left-0 top-full mt-1 w-[540px] max-w-[90vw] bg-white rounded-xl shadow-2xl border border-slate-100 py-2 text-slate-800 z-50 animate-fadeIn max-h-[72vh] overflow-y-auto"
                       >
-                        All Services »
-                      </Link>
-                    </div>
-                    <Link
-                      href="/furnace-installation-repair-replacement"
-                      onClick={() => setActiveDropdown(null)}
-                      className={`block px-4 py-2.5 transition-colors text-sm font-medium font-heading ${
-                        pathname.startsWith('/furnace')
-                          ? 'bg-slate-100 text-royal font-bold'
-                          : 'hover:bg-slate-50 hover:text-royal'
-                      }`}
-                    >
-                      Furnace Installation, Repair & Replacement
-                    </Link>
-                    <Link
-                      href="/boiler-installation-repair"
-                      onClick={() => setActiveDropdown(null)}
-                      className={`block px-4 py-2.5 transition-colors text-sm font-medium font-heading ${
-                        pathname.startsWith('/boiler')
-                          ? 'bg-slate-100 text-royal font-bold'
-                          : 'hover:bg-slate-50 hover:text-royal'
-                      }`}
-                    >
-                      Boiler Installation & Repair
-                    </Link>
-                    <Link
-                      href="/water-heater-installation-repair-replacement"
-                      onClick={() => setActiveDropdown(null)}
-                      className={`block px-4 py-2.5 transition-colors text-sm font-medium font-heading ${
-                        pathname.startsWith('/water-heater')
-                          ? 'bg-slate-100 text-royal font-bold'
-                          : 'hover:bg-slate-50 hover:text-royal'
-                      }`}
-                    >
-                      Water Heater Installation, Repair & Replacement
-                    </Link>
-                  </div>
-                )}
-              </div>
+                        <div className="px-4 py-2 border-b border-slate-100 bg-slate-50/70 flex items-center justify-between sticky top-0 z-10">
+                          <p className="text-xs font-bold uppercase tracking-wider text-royal font-heading">
+                            {pillar.pillarName} Services ({pillar.totalItems})
+                          </p>
+                          <Link
+                            href={pillar.hubHref}
+                            onClick={() => setActiveDropdown(null)}
+                            className={`text-[11px] font-bold font-heading hover:underline ${
+                              pathname === pillar.hubHref ? 'text-electric underline' : 'text-royal'
+                            }`}
+                          >
+                            {pillar.pillarName} Hub &raquo;
+                          </Link>
+                        </div>
 
-              {/* Cooling Services (Dropdown with Direct Link & Hover) */}
-              <div
-                className="relative group flex items-center"
-                onMouseEnter={() => setActiveDropdown('cooling')}
-              >
-                <Link
-                  href="/cooling-services"
-                  onClick={() => setActiveDropdown(null)}
-                  className={`px-2 2xl:px-3 py-2 rounded-md flex items-center gap-1.5 hover:text-electric transition-colors relative whitespace-nowrap ${
-                    isCoolingActive
-                      ? 'text-white font-bold'
-                      : activeDropdown === 'cooling'
-                      ? 'text-electric'
-                      : 'text-slate-100'
-                  }`}
-                  aria-expanded={activeDropdown === 'cooling'}
-                >
-                  <span>Cooling Services</span>
-                  <ChevronDown
-                    className={`w-3.5 h-3.5 text-white transition-transform duration-200 ${
-                      activeDropdown === 'cooling' ? 'rotate-180 text-electric' : ''
-                    }`}
-                  />
-                  {isCoolingActive && (
-                    <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
-                  )}
-                </Link>
-
-                {activeDropdown === 'cooling' && (
-                  <div
-                    onMouseLeave={() => setActiveDropdown(null)}
-                    className="absolute left-0 top-full mt-1 w-[390px] bg-white rounded-xl shadow-2xl border border-slate-100 py-2 text-slate-800 z-50 animate-fadeIn"
-                  >
-                    <div className="px-4 py-2 border-b border-slate-100 bg-slate-50/70 flex items-center justify-between">
-                      <p className="text-xs font-bold uppercase tracking-wider text-royal font-heading">
-                        Cooling & Air Conditioning
-                      </p>
-                      <Link
-                        href="/cooling-services"
-                        onClick={() => setActiveDropdown(null)}
-                        className={`text-[11px] font-bold font-heading hover:underline ${
-                          pathname === '/cooling-services' ? 'text-electric underline' : 'text-royal'
-                        }`}
-                      >
-                        All Services »
-                      </Link>
-                    </div>
-                    <Link
-                      href="/air-conditioners-installation-replacement"
-                      onClick={() => setActiveDropdown(null)}
-                      className={`block px-4 py-2.5 transition-colors text-sm font-medium font-heading whitespace-nowrap ${
-                        pathname.startsWith('/air-conditioner') || pathname.startsWith('/air-conditioners-installation')
-                          ? 'bg-slate-100 text-royal font-bold'
-                          : 'hover:bg-slate-50 hover:text-royal'
-                      }`}
-                    >
-                      Air Conditioners Installation & Replacement
-                    </Link>
-                    <Link
-                      href="/air-conditioning-repair"
-                      onClick={() => setActiveDropdown(null)}
-                      className={`block px-4 py-2.5 transition-colors text-sm font-medium font-heading whitespace-nowrap ${
-                        pathname.startsWith('/air-conditioning') || pathname.startsWith('/air-conditioners-repair')
-                          ? 'bg-slate-100 text-royal font-bold'
-                          : 'hover:bg-slate-50 hover:text-royal'
-                      }`}
-                    >
-                      Air Conditioning Repair & Maintenance
-                    </Link>
-                    <Link
-                      href="/mini-splits-ductless-heat-pumps-air-conditioners"
-                      onClick={() => setActiveDropdown(null)}
-                      className={`block px-4 py-2.5 transition-colors text-sm font-medium font-heading whitespace-nowrap ${
-                        pathname.startsWith('/mini-splits')
-                          ? 'bg-slate-100 text-royal font-bold'
-                          : 'hover:bg-slate-50 hover:text-royal'
-                      }`}
-                    >
-                      Mini-Splits — Ductless Heat Pumps & AC
-                    </Link>
-                  </div>
-                )}
-              </div>
-
-              {/* Residential */}
-              <Link
-                href="/residential"
-                className={`px-2 2xl:px-3 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
-                  isResidentialActive ? 'text-white font-bold' : 'text-slate-100'
-                }`}
-              >
-                <span>Residential</span>
-                {isResidentialActive && (
-                  <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
-                )}
-              </Link>
-
-              {/* Commercial */}
-              <Link
-                href="/commercial"
-                className={`px-2 2xl:px-3 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
-                  isCommercialActive ? 'text-white font-bold' : 'text-slate-100'
-                }`}
-              >
-                <span>Commercial</span>
-                {isCommercialActive && (
-                  <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
-                )}
-              </Link>
-
-              {/* Service Areas (Dropdown with Direct Link & Hover) */}
-              <div
-                className="relative group flex items-center"
-                onMouseEnter={() => setActiveDropdown('areas')}
-              >
-                <Link
-                  href="/service-areas"
-                  onClick={() => setActiveDropdown(null)}
-                  className={`px-2 2xl:px-3 py-2 rounded-md flex items-center gap-1.5 hover:text-electric transition-colors relative whitespace-nowrap ${
-                    isAreasActive
-                      ? 'text-white font-bold'
-                      : activeDropdown === 'areas'
-                      ? 'text-electric'
-                      : 'text-slate-100'
-                  }`}
-                  aria-expanded={activeDropdown === 'areas'}
-                >
-                  <span>Service Areas</span>
-                  <ChevronDown
-                    className={`w-3.5 h-3.5 text-white transition-transform duration-200 ${
-                      activeDropdown === 'areas' ? 'rotate-180 text-electric' : ''
-                    }`}
-                  />
-                  {isAreasActive && (
-                    <span className="absolute bottom-1 left-3 right-3 h-0.5 bg-electric rounded-full" />
-                  )}
-                </Link>
-
-                {activeDropdown === 'areas' && (
-                  <div
-                    onMouseLeave={() => setActiveDropdown(null)}
-                    className="absolute -left-20 top-full mt-1 w-[760px] bg-white rounded-xl shadow-2xl border border-slate-100 p-5 text-slate-800 z-50 animate-fadeIn"
-                  >
-                    {/* County / Borough Tabs */}
-                    <div className="grid grid-cols-4 gap-1.5 bg-slate-100 p-1.5 rounded-lg mb-4 text-xs font-bold font-heading">
-                      {HEADER_SERVICE_AREAS.map((county) => (
-                        <button
-                          key={county.id}
-                          onClick={() => setActiveAreaTab(county.id)}
-                          className={`py-2 px-2 rounded-md transition-all font-heading text-center text-[12px] truncate ${
-                            activeAreaTab === county.id
-                              ? 'bg-royal text-white shadow-sm font-black'
-                              : 'text-slate-700 hover:text-navy hover:bg-white/60'
-                          }`}
-                          title={county.name}
-                        >
-                          {county.shortName}
-                        </button>
-                      ))}
-                    </div>
-
-                    {/* Active Tab Content */}
-                    <div className="bg-slate-50 rounded-lg p-4 border border-slate-100">
-                      {(() => {
-                        const current = HEADER_SERVICE_AREAS.find((c) => c.id === activeAreaTab) || HEADER_SERVICE_AREAS[0];
-                        return (
-                          <>
-                            <div className="flex items-center justify-between mb-2">
-                              <h5 className="font-bold text-navy text-sm font-heading">
-                                {current.name}
-                              </h5>
-                              <span className="text-xs font-semibold text-brightRed bg-red-50 px-2 py-0.5 rounded border border-red-200 font-heading">
-                                {current.dispatchTime}
-                              </span>
+                        <div className="p-3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                          {pillar.subcategories.map((subcat) => (
+                            <div key={subcat.title}>
+                              <p className="px-2 py-1 text-[11px] font-black uppercase tracking-wider text-slate-400 font-heading border-b border-slate-100 mb-1">
+                                {subcat.title}
+                              </p>
+                              <div className="space-y-0.5">
+                                {subcat.items.map((item) => (
+                                  <Link
+                                    key={item.Menu_Item_ID}
+                                    href={item.Canonical_URL_Path}
+                                    onClick={() => setActiveDropdown(null)}
+                                    className={`block px-2 py-1.5 rounded-md transition-colors text-xs sm:text-sm font-medium font-heading whitespace-normal leading-snug ${
+                                      pathname === item.Canonical_URL_Path
+                                        ? 'bg-slate-100 text-royal font-bold'
+                                        : 'hover:bg-slate-50 hover:text-royal'
+                                    }`}
+                                  >
+                                    {item.Menu_Label}
+                                  </Link>
+                                ))}
+                              </div>
                             </div>
-                            <p className="text-xs text-slate-600 mb-3 font-body">{current.description}</p>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
 
-                            {current.locations.length > 0 ? (
-                              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-1.5 mb-3 max-h-52 overflow-y-auto pr-1 font-body">
-                                {current.locations.map((loc) =>
-                                  loc.isAvailable && loc.href ? (
+              {/* Service Areas (Unified Data-Driven Dropdown from locations.json) */}
+              {(() => {
+                const isOpen = activeDropdown === 'areas';
+                const currentRegion =
+                  NAVBAR_REGIONS.find((r) => r.regionSlug === activeAreaRegion) || NAVBAR_REGIONS[0];
+
+                return (
+                  <div
+                    className="relative group flex items-center"
+                    onMouseEnter={() => setActiveDropdown('areas')}
+                  >
+                    <Link
+                      href="/service-areas"
+                      onClick={(e) => {
+                        if (!isOpen) {
+                          e.preventDefault();
+                          toggleDropdown('areas');
+                        } else {
+                          setActiveDropdown(null);
+                        }
+                      }}
+                      className={`px-2 2xl:px-3 py-2 rounded-md flex items-center gap-1.5 hover:text-electric transition-colors relative whitespace-nowrap ${
+                        isAreasActive
+                          ? 'text-white font-bold'
+                          : isOpen
+                          ? 'text-electric'
+                          : 'text-slate-100'
+                      }`}
+                      aria-expanded={isOpen}
+                    >
+                      <span>Service Areas</span>
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 text-white transition-transform duration-200 ${
+                          isOpen ? 'rotate-180 text-electric' : ''
+                        }`}
+                      />
+                      {isAreasActive && (
+                        <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
+                      )}
+                    </Link>
+
+                    {isOpen && currentRegion && (
+                      <div
+                        onMouseLeave={() => setActiveDropdown(null)}
+                        className="absolute right-0 top-full mt-1 w-[760px] max-w-[92vw] bg-white rounded-xl shadow-2xl border border-slate-100 p-4 text-slate-800 z-50 animate-fadeIn"
+                      >
+                        {/* Header & Master Hub Link */}
+                        <div className="flex items-center justify-between pb-3 mb-3 border-b border-slate-100">
+                          <p className="text-xs font-bold uppercase tracking-wider text-royal font-heading">
+                            Service Areas Directory
+                          </p>
+                          <Link
+                            href="/service-areas"
+                            onClick={() => setActiveDropdown(null)}
+                            className={`text-xs font-bold font-heading hover:underline ${
+                              pathname === '/service-areas' ? 'text-electric underline' : 'text-royal'
+                            }`}
+                          >
+                            All Service Areas &raquo;
+                          </Link>
+                        </div>
+
+                        {/* Region Tabs */}
+                        <div className="grid grid-cols-3 gap-1.5 bg-slate-100 p-1.5 rounded-lg mb-3 text-xs font-bold font-heading">
+                          {NAVBAR_REGIONS.map((reg) => (
+                            <button
+                              key={reg.regionSlug}
+                              type="button"
+                              onClick={() => setActiveAreaRegion(reg.regionSlug)}
+                              className={`py-2 px-3 rounded-md transition-all font-heading text-center truncate ${
+                                currentRegion.regionSlug === reg.regionSlug
+                                  ? 'bg-royal text-white shadow-sm font-black'
+                                  : 'text-slate-700 hover:text-navy hover:bg-white/60'
+                              }`}
+                            >
+                              {reg.regionName} ({reg.totalLocations})
+                            </button>
+                          ))}
+                        </div>
+
+                        {/* Active Region Hub Link & All Municipalities + Locations */}
+                        <div className="bg-slate-50 rounded-lg p-3.5 border border-slate-100">
+                          <div className="flex items-center justify-between pb-2.5 mb-3 border-b border-slate-200/80">
+                            <span className="text-sm font-black text-navy font-heading">
+                              {currentRegion.regionName} — {currentRegion.groups.length} Areas
+                            </span>
+                            <Link
+                              href={currentRegion.hubHref}
+                              onClick={() => setActiveDropdown(null)}
+                              className="text-xs font-bold text-royal hover:underline font-heading"
+                            >
+                              {currentRegion.regionName} Hub &raquo;
+                            </Link>
+                          </div>
+
+                          <div className="max-h-[54vh] overflow-y-auto pr-1 space-y-4">
+                            {currentRegion.groups.map((grp) => (
+                              <div key={grp.municipalitySlug}>
+                                <div className="flex items-center justify-between px-2 py-1 border-b border-slate-200/70 mb-1.5">
+                                  <Link
+                                    href={grp.hubHref}
+                                    onClick={() => setActiveDropdown(null)}
+                                    className="text-xs font-black uppercase tracking-wider text-navy hover:text-royal font-heading"
+                                  >
+                                    {grp.municipalityName}
+                                  </Link>
+                                  <Link
+                                    href={grp.hubHref}
+                                    onClick={() => setActiveDropdown(null)}
+                                    className="text-[11px] font-bold text-royal hover:underline font-heading"
+                                  >
+                                    Hub &raquo;
+                                  </Link>
+                                </div>
+                                <div className="grid grid-cols-2 sm:grid-cols-3 gap-1">
+                                  {grp.locations.map((loc) => (
                                     <Link
-                                      key={loc.name}
+                                      key={loc.routeId}
                                       href={loc.href}
                                       onClick={() => setActiveDropdown(null)}
-                                      className={`text-[11px] px-2 py-1 rounded font-bold text-center shadow-sm flex items-center justify-center gap-1 transition-colors ${
+                                      className={`block px-2 py-1 rounded-md transition-colors text-xs font-medium font-heading truncate ${
                                         pathname === loc.href
-                                          ? 'bg-brightYellow text-navy'
-                                          : 'bg-royal hover:bg-royal-hover text-white'
+                                          ? 'bg-royal text-white font-bold'
+                                          : 'hover:bg-white hover:text-royal text-slate-700'
                                       }`}
-                                    >
-                                      <span>★ {loc.name}</span>
-                                    </Link>
-                                  ) : (
-                                    <Link
-                                      key={loc.name}
-                                      href={`/service-areas#${current.id}`}
-                                      onClick={() => setActiveDropdown(null)}
-                                      className="text-[11px] bg-white hover:bg-slate-100 hover:text-royal px-2 py-1 rounded text-slate-700 border border-slate-200 text-center font-medium transition-colors truncate"
                                       title={loc.name}
                                     >
                                       {loc.name}
                                     </Link>
-                                  )
-                                )}
+                                  ))}
+                                </div>
                               </div>
-                            ) : (
-                              <div className="py-4 text-center bg-white rounded-lg border border-slate-200/80 mb-3">
-                                <p className="text-xs font-semibold text-navy font-heading">
-                                  {current.name} Full Service Area
-                                </p>
-                                <p className="text-xs text-slate-500 mt-1 font-body">
-                                  Serving residential & commercial properties throughout {current.name} with 24/7 emergency response.
-                                </p>
-                              </div>
-                            )}
-
-                            <div className="flex items-center justify-between pt-2 border-t border-slate-200/80 font-heading">
-                              <Link
-                                href={
-                                  current.id === 'nassau'
-                                    ? '/service-areas/nassau-county'
-                                    : current.id === 'queens'
-                                    ? '/queens'
-                                    : current.id === 'suffolk'
-                                    ? '/suffolk-county'
-                                    : `/service-areas#${current.id}`
-                                }
-                                onClick={() => setActiveDropdown(null)}
-                                className="text-xs font-bold text-royal hover:underline"
-                              >
-                                {current.id === 'nassau'
-                                  ? 'Nassau County'
-                                  : current.id === 'queens'
-                                  ? 'Queens'
-                                  : current.id === 'suffolk'
-                                  ? 'Suffolk County, NY'
-                                  : `View ${current.name} Details`}{' '}
-                                &rarr;
-                              </Link>
-                              <a
-                                href={PHONE_TEL}
-                                className="text-xs font-bold text-navy bg-brightYellow px-3 py-1 rounded hover:bg-brightYellow-hover"
-                              >
-                                Direct Dispatch: {PHONE_NUMBER}
-                              </a>
-                            </div>
-                          </>
-                        );
-                      })()}
-                    </div>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    )}
                   </div>
-                )}
-              </div>
+                );
+              })()}
 
               {/* More (Dropdown with Arrow Icon ONLY) */}
               <div className="relative group">
@@ -652,179 +496,87 @@ export default function Navbar({
             About
           </Link>
 
-          {/* Heating Submenu */}
-          <div>
-            <div
-              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
-                isHeatingActive
-                  ? 'text-electric bg-navy-light/60 font-black'
-                  : 'text-slate-200 hover:text-electric hover:bg-navy-light'
-              }`}
-            >
-              <Link
-                href="/heating-services"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex-1"
-              >
-                Heating Services
-              </Link>
-              <button
-                onClick={() => toggleMobileSubmenu('heating')}
-                className="p-1.5 focus:outline-hidden"
-                aria-label="Toggle Heating Submenu"
-              >
-                <ChevronDown
-                  className={`w-5 h-5 text-white transition-transform ${
-                    mobileSubmenu === 'heating' ? 'rotate-180 text-electric' : ''
-                  }`}
-                />
-              </button>
-            </div>
-            {mobileSubmenu === 'heating' && (
-              <div className="pl-6 pr-2 py-1 space-y-1 bg-navy-dark/60 rounded-lg my-1">
-                <Link
-                  href="/heating-services"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base font-bold ${
-                    pathname === '/heating-services' ? 'text-electric font-black' : 'text-electric hover:text-white'
+          {/* 6 Service Pillar Submenus (Mobile & Tablet) */}
+          {NAVBAR_PILLARS.map((pillar) => {
+            const isPillarActive =
+              pathname === pillar.hubHref || pathname.startsWith(`/${pillar.pillarSlug}/`);
+            const isExpanded = mobileSubmenu === pillar.pillarSlug;
+
+            return (
+              <div key={pillar.pillarSlug}>
+                <div
+                  className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
+                    isPillarActive
+                      ? 'text-electric bg-navy-light/60 font-black'
+                      : 'text-slate-200 hover:text-electric hover:bg-navy-light'
                   }`}
                 >
-                  All Heating Services »
-                </Link>
-                <Link
-                  href="/furnace-installation-repair-replacement"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base ${
-                    pathname.startsWith('/furnace') ? 'text-white font-bold bg-navy-light/40 rounded' : 'text-slate-300 hover:text-white'
-                  }`}
-                >
-                  Furnace Installation, Repair & Replacement
-                </Link>
-                <Link
-                  href="/boiler-installation-repair"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base ${
-                    pathname.startsWith('/boiler') ? 'text-white font-bold bg-navy-light/40 rounded' : 'text-slate-300 hover:text-white'
-                  }`}
-                >
-                  Boiler Installation & Repair
-                </Link>
-                <Link
-                  href="/water-heater-installation-repair-replacement"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base ${
-                    pathname.startsWith('/water-heater') ? 'text-white font-bold bg-navy-light/40 rounded' : 'text-slate-300 hover:text-white'
-                  }`}
-                >
-                  Water Heater Installation, Repair & Replacement
-                </Link>
+                  <button
+                    type="button"
+                    onClick={() => toggleMobileSubmenu(pillar.pillarSlug)}
+                    className="flex-1 text-left"
+                  >
+                    {pillar.pillarName}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => toggleMobileSubmenu(pillar.pillarSlug)}
+                    className="p-1.5 focus:outline-hidden"
+                    aria-label={`Toggle ${pillar.pillarName} Submenu`}
+                    aria-expanded={isExpanded}
+                  >
+                    <ChevronDown
+                      className={`w-5 h-5 text-white transition-transform ${
+                        isExpanded ? 'rotate-180 text-electric' : ''
+                      }`}
+                    />
+                  </button>
+                </div>
+
+                {isExpanded && (
+                  <div className="pl-4 pr-2 py-2 space-y-2 bg-navy-dark/60 rounded-lg my-1">
+                    <Link
+                      href={pillar.hubHref}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={`block px-3 py-2 text-sm sm:text-base font-bold ${
+                        pathname === pillar.hubHref
+                          ? 'text-electric font-black'
+                          : 'text-electric hover:text-white'
+                      }`}
+                    >
+                      All {pillar.pillarName} Services &raquo;
+                    </Link>
+
+                    {pillar.subcategories.map((subcat) => (
+                      <div key={subcat.title} className="pt-1 border-t border-white/10">
+                        <p className="px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                          {subcat.title}
+                        </p>
+                        <div className="space-y-0.5">
+                          {subcat.items.map((item) => (
+                            <Link
+                              key={item.Menu_Item_ID}
+                              href={item.Canonical_URL_Path}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className={`block px-3 py-1.5 text-sm rounded ${
+                                pathname === item.Canonical_URL_Path
+                                  ? 'text-white font-bold bg-navy-light/40'
+                                  : 'text-slate-300 hover:text-white'
+                              }`}
+                            >
+                              {item.Menu_Label}
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
-            )}
-          </div>
+            );
+          })}
 
-          {/* Cooling Submenu */}
-          <div>
-            <div
-              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
-                isCoolingActive
-                  ? 'text-electric bg-navy-light/60 font-black'
-                  : 'text-slate-200 hover:text-electric hover:bg-navy-light'
-              }`}
-            >
-              <Link
-                href="/cooling-services"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex-1"
-              >
-                Cooling Services
-              </Link>
-              <button
-                onClick={() => toggleMobileSubmenu('cooling')}
-                className="p-1.5 focus:outline-hidden"
-                aria-label="Toggle Cooling Submenu"
-              >
-                <ChevronDown
-                  className={`w-5 h-5 text-white transition-transform ${
-                    mobileSubmenu === 'cooling' ? 'rotate-180 text-electric' : ''
-                  }`}
-                />
-              </button>
-            </div>
-            {mobileSubmenu === 'cooling' && (
-              <div className="pl-6 pr-2 py-1 space-y-1 bg-navy-dark/60 rounded-lg my-1">
-                <Link
-                  href="/cooling-services"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base font-bold ${
-                    pathname === '/cooling-services' ? 'text-electric font-black' : 'text-electric hover:text-white'
-                  }`}
-                >
-                  All Cooling Services »
-                </Link>
-                <Link
-                  href="/air-conditioners-installation-replacement"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base ${
-                    pathname.startsWith('/air-conditioner') || pathname.startsWith('/air-conditioners-installation')
-                      ? 'text-white font-bold bg-navy-light/40 rounded'
-                      : 'text-slate-300 hover:text-white'
-                  }`}
-                >
-                  Air Conditioners Installation & Replacement
-                </Link>
-                <Link
-                  href="/air-conditioning-repair"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base ${
-                    pathname.startsWith('/air-conditioning') || pathname.startsWith('/air-conditioners-repair')
-                      ? 'text-white font-bold bg-navy-light/40 rounded'
-                      : 'text-slate-300 hover:text-white'
-                  }`}
-                >
-                  Air Conditioning Repair & Maintenance
-                </Link>
-                <Link
-                  href="/mini-splits-ductless-heat-pumps-air-conditioners"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`block px-3 py-2 text-sm sm:text-base ${
-                    pathname.startsWith('/mini-splits')
-                      ? 'text-white font-bold bg-navy-light/40 rounded'
-                      : 'text-slate-300 hover:text-white'
-                  }`}
-                >
-                  Mini-Splits — Ductless Heat Pumps & AC
-                </Link>
-              </div>
-            )}
-          </div>
-
-          {/* Residential */}
-          <Link
-            href="/residential"
-            onClick={() => setMobileMenuOpen(false)}
-            className={`block px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
-              isResidentialActive
-                ? 'text-electric bg-navy-light/60 font-black'
-                : 'text-slate-200 hover:text-electric hover:bg-navy-light'
-            }`}
-          >
-            Residential
-          </Link>
-
-          {/* Commercial */}
-          <Link
-            href="/commercial"
-            onClick={() => setMobileMenuOpen(false)}
-            className={`block px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
-              isCommercialActive
-                ? 'text-electric bg-navy-light/60 font-black'
-                : 'text-slate-200 hover:text-electric hover:bg-navy-light'
-            }`}
-          >
-            Commercial
-          </Link>
-
-          {/* Service Areas Submenu */}
+          {/* Service Areas Submenu (Mobile & Tablet) */}
           <div>
             <div
               className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
@@ -833,17 +585,19 @@ export default function Navbar({
                   : 'text-slate-200 hover:text-electric hover:bg-navy-light'
               }`}
             >
-              <Link
-                href="/service-areas"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex-1"
+              <button
+                type="button"
+                onClick={() => toggleMobileSubmenu('areas')}
+                className="flex-1 text-left"
               >
                 Service Areas
-              </Link>
+              </button>
               <button
+                type="button"
                 onClick={() => toggleMobileSubmenu('areas')}
                 className="p-1.5 focus:outline-hidden"
                 aria-label="Toggle Service Areas Submenu"
+                aria-expanded={mobileSubmenu === 'areas'}
               >
                 <ChevronDown
                   className={`w-5 h-5 text-white transition-transform ${
@@ -852,124 +606,92 @@ export default function Navbar({
                 />
               </button>
             </div>
+
             {mobileSubmenu === 'areas' && (
-              <div className="pl-4 pr-2 py-2 space-y-2.5 bg-navy-dark/70 rounded-lg my-1">
-                {/* 1. Nassau County */}
-                <div className="pt-1">
-                  <div className="flex items-center justify-between px-3 py-1">
-                    <span className="text-xs font-bold uppercase tracking-wider text-slate-300">
-                      Nassau County
-                    </span>
-                    <Link
-                      href="/service-areas/nassau-county"
-                      onClick={() => setMobileMenuOpen(false)}
-                      className={`text-xs font-bold ${
-                        pathname === '/service-areas/nassau-county'
-                          ? 'text-white underline'
-                          : 'text-brightYellow hover:underline'
-                      }`}
-                    >
-                      Nassau County &rarr;
-                    </Link>
-                  </div>
-                  <div className="pl-2 space-y-1">
-                    {NASSAU_COUNTY_LOCATIONS.filter((loc) => loc.isAvailable && loc.href).map((loc) => (
-                      <Link
-                        key={loc.name}
-                        href={loc.href!}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className={`block px-3 py-1.5 text-sm font-bold rounded ${
-                          pathname === loc.href
-                            ? 'bg-royal text-white'
-                            : 'text-brightYellow hover:underline'
-                        }`}
+              <div className="pl-3 pr-2 py-2 space-y-2 bg-navy-dark/70 rounded-lg my-1">
+                <Link
+                  href="/service-areas"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`block px-3 py-2 text-sm sm:text-base font-bold ${
+                    pathname === '/service-areas'
+                      ? 'text-electric font-black'
+                      : 'text-electric hover:text-white'
+                  }`}
+                >
+                  All Service Areas &raquo;
+                </Link>
+
+                {NAVBAR_REGIONS.map((region) => {
+                  const isRegOpen = mobileAreaRegion === region.regionSlug;
+                  return (
+                    <div key={region.regionSlug} className="border-t border-white/10 pt-1">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setMobileAreaRegion((prev) =>
+                            prev === region.regionSlug ? null : region.regionSlug
+                          )
+                        }
+                        className="w-full flex items-center justify-between px-3 py-2 text-sm sm:text-base font-bold text-white hover:text-electric"
+                        aria-expanded={isRegOpen}
                       >
-                        ★ {loc.name}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
+                        <span>
+                          {region.regionName} ({region.totalLocations})
+                        </span>
+                        <ChevronDown
+                          className={`w-4 h-4 transition-transform ${
+                            isRegOpen ? 'rotate-180 text-electric' : ''
+                          }`}
+                        />
+                      </button>
 
-                {/* 2. Queens */}
-                <div className="pt-1 border-t border-white/10">
-                  <div className="flex items-center justify-between px-3 py-1">
-                    <span className="text-xs font-bold uppercase tracking-wider text-slate-300">
-                      Queens
-                    </span>
-                    <Link
-                      href="/queens"
-                      onClick={() => setMobileMenuOpen(false)}
-                      className={`text-xs font-bold ${
-                        pathname === '/queens' || pathname === '/service-areas/queens'
-                          ? 'text-white underline'
-                          : 'text-brightYellow hover:underline'
-                      }`}
-                    >
-                      Queens &rarr;
-                    </Link>
-                  </div>
-                  <div className="pl-2 space-y-1">
-                    {QUEENS_LOCATIONS.filter((loc) => loc.isAvailable && loc.href).map((loc) => (
-                      <Link
-                        key={loc.name}
-                        href={loc.href!}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className={`block px-3 py-1.5 text-sm font-bold rounded ${
-                          pathname === loc.href || pathname === `/${loc.slug}`
-                            ? 'bg-royal text-white'
-                            : 'text-brightYellow hover:underline'
-                        }`}
-                      >
-                        ★ {loc.name}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
+                      {isRegOpen && (
+                        <div className="pl-3 pr-1 pb-2 space-y-2 max-h-[45vh] overflow-y-auto">
+                          <Link
+                            href={region.hubHref}
+                            onClick={() => setMobileMenuOpen(false)}
+                            className="block px-2 py-1 text-xs font-bold text-brightYellow hover:underline"
+                          >
+                            {region.regionName} Hub &rarr;
+                          </Link>
 
-                {/* 3. Suffolk County */}
-                <div className="pt-1 border-t border-white/10">
-                  <div className="flex items-center justify-between px-3 py-1">
-                    <span className="text-xs font-bold uppercase tracking-wider text-slate-300">
-                      Suffolk County, NY
-                    </span>
-                    <Link
-                      href="/suffolk-county"
-                      onClick={() => setMobileMenuOpen(false)}
-                      className={`text-xs font-bold ${
-                        pathname === '/suffolk-county' || pathname === '/service-areas/suffolk-county'
-                          ? 'text-white underline'
-                          : 'text-brightYellow hover:underline'
-                      }`}
-                    >
-                      Suffolk County &rarr;
-                    </Link>
-                  </div>
-                  <div className="pl-2 space-y-1">
-                    <Link
-                      href="/suffolk-county"
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="block px-3 py-1 text-xs text-slate-300 hover:text-white"
-                    >
-                      Suffolk County 24/7 Coverage &rarr;
-                    </Link>
-                  </div>
-                </div>
-
-                {/* 4. Bronx */}
-                <div className="pt-1 border-t border-white/10">
-                  <div className="px-3 py-1 text-xs font-bold uppercase tracking-wider text-slate-300">
-                    Bronx
-                  </div>
-                  <div className="pl-2 space-y-1">
-                    <Link
-                      href="/service-areas/bronx"
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="block px-3 py-1 text-xs text-brightYellow hover:underline font-bold"
-                    >
-                      ★ Bronx HVAC Services &rarr;
-                    </Link>
-                  </div>
-                </div>
+                          {region.groups.map((grp) => (
+                            <div key={grp.municipalitySlug} className="pt-1 border-t border-white/10">
+                              <div className="flex items-center justify-between px-2 py-1">
+                                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                                  {grp.municipalityName}
+                                </span>
+                                <Link
+                                  href={grp.hubHref}
+                                  onClick={() => setMobileMenuOpen(false)}
+                                  className="text-[11px] font-bold text-brightYellow hover:underline"
+                                >
+                                  Hub &rarr;
+                                </Link>
+                              </div>
+                              <div className="grid grid-cols-1 sm:grid-cols-2 gap-0.5 pl-1">
+                                {grp.locations.map((loc) => (
+                                  <Link
+                                    key={loc.routeId}
+                                    href={loc.href}
+                                    onClick={() => setMobileMenuOpen(false)}
+                                    className={`block px-2 py-1 text-xs rounded truncate ${
+                                      pathname === loc.href
+                                        ? 'text-white font-bold bg-navy-light/40'
+                                        : 'text-slate-300 hover:text-white'
+                                    }`}
+                                  >
+                                    {loc.name}
+                                  </Link>
+                                ))}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
             )}
           </div>

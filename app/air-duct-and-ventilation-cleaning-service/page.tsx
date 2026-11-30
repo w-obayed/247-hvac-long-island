@@ -28,6 +28,7 @@ import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
 import TestimonialsSection from '@/components/TestimonialsSection';
+import AllLocationsDirectory from '@/components/service-areas/AllLocationsDirectory';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
 
@@ -322,24 +323,65 @@ export default function AirDuctCleaningPage() {
          ============================================================== */}
       <section className="py-16 sm:py-20 bg-slate-50 border-t border-b border-slate-200">
         <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center mb-10">
-            <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
-              Thorough & Professional
-            </span>
-            {/* Exact Heading */}
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight mb-4 font-heading">
-              Trust Us With Air Duct and Ventilation Cleaning Service
-            </h2>
-            {/* Exact Description */}
-            <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed mb-4">
-              If you think your home may require air duct and ventilation cleaning, we can provide a thorough and professional level of service.
-            </p>
-            <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed mb-4">
-              Regularly cleaning the ducts throughout your home helps remove particles and contaminants circulating the air, such as dust, debris and even mould.
-            </p>
-            <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed">
-              We provide cleaning service to both residential and commercial duct ventilation systems.
-            </p>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-10">
+            <div className="lg:col-span-7">
+              <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
+                Thorough &amp; Professional
+              </span>
+              {/* Exact Heading */}
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight mb-4 font-heading">
+                Trust Us With Air Duct and Ventilation Cleaning Service
+              </h2>
+              {/* Exact Description */}
+              <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed mb-4">
+                If you think your home may require air duct and ventilation cleaning, we can provide a thorough and professional level of service.
+              </p>
+              <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed mb-4">
+                Regularly cleaning the ducts throughout your home helps remove particles and contaminants circulating the air, such as dust, debris and even mould.
+              </p>
+              <p className="text-base sm:text-lg text-slate-600 font-body leading-relaxed mb-6">
+                We provide cleaning service to both residential and commercial duct ventilation systems.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 font-heading">
+                <Link
+                  href="/maintenance-service/indoor-air-quality"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-royal text-xs font-bold text-navy hover:text-royal transition-colors shadow-xs"
+                >
+                  <span>Indoor Air Quality Solutions</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  href="/residential-service"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-slate-200 hover:border-royal text-xs font-bold text-navy hover:text-royal transition-colors shadow-xs"
+                >
+                  <span>Residential HVAC Services</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="relative rounded-3xl overflow-hidden shadow-lg border border-slate-200 bg-white">
+                <div className="relative h-64 sm:h-80 w-full">
+                  <Image
+                    src="/247 havc/heat-pump-repair/55f4dfda-dd29-4407-828c-4b37c1f22c20.jpg"
+                    alt="Technician performing air duct, blower, and ventilation cleaning service on Long Island"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 42vw"
+                  />
+                </div>
+                <div className="px-5 py-3.5 bg-white border-t border-slate-100 flex items-center justify-between gap-3">
+                  <span className="text-xs font-extrabold text-navy font-heading">
+                    Residential &amp; Commercial Ductwork
+                  </span>
+                  <span className="text-xs font-bold text-royal font-heading">
+                    Supply, Return &amp; Trunk Lines
+                  </span>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Exact Subheading & Duct Cleaning Includes List */}
@@ -446,15 +488,7 @@ export default function AirDuctCleaningPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Client Feedback"
-        heading="Our Client Testimonials"
-        reviews={DUCT_TESTIMONIALS.map((r: any) => ({
-          id: r.id,
-          name: r.author || r.name,
-          location: r.location || 'Verified Customer',
-          service: r.service,
-          rating: r.rating ?? 5,
-          comment: r.quote || r.comment,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================
@@ -501,73 +535,9 @@ export default function AirDuctCleaningPage() {
       </section>
 
       {/* ==============================================================
-          6. SERVICE AREAS SECTION
+          6. SERVICE AREAS SECTION (All Canonical Locations)
          ============================================================== */}
-      <section className="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center mb-10">
-            <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
-              Coverage & Locations
-            </span>
-            {/* Exact Heading */}
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight mb-4 font-heading">
-              Long Island Areas We Do Air Duct and Ventilation Cleaning Service
-            </h2>
-          </div>
-
-          {/* Exact Links: Nassau, Queens, Suffolk */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto mb-10 font-heading">
-            <Link
-              href="/service-areas/nassau-county"
-              className="flex items-center justify-between p-6 rounded-2xl bg-white border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group shadow-sm"
-            >
-              <div className="flex items-center gap-3">
-                <NassauSeal className="w-8 h-8 flex-shrink-0" />
-                <span className="font-bold text-navy group-hover:text-royal transition-colors text-base">
-                  Nassau Areas »
-                </span>
-              </div>
-              <ChevronRight className="w-5 h-5 text-slate-400 group-hover:text-royal transition-colors" />
-            </Link>
-
-            <Link
-              href="/service-areas#queens"
-              className="flex items-center justify-between p-6 rounded-2xl bg-white border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group shadow-sm"
-            >
-              <div className="flex items-center gap-3">
-                <QueensSeal className="w-8 h-8 flex-shrink-0" />
-                <span className="font-bold text-navy group-hover:text-royal transition-colors text-base">
-                  Queens Areas »
-                </span>
-              </div>
-              <ChevronRight className="w-5 h-5 text-slate-400 group-hover:text-royal transition-colors" />
-            </Link>
-
-            <Link
-              href="/service-areas#suffolk"
-              className="flex items-center justify-between p-6 rounded-2xl bg-white border border-slate-200 hover:border-royal hover:bg-royal/5 transition-all group shadow-sm"
-            >
-              <div className="flex items-center gap-3">
-                <SuffolkSeal className="w-8 h-8 flex-shrink-0" />
-                <span className="font-bold text-navy group-hover:text-royal transition-colors text-base">
-                  Suffolk Areas »
-                </span>
-              </div>
-              <ChevronRight className="w-5 h-5 text-slate-400 group-hover:text-royal transition-colors" />
-            </Link>
-          </div>
-
-          <div className="text-center">
-            <Link
-              href="/service-areas"
-              className="inline-flex items-center gap-2 text-sm font-bold text-royal hover:text-royal-hover uppercase tracking-wider font-heading"
-            >
-              <span>Explore All Towns & Neighborhoods Across Long Island</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-        </div>
-      </section>
+      <AllLocationsDirectory />
 
       {/* ==============================================================
           7. BENEFITS SECTION

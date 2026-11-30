@@ -68,7 +68,7 @@ export const SUFFOLK_LOCATIONS: LocationItem[] = [
 ];
 
 export const BRONX_LOCATIONS: LocationItem[] = [
-  { name: 'Bronx', slug: 'bronx', href: '/service-areas/bronx', isAvailable: true },
+  { name: 'Bronx', slug: 'bronx', href: '/service-areas/new-york-city/the-bronx', isAvailable: true },
 ];
 
 export const SERVICE_AREAS_CATEGORIES: CountyServiceArea[] = [

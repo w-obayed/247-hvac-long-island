@@ -661,15 +661,7 @@ export default function AirConditionersInstallationReplacementPage() {
       <TestimonialsSection
         id="testimonials"
         badgeText="Client Reviews"
-        heading="Our Client Testimonials"
-        reviews={AC_INSTALL_TESTIMONIALS.map((r: any) => ({
-          id: r.id,
-          name: r.author || r.name,
-          location: r.location || 'Verified Customer',
-          service: r.service,
-          rating: r.rating ?? 5,
-          comment: r.quote || r.comment,
-        }))}
+        heading="Our Client Testimonials"
       />
 
       {/* ==============================================================
