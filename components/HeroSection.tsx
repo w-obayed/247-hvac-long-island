@@ -15,6 +15,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import { PHONE_NUMBER, PHONE_TEL, PHONE_SMS } from "@/lib/utils";
+import HeroFeatureBadges from "@/components/HeroFeatureBadges";
 
 interface HeroSectionProps {
   onOpenBooking: () => void;
@@ -79,32 +80,26 @@ export default function HeroSection({
             </p>
 
             {/* Four Trust Highlights */}
-            <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-2 sm:gap-3.5 w-full max-w-xl mb-6 sm:mb-8">
-              <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                  Professional HVAC Contractor
-                </span>
-              </div>
-              <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow flex-shrink-0" />
-                <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                  24/7 Emergency Service
-                </span>
-              </div>
-              <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed flex-shrink-0" />
-                <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                  Heating Installation & Repairs
-                </span>
-              </div>
-              <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                <Snowflake className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                  AC Installation & Repairs
-                </span>
-              </div>
-            </div>
+            <HeroFeatureBadges
+              items={[
+                {
+                  text: "Professional HVAC Contractor",
+                  icon: <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" />,
+                },
+                {
+                  text: "24/7 Emergency Service",
+                  icon: <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow shrink-0" />,
+                },
+                {
+                  text: "Heating Installation & Repairs",
+                  icon: <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed shrink-0" />,
+                },
+                {
+                  text: "AC Installation & Repairs",
+                  icon: <Snowflake className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" />,
+                },
+              ]}
+            />
 
             {/* CTA Buttons — Four Clean Primary Actions */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3.5 w-full sm:w-auto font-heading">

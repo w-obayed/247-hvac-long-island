@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import FinalCtaBanner from '@/components/FinalCtaBanner';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
@@ -77,6 +78,14 @@ export default function ManufacturerPageTemplate({
         onOpenArea={handleSelectAreaByName}
         onOpenBooking={() => setIsBookingOpen(true)}
         onOpenPhotos={() => setIsQuoteOpen(true)}
+      />
+
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Manufacturers', href: '/manufacturers' },
+          { label: manufacturer.name },
+        ]}
       />
 
       {/* Section 01 – Manufacturer Hero */}

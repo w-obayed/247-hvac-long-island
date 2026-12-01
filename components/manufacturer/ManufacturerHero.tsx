@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ChevronRight, Phone, Calendar, Wrench } from 'lucide-react';
+import { Phone, Calendar, Wrench } from 'lucide-react';
 import ManufacturerLogoMark from './ManufacturerLogoMark';
 import { PHONE_NUMBER, PHONE_TEL } from '@/lib/utils';
 import type { ManufacturerRecord } from '@/types/manufacturer';
@@ -19,31 +19,6 @@ export default function ManufacturerHero({
     <section className="relative bg-[#0055E7] text-white overflow-hidden py-10 sm:py-14 md:py-16 lg:py-20">
       <div className="absolute inset-0 bg-gradient-to-r from-[#003399] via-[#0055E7] to-[#006BFF] opacity-90 pointer-events-none" />
       <div className="relative mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 z-10">
-        {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-5">
-          <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-slate-200 font-body">
-            <li>
-              <Link href="/" className="hover:text-white hover:underline">
-                Home
-              </Link>
-            </li>
-            <li aria-hidden="true">
-              <ChevronRight className="w-3.5 h-3.5 text-electric" />
-            </li>
-            <li>
-              <Link href="/manufacturers" className="hover:text-white hover:underline">
-                Manufacturers
-              </Link>
-            </li>
-            <li aria-hidden="true">
-              <ChevronRight className="w-3.5 h-3.5 text-electric" />
-            </li>
-            <li className="text-white font-semibold" aria-current="page">
-              {manufacturer.name}
-            </li>
-          </ol>
-        </nav>
-
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-7">
             <div className="mb-5 flex flex-wrap items-center gap-4">
@@ -59,7 +34,7 @@ export default function ManufacturerHero({
               </span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black font-heading tracking-tight leading-tight mb-4">
+            <h1 className="type-h1 mb-4">
               {manufacturer.seo.h1}
             </h1>
 

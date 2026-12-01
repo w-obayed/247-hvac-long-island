@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -30,6 +31,7 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
@@ -121,6 +123,14 @@ export default function BoilerInstallationRepairPage() {
       {/* ==============================================================
           SECTION 1: HERO / BANNER (Matches Homepage Hero Design)
          ============================================================== */}
+      {/* BREADCRUMB */}
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Heating Services', href: '/heating-services' },
+          { label: 'Boiler Installation & Repair' },
+        ]}
+      />
       <section
         id="hero-banner"
         className="relative bg-[#0055E7] text-white overflow-hidden py-8 sm:py-12 md:py-16 lg:py-20"
@@ -170,24 +180,15 @@ export default function BoilerInstallationRepairPage() {
               </div>
 
               {/* Four Trust Badges */}
-              <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-2 sm:gap-3.5 w-full max-w-xl mb-6 sm:mb-8">
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">40+ Years of Boiler Expertise</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">24/7 Emergency Repairs</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">High-Efficiency Gas & Oil Boilers</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <Droplets className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">Hydronic Radiant & Steam Pros</span>
-                </div>
-              </div>
+              <HeroFeatureBadges
+                className="mb-6 sm:mb-8"
+                items={[
+                  { text: '40+ Years of Boiler Expertise', icon: <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" /> },
+                  { text: '24/7 Emergency Repairs', icon: <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow shrink-0" /> },
+                  { text: 'High-Efficiency Gas & Oil Boilers', icon: <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed shrink-0" /> },
+                  { text: 'Hydronic Radiant & Steam Pros', icon: <Droplets className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" /> },
+                ]}
+              />
 
               {/* Action Buttons */}
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3.5 w-full sm:w-auto font-heading">

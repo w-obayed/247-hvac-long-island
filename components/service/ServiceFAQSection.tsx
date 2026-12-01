@@ -34,7 +34,7 @@ export default function ServiceFAQSection({
               <span>Frequently Asked Questions</span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy font-heading tracking-tight mb-3">
+            <h2 className="type-h2 text-navy mb-3">
               {displayName} FAQs
             </h2>
 

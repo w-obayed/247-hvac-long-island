@@ -19,10 +19,14 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import PageBanner from '@/components/PageBanner';
 import ServiceCategoriesCarousels from '@/components/service-areas/ServiceCategoriesCarousels';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import LocalLocationMapSection from '@/components/service-areas/LocalLocationMapSection';
+import LocationIntroMediaCard from '@/components/service-areas/LocationIntroMediaCard';
+import LocationIntroCtaPair from '@/components/service-areas/LocationIntroCtaPair';
+import FinalCtaBanner from '@/components/FinalCtaBanner';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
 
@@ -118,42 +122,26 @@ export default function ApprovedLocationTemplate({
         onOpenPhotos={() => setIsQuoteOpen(true)}
       />
 
-      {/* Breadcrumb Bar (Exact Client-Approved Style) */}
-      <div className="bg-slate-50 border-b border-slate-200 py-2.5 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto w-full max-w-screen-2xl flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-500 font-body">
-          <Link href="/" className="hover:text-royal transition-colors">
-            Home
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link href="/service-areas" className="hover:text-royal transition-colors">
-            Service Areas
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link
-            href={`/service-areas/${route.Region_Slug}`}
-            className="hover:text-royal transition-colors"
-          >
-            {route.Region}
-          </Link>
-          {route.Dynamic_Route_Pattern !== '/service-areas/[region]' && (
-            <>
-              <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-              <Link
-                href={`/service-areas/${route.Region_Slug}/${route.Municipality_Slug}`}
-                className="hover:text-royal transition-colors"
-              >
-                {route.Municipality_or_Borough}
-              </Link>
-            </>
-          )}
-          {route.Dynamic_Route_Pattern === '/service-areas/[region]/[municipality]/[location]' && (
-            <>
-              <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-              <span className="text-navy font-bold">{route.Location_Name}</span>
-            </>
-          )}
-        </div>
-      </div>
+      {/* Breadcrumb Bar */}
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Service Areas', href: '/service-areas' },
+          { label: route.Region, href: `/service-areas/${route.Region_Slug}` },
+          ...(route.Dynamic_Route_Pattern !== '/service-areas/[region]'
+            ? [
+                {
+                  label: route.Municipality_or_Borough,
+                  href: `/service-areas/${route.Region_Slug}/${route.Municipality_Slug}`,
+                },
+              ]
+            : []),
+          ...(route.Dynamic_Route_Pattern ===
+          '/service-areas/[region]/[municipality]/[location]'
+            ? [{ label: route.Location_Name }]
+            : []),
+        ]}
+      />
 
       {/* ========================================================================= */}
       {/* 1. BANNER SECTION (Client-Approved PageBanner) */}
@@ -183,7 +171,7 @@ export default function ApprovedLocationTemplate({
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 sm:py-3.5 rounded-lg bg-white text-[#003399] font-black text-sm sm:text-base shadow-xl hover:bg-slate-100 active:scale-95 transition-all duration-200 font-heading uppercase tracking-wider min-h-[44px]"
           >
             <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed flex-shrink-0" />
-            <span>{route.Banner_Primary_CTA || 'Call Us Now'}</span>
+            <span>Call Us Now</span>
           </a>
         }
         onOpenQuote={() => setIsQuoteOpen(true)}
@@ -242,46 +230,19 @@ export default function ApprovedLocationTemplate({
                 </div>
               </div>
 
-              <div className="pt-2 flex flex-wrap gap-4 font-heading">
-                <button
-                  onClick={() => setIsBookingOpen(true)}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-hvacGreen hover:bg-hvacGreen-hover text-white font-bold text-sm uppercase tracking-wider shadow-md transition-all"
-                >
-                  <Calendar className="w-4 h-4" />
-                  <span>Book Service in {route.Location_Name}</span>
-                </button>
-                <a
-                  href={PHONE_TEL}
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy font-bold text-sm uppercase tracking-wider transition-all"
-                >
-                  <Phone className="w-4 h-4 text-royal" />
-                  <span>{PHONE_NUMBER}</span>
-                </a>
-              </div>
+              <LocationIntroCtaPair
+                locationName={route.Location_Name}
+                onOpenBooking={() => setIsBookingOpen(true)}
+              />
             </div>
 
             {/* Right Image Container */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-slate-100 bg-slate-100 aspect-[4/3] sm:aspect-[16/11]">
-                <Image
-                  src={introImage}
-                  alt={introAlt}
-                  title={route.Image_Title_Attribute || route.Location_Name}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-transparent to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-white/20">
-                  <p className="text-xs font-black text-royal uppercase tracking-wider font-heading">
-                    24/7 {route.Location_Name} Dispatch
-                  </p>
-                  <p className="text-sm font-bold text-navy font-body mt-0.5">
-                    Residential &amp; commercial HVAC and plumbing diagnostics and installations.
-                  </p>
-                </div>
-              </div>
-            </div>
+            <LocationIntroMediaCard
+              src={introImage}
+              alt={introAlt}
+              title={route.Image_Title_Attribute || route.Location_Name}
+              locationName={route.Location_Name}
+            />
           </div>
 
           {/* Accessible Service Area Sitemap (Preserved Card Styling) */}
@@ -397,53 +358,18 @@ export default function ApprovedLocationTemplate({
       />
 
       {/* ========================================================================= */}
-      {/* 6. CTA SECTION (Exact Client-Approved Royal Blue Gradient) */}
+      {/* 6. CTA SECTION (Standardized Homepage CTA) */}
       {/* ========================================================================= */}
-      <section className="py-16 md:py-20 bg-gradient-to-r from-[#003399] via-[#0055E7] to-[#006BFF] text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(#00BFFF_1px,transparent_1px)] [background-size:20px_20px] opacity-10 pointer-events-none" />
-        <div className="absolute -top-24 -right-24 w-96 h-96 bg-brightRed/20 rounded-full blur-3xl pointer-events-none" />
-
-        <div className="relative mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-electric text-xs font-black uppercase tracking-wider mb-4 border border-white/15 font-heading">
-            <Clock className="w-3.5 h-3.5 text-brightYellow" />
-            <span>24/7 Fast Response Across {route.Location_Name}</span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-4 font-heading">
-            {route.Contact_Section_Heading || `Need a Reliable & Professional HVAC Service in ${route.Location_Name}`}
-          </h2>
-
-          <p className="text-base text-slate-200 max-w-2xl mx-auto leading-relaxed mb-8 font-body">
-            Contact our HVAC &amp; plumbing professionals today for dependable heating, cooling, and emergency repair services in {route.Location_Name}.
-          </p>
-
-          <div className="flex flex-wrap items-center justify-center gap-4 max-w-2xl mx-auto font-heading">
-            <button
-              onClick={() => setIsBookingOpen(true)}
-              className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-hvacGreen hover:bg-hvacGreen-hover text-white font-extrabold text-base shadow-xl active:scale-95 transition-all uppercase tracking-wide"
-            >
-              <Calendar className="w-5 h-5" />
-              <span>Book Now</span>
-            </button>
-
-            <a
-              href={PHONE_TEL}
-              className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-brightYellow hover:bg-brightYellow-hover text-navy font-black text-base shadow-xl active:scale-95 transition-all uppercase tracking-wide"
-            >
-              <Phone className="w-5 h-5 text-brightRed" />
-              <span>Call {PHONE_NUMBER}</span>
-            </a>
-
-            <button
-              onClick={() => setIsQuoteOpen(true)}
-              className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-royal hover:bg-royal-hover text-white font-extrabold text-base shadow-xl border border-white/20 active:scale-95 transition-all uppercase tracking-wide"
-            >
-              <FileText className="w-5 h-5" />
-              <span>Get A Free Quote</span>
-            </button>
-          </div>
-        </div>
-      </section>
+      <FinalCtaBanner
+        badgeText={`24/7 Fast Response Across ${route.Location_Name}`}
+        heading={
+          route.Contact_Section_Heading ||
+          `Need a Reliable & Professional HVAC Service in ${route.Location_Name}`
+        }
+        description={`Contact our HVAC & plumbing professionals today for dependable heating, cooling, and emergency repair services in ${route.Location_Name}.`}
+        onOpenBooking={() => setIsBookingOpen(true)}
+        onOpenQuote={() => setIsQuoteOpen(true)}
+      />
 
       <Footer onSelectService={handleSelectServiceByName} onOpenArea={handleSelectAreaByName} />
 

@@ -57,7 +57,7 @@ export default function LocalLocationMapSection({
             <MapPin className="w-3.5 h-3.5 text-royal" />
             <span>{route.Location_Name} Service Area Map</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-black text-navy tracking-tight font-heading mb-3">
+          <h2 className="type-h2 text-navy mb-3">
             Our {route.Location_Name} HVAC Service Area &amp; Nearby Locations
           </h2>
           <p className="text-sm sm:text-base text-slate-600 font-body">

@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -32,6 +33,7 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
@@ -132,21 +134,13 @@ export default function MiniSplitsPage() {
       />
 
       {/* BREADCRUMB */}
-      <div className="bg-slate-100 border-b border-slate-200/80 py-2.5 text-xs text-slate-600 font-body">
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 font-medium">
-          <Link href="/" className="hover:text-royal transition-colors">
-            Home
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link href="/#services" className="hover:text-royal transition-colors">
-            Cooling Services
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-navy font-bold">
-            Mini Splits – Ductless Heat Pumps and Air Conditioners
-          </span>
-        </div>
-      </div>
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Cooling Services', href: '/#services' },
+          { label: 'Mini Splits – Ductless Heat Pumps and Air Conditioners' },
+        ]}
+      />
 
       {/* ==============================================================
           1. BANNER / HERO SECTION (Homepage Hero Design & Structure)
@@ -193,16 +187,13 @@ export default function MiniSplitsPage() {
               </p>
 
               {/* Supporting Points 1 & 2 */}
-              <div className="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-4 mb-3 sm:mb-4 text-xs sm:text-sm font-semibold text-slate-100 font-body">
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-white/15">
-                  <CheckCircle2 className="w-4 h-4 text-brightYellow flex-shrink-0" />
-                  <span>Professional & Reliable Technicians</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-white/15">
-                  <CheckCircle2 className="w-4 h-4 text-brightYellow flex-shrink-0" />
-                  <span>24 Hours Emergency Service Available</span>
-                </div>
-              </div>
+              <HeroFeatureBadges
+                className="mb-3 sm:mb-4"
+                items={[
+                  { text: 'Professional & Reliable Technicians', icon: <CheckCircle2 className="w-4 h-4 text-brightYellow shrink-0" /> },
+                  { text: '24 Hours Emergency Service Available', icon: <CheckCircle2 className="w-4 h-4 text-brightYellow shrink-0" /> },
+                ]}
+              />
 
               {/* Exact Additional text */}
               <p className="text-sm sm:text-base font-semibold text-brightYellow mb-5 sm:mb-6 font-body">

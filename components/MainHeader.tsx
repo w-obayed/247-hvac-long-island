@@ -1,10 +1,10 @@
-'use client';
+"use client";
 
-import React from 'react';
-import Link from 'next/link';
-import BrandLogo from './BrandLogo';
-import { Phone, Clock, FileText, Wrench } from 'lucide-react';
-import { PHONE_NUMBER, PHONE_TEL } from '@/lib/utils';
+import React from "react";
+import Link from "next/link";
+import BrandLogo from "./BrandLogo";
+import { Phone, Clock, FileText, Wrench } from "lucide-react";
+import { PHONE_NUMBER, PHONE_TEL } from "@/lib/utils";
 
 interface MainHeaderProps {
   onOpenQuote: () => void;
@@ -33,7 +33,7 @@ export default function MainHeader({
             <div className="flex sm:hidden items-center gap-2">
               <a
                 href={PHONE_TEL}
-                className="flex items-center justify-center w-10 h-10 rounded-full bg-brightRed text-white shadow-md active:scale-95 transition-transform"
+                className="flex items-center justify-center w-10 h-10 -mt-1.5 rounded-full bg-brightRed text-white shadow-md active:scale-95 transition-transform"
                 title="Call 24/7 HVAC Emergency"
               >
                 <Phone className="w-5 h-5 fill-current" />

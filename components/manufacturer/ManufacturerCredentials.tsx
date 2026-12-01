@@ -21,7 +21,7 @@ export default function ManufacturerCredentials({
           <Award className="w-4 h-4" />
           <span>Credentials &amp; Verification</span>
         </div>
-        <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-4">
+        <h2 className="type-h2 text-navy mb-4">
           {manufacturer.name} Credentials &amp; Service Qualifications
         </h2>
 

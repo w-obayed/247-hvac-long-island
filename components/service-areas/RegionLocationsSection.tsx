@@ -107,7 +107,7 @@ export default function RegionLocationsSection({
             <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
               {region.Location_Name} Service Territory ({totalRegionLocations} Locations)
             </span>
-            <h2 className="text-3xl sm:text-4xl font-black text-navy tracking-tight mb-3 font-heading">
+            <h2 className="type-h2 text-navy mb-3">
               {region.Location_Name} Communities &amp; Neighborhoods We Serve
             </h2>
             <p className="text-base text-slate-600 font-body leading-relaxed">

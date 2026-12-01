@@ -70,7 +70,7 @@ export default function MunicipalityLocationsSection({
             <span className="text-xs uppercase tracking-widest font-black text-royal mb-2 block font-heading">
               {municipality.Location_Name} Service Territory ({childLocations.length} Locations)
             </span>
-            <h2 className="text-3xl sm:text-4xl font-black text-navy tracking-tight mb-3 font-heading">
+            <h2 className="type-h2 text-navy mb-3">
               {municipality.Location_Name} Communities &amp; Villages We Serve
             </h2>
             <p className="text-base text-slate-600 font-body leading-relaxed">

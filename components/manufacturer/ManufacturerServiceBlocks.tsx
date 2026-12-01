@@ -46,7 +46,7 @@ function ServiceBucketSection({
           {icon}
           <span>{eyebrow}</span>
         </div>
-        <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-2">
+        <h2 className="type-h2 text-navy mb-2">
           {title}
         </h2>
         <p className="text-sm sm:text-base text-slate-600 font-body max-w-3xl mb-7">
@@ -100,7 +100,7 @@ export default function ManufacturerServiceBlocks({
             <Info className="w-4 h-4" />
             <span>Brand Overview</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-6">
+          <h2 className="type-h2 text-navy mb-6">
             About {manufacturer.name} HVAC Equipment
           </h2>
 
@@ -140,7 +140,7 @@ export default function ManufacturerServiceBlocks({
             <Layers className="w-4 h-4" />
             <span>Equipment Categories</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-6">
+          <h2 className="type-h2 text-navy mb-6">
             {manufacturer.name} Products &amp; Systems We Service
           </h2>
 
@@ -205,7 +205,7 @@ export default function ManufacturerServiceBlocks({
             <ShieldCheck className="w-4 h-4" />
             <span>Why 247 HVAC of Long Island</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black font-heading mb-7">
+          <h2 className="type-h2 mb-7">
             Why Homeowners &amp; Businesses Choose Us for {manufacturer.name}
           </h2>
 

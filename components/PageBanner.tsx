@@ -11,6 +11,7 @@ import {
   CheckCircle2,
 } from 'lucide-react';
 import { PHONE_NUMBER, PHONE_TEL, PHONE_SMS } from '@/lib/utils';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 
 export interface BannerBullet {
   text: string;
@@ -94,9 +95,9 @@ export default function PageBanner({
           {/* Left Column: Badge, Heading, Subtitle, Description, Bullets, Additional Text, CTA Buttons */}
           <div className="lg:col-span-7 xl:col-span-8 flex flex-col items-start text-left w-full">
             {badgeText && (
-              <div className="inline-flex items-center gap-2 px-3 py-1 sm:py-1.5 rounded-2xl sm:rounded-full bg-brightRed text-white font-black text-xs uppercase tracking-wider mb-3 sm:mb-4 shadow-lg font-heading max-w-full">
-                <span className="w-2 h-2 rounded-full bg-white animate-ping flex-shrink-0" />
-                <span className="leading-snug">{badgeText}</span>
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-brightRed text-white font-black text-[10px] sm:text-xs uppercase tracking-normal sm:tracking-wider mb-3 sm:mb-4 shadow-lg font-heading max-w-full whitespace-nowrap">
+                <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-white animate-ping flex-shrink-0" />
+                <span className="leading-none truncate">{badgeText}</span>
               </div>
             )}
 
@@ -120,23 +121,7 @@ export default function PageBanner({
             )}
 
             {/* Trust Highlights / Bullet Points */}
-            {bullets && bullets.length > 0 && (
-              <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-2 sm:gap-3.5 w-full max-w-xl mb-6 sm:mb-8">
-                {bullets.map((bullet, idx) => (
-                  <div
-                    key={idx}
-                    className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10"
-                  >
-                    {bullet.icon || (
-                      <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                    )}
-                    <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                      {bullet.text}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
+            <HeroFeatureBadges items={bullets || []} className="mb-6 sm:mb-8" />
 
             {/* Optional Additional Supporting Text */}
             {additionalText && (
