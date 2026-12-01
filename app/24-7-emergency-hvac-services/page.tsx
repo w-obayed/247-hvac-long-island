@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -30,6 +31,7 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import AllLocationsDirectory from '@/components/service-areas/AllLocationsDirectory';
 import Footer from '@/components/Footer';
@@ -165,15 +167,12 @@ export default function EmergencyHvacServicesPage() {
       />
 
       {/* BREADCRUMB */}
-      <div className="bg-slate-100 border-b border-slate-200/80 py-2.5 text-xs text-slate-600 font-body">
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 font-medium">
-          <Link href="/" className="hover:text-royal transition-colors">
-            Home
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-navy font-bold">24-7 Emergency HVAC Services</span>
-        </div>
-      </div>
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: '24-7 Emergency HVAC Services' },
+        ]}
+      />
 
       {/* ==============================================================
           1. BANNER / HERO SECTION
@@ -218,16 +217,13 @@ export default function EmergencyHvacServicesPage() {
               </p>
 
               {/* Highlights */}
-              <div className="flex flex-col sm:flex-row flex-wrap gap-2.5 sm:gap-3.5 mb-4 text-xs sm:text-sm font-semibold text-slate-100 font-body">
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-white/15">
-                  <CheckCircle2 className="w-4 h-4 text-brightYellow flex-shrink-0" />
-                  <span>Professional & Reliable Technicians</span>
-                </div>
-                <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-3 py-1.5 rounded-lg border border-white/15">
-                  <Clock className="w-4 h-4 text-brightYellow flex-shrink-0" />
-                  <span>True 24 Hours Emergency Service</span>
-                </div>
-              </div>
+              <HeroFeatureBadges
+                className="mb-4"
+                items={[
+                  { text: 'Professional & Reliable Technicians', icon: <CheckCircle2 className="w-4 h-4 text-brightYellow shrink-0" /> },
+                  { text: 'True 24 Hours Emergency Service', icon: <Clock className="w-4 h-4 text-brightYellow shrink-0" /> },
+                ]}
+              />
 
               {/* Exact Supporting Text */}
               <p className="text-sm sm:text-base font-semibold text-brightYellow mb-5 sm:mb-6 font-body">

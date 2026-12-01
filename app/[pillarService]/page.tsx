@@ -12,7 +12,7 @@ import {
   getRegionHubs,
 } from '@/lib/routing';
 import { getServiceContent, getOtherPillarHubs } from '@/lib/service-content';
-import { getManufacturersForService } from '@/lib/manufacturers';
+import { getAllManufacturers } from '@/lib/manufacturers';
 
 export const dynamicParams = false;
 
@@ -69,12 +69,6 @@ export default function PillarHubPage({
   );
 
   const pillarServices = getServicesForPillar(service.Pillar_Slug);
-  const mfgById = new Map<string, ReturnType<typeof getManufacturersForService>[number]>();
-  for (const srv of pillarServices) {
-    for (const mfg of getManufacturersForService(srv.Service_ID)) {
-      if (!mfgById.has(mfg.id)) mfgById.set(mfg.id, mfg);
-    }
-  }
 
   return (
     <>
@@ -84,7 +78,7 @@ export default function PillarHubPage({
         content={content}
         relatedServices={pillarServices}
         otherPillarHubs={getOtherPillarHubs(service.Pillar_Slug)}
-        relatedManufacturers={Array.from(mfgById.values())}
+        relatedManufacturers={getAllManufacturers()}
         regionHubs={getRegionHubs()}
         imageAvailable={imageAvailable}
       />

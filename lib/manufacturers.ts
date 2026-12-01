@@ -26,13 +26,21 @@ const MANUFACTURER_HERO_OVERRIDES: Record<string, string> = {
   'a-o-smith': '/247 havc/boiler-water-heater/278da669-a5fc-4950-8e6f-8bd0a60a9768.jpg',
 };
 
+const MANUFACTURER_LOGO_OVERRIDES: Record<string, string> = {
+  tcl: '/image-website/manufacturers/tcl-logo.svg',
+  navien: '/image-website/manufacturers/navien-logo.svg',
+  'weil-mclain': '/image-website/manufacturers/weil-mclain-logo.svg',
+  williamson: '/image-website/manufacturers/williamson-logo.svg',
+  'a-o-smith': '/image-website/manufacturers/a-o-smith-logo.svg',
+};
+
 const manufacturers = (manufacturersData as ManufacturerRecord[])
   .filter((m) => m.published)
-  .map((m) =>
-    MANUFACTURER_HERO_OVERRIDES[m.slug]
-      ? { ...m, heroImage: MANUFACTURER_HERO_OVERRIDES[m.slug] }
-      : m
-  );
+  .map((m) => ({
+    ...m,
+    logo: m.logo || MANUFACTURER_LOGO_OVERRIDES[m.slug] || null,
+    heroImage: MANUFACTURER_HERO_OVERRIDES[m.slug] || m.heroImage,
+  }));
 const serviceMappings = serviceMapData as ManufacturerServiceMapping[];
 const locationMappings = locationMapData as ManufacturerLocationMapping[];
 

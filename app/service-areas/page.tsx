@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -27,6 +28,7 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import AllLocationsDirectory from '@/components/service-areas/AllLocationsDirectory';
 import ServiceCategoriesCarousels from '@/components/service-areas/ServiceCategoriesCarousels';
 import ServiceAreasOverviewMap from '@/components/service-areas/ServiceAreasOverviewMap';
@@ -158,6 +160,13 @@ export default function ServiceAreasPage() {
         onOpenPhotos={() => setIsQuoteOpen(true)}
       />
 
+      {/* BREADCRUMB */}
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Service Areas' },
+        ]}
+      />
       {/* ==============================================================
           2. HERO / BANNER SECTION (Exact Homepage Hero Structure & Styling)
          ============================================================== */}
@@ -210,24 +219,15 @@ export default function ServiceAreasPage() {
               </p>
 
               {/* Trust Highlights */}
-              <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-2.5 sm:gap-3.5 w-full max-w-xl mb-6 sm:mb-8 font-heading">
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3.5 py-2.5 rounded-lg border border-white/10">
-                  <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white">Licensed & Insured Across NY</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3.5 py-2.5 rounded-lg border border-white/10">
-                  <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white">24/7 Emergency Dispatch</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3.5 py-2.5 rounded-lg border border-white/10">
-                  <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white">Heating & Boiler Specialists</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3.5 py-2.5 rounded-lg border border-white/10">
-                  <Snowflake className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white">AC & Mini-Split Experts</span>
-                </div>
-              </div>
+              <HeroFeatureBadges
+                className="mb-6 sm:mb-8"
+                items={[
+                  { text: 'Licensed & Insured Across NY', icon: <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" /> },
+                  { text: '24/7 Emergency Dispatch', icon: <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow shrink-0" /> },
+                  { text: 'Heating & Boiler Specialists', icon: <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed shrink-0" /> },
+                  { text: 'AC & Mini-Split Experts', icon: <Snowflake className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" /> },
+                ]}
+              />
 
               {/* Action Buttons: Call Us Now, Get A Free Quote, Book An Appointment */}
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 w-full sm:w-auto font-heading">

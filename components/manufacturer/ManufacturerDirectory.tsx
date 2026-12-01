@@ -2,10 +2,11 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { ChevronRight, ArrowRight, CheckCircle2, Phone, Calendar } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Phone, Calendar } from 'lucide-react';
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import FinalCtaBanner from '@/components/FinalCtaBanner';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
@@ -68,27 +69,18 @@ export default function ManufacturerDirectory({
         onOpenPhotos={() => setIsQuoteOpen(true)}
       />
 
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Manufacturers' },
+        ]}
+      />
+
       {/* Directory Hero */}
       <section className="relative bg-[#0055E7] text-white py-12 sm:py-16">
         <div className="absolute inset-0 bg-gradient-to-r from-[#003399] via-[#0055E7] to-[#006BFF] opacity-90 pointer-events-none" />
         <div className="relative mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 z-10">
-          <nav aria-label="Breadcrumb" className="mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-slate-200 font-body">
-              <li>
-                <Link href="/" className="hover:text-white hover:underline">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">
-                <ChevronRight className="w-3.5 h-3.5 text-electric" />
-              </li>
-              <li className="text-white font-semibold" aria-current="page">
-                Manufacturers
-              </li>
-            </ol>
-          </nav>
-
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black font-heading tracking-tight mb-4">
+          <h1 className="type-h1 mb-4">
             HVAC &amp; Water Heater Manufacturers We Service
           </h1>
           <p className="text-base sm:text-lg text-slate-100 font-body max-w-3xl mb-6">
@@ -147,9 +139,9 @@ export default function ManufacturerDirectory({
                       )}
                     </div>
 
-                    <h2 className="text-xl font-black text-navy group-hover:text-royal font-heading mb-1">
+                    <h3 className="type-h3 font-black text-navy group-hover:text-royal mb-1">
                       {mfg.name}
-                    </h2>
+                    </h3>
                     <p className="text-xs font-bold text-royal uppercase tracking-wider font-heading mb-2">
                       {mfg.tagline}
                     </p>

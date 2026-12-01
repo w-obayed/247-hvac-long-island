@@ -91,7 +91,7 @@ export default function ServiceAreasSection({ onSelectArea }: ServiceAreasSectio
               </div>
 
               {/* Heading */}
-              <h2 className="text-3xl sm:text-3xl lg:text-4xl font-black text-white tracking-tight leading-[1.15] mb-3.5 sm:mb-4 font-heading">
+              <h2 className="type-h2 text-white mb-3.5 sm:mb-4">
                 Service Areas
               </h2>
 

@@ -23,39 +23,64 @@
   --hvac-green: var(--brand-green);
 }
 
-html {
-  scroll-behavior: smooth;
-  font-family: var(--font-inter), sans-serif;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-inter), sans-serif;
+  }
+
+  body {
+    color: var(--brand-dark-text);
+    background-color: #ffffff;
+    overflow-x: hidden;
+    font-family: var(--font-inter), sans-serif;
+  }
+
+  /* Headings & interactive action typography: Roboto Condensed */
+  h1, h2, h3, h4, h5, h6, button {
+    font-family: var(--font-roboto-condensed), sans-serif;
+  }
+
+  /* Form inputs & descriptions: Inter */
+  input, textarea, select, label, p {
+    font-family: var(--font-inter), sans-serif;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
 }
 
-body {
-  color: var(--brand-dark-text);
-  background-color: #ffffff;
-  overflow-x: hidden;
-  font-family: var(--font-inter), sans-serif;
-}
+@layer components {
+  /* Centralized Responsive Typography Scale (Mobile-first) */
+  .type-h1 {
+    @apply font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.15] sm:leading-[1.12];
+  }
 
-/* Headings & interactive action typography: Roboto Condensed */
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-roboto-condensed), sans-serif;
-}
+  .type-h2 {
+    @apply font-heading text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-[1.2];
+  }
 
-h3 {
-  font-size: 24px;
-}
+  .type-h3 {
+    @apply font-heading text-xl sm:text-2xl font-bold leading-snug;
+  }
 
-button {
-  font-family: var(--font-roboto-condensed), sans-serif;
-}
+  .type-h4 {
+    @apply font-heading text-base sm:text-lg font-bold leading-snug;
+  }
 
-/* Form inputs & descriptions: Inter */
-input, textarea, select, label, p {
-  font-family: var(--font-inter), sans-serif;
-}
+  .type-eyebrow {
+    @apply font-heading text-xs uppercase tracking-widest font-black;
+  }
 
-p {
-  font-size: 16px;
-  line-height: 1.6;
+  .type-lead {
+    @apply font-body text-base sm:text-lg leading-relaxed;
+  }
+
+  .type-body {
+    @apply font-body text-sm sm:text-base leading-relaxed;
+  }
 }
 
 /* Explicit typography utility classes */

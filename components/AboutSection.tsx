@@ -29,7 +29,7 @@ export default function AboutSection({ onOpenBooking, onOpenQuote }: AboutSectio
   const trustCards = [
     {
       title: 'Experienced HVAC Professionals',
-      description: 'Over 30 years of hands-on heating, cooling, and ventilation expertise across Long Island.',
+      description: 'Over 55 years of hands-on heating, cooling, and ventilation expertise across Long Island.',
       icon: UserCheck,
       color: 'text-[#006BFF]',
       bg: 'bg-[#EAF4FF]',
@@ -72,12 +72,12 @@ export default function AboutSection({ onOpenBooking, onOpenQuote }: AboutSectio
               About 247 HVAC of Long Island
             </span>
 
-            <h2 className="text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-navy tracking-tight leading-tight mb-4 sm:mb-5 font-heading">
+            <h2 className="type-h2 text-navy mb-4 sm:mb-5">
               Your Trusted HVAC Contractors in <span className="text-royal">Long Island</span>
             </h2>
 
             <p className="text-base text-slate-600 leading-relaxed mb-5 sm:mb-6 font-body">
-              For over 30 years, our team has been serving homes and businesses as trusted HVAC contractors in Long Island. We are committed to providing dependable heating and cooling solutions with a strong focus on customer service and quality workmanship. Our fully licensed technicians handle residential and commercial HVAC needs, including repairs, installations, and system replacements, along with professional air conditioning services across Long Island. Over the years, we’ve proudly helped thousands of Long Island homeowners and businesses with fast response times, honest pricing, and reliable service in every season.
+              For over 55 years, our team has been serving homes and businesses as trusted HVAC contractors in Long Island. We are committed to providing dependable heating and cooling solutions with a strong focus on customer service and quality workmanship. Our fully licensed technicians handle residential and commercial HVAC needs, including repairs, installations, and system replacements, along with professional air conditioning services across Long Island. Over the years, we’ve proudly helped thousands of Long Island homeowners and businesses with fast response times, honest pricing, and reliable service in every season.
             </p>
 
             {/* Checklist */}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80" role="img" aria-label="TCL Logo">
+  <rect width="240" height="80" fill="none"/>
+  <rect x="38" y="14" width="164" height="52" rx="10" fill="#E60012"/>
+  <text x="120" y="51" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="34" letter-spacing="3" fill="#FFFFFF">TCL</text>
+</svg>

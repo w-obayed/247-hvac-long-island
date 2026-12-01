@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80" width="260" height="80" role="img" aria-label="Navien Logo">
+  <rect width="260" height="80" fill="none"/>
+  <circle cx="38" cy="40" r="16" fill="#005EB8"/>
+  <path d="M31 45 L38 30 L45 45" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="49" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="32" letter-spacing="0.5" fill="#005EB8">Navien</text>
+</svg>

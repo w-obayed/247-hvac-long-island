@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 import Image from 'next/image';
 import Link from 'next/link';
 import {
@@ -34,6 +35,7 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
@@ -170,19 +172,13 @@ export default function FurnaceInstallationRepairReplacementPage() {
       />
 
       {/* BREADCRUMB */}
-      <div className="bg-slate-100 border-b border-slate-200/80 py-2.5 text-xs text-slate-600 font-body">
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 font-medium">
-          <Link href="/" className="hover:text-royal transition-colors">
-            Home
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <Link href="/#services" className="hover:text-royal transition-colors">
-            Heating Services
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-navy font-bold">Furnace Installation, Repair & Replacement</span>
-        </div>
-      </div>
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Heating Services', href: '/#services' },
+          { label: 'Furnace Installation, Repair & Replacement' },
+        ]}
+      />
 
       {/* ==============================================================
           1. BANNER / HERO SECTION (Homepage Hero Design & Structure)
@@ -235,24 +231,15 @@ export default function FurnaceInstallationRepairReplacementPage() {
               </div>
 
               {/* Supporting Points / Trust Highlights */}
-              <div className="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 gap-2 sm:gap-3.5 w-full max-w-xl mb-6 sm:mb-8">
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">Professional & Reliable Technicians</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">24 Hours Emergency Service Available</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">High-Efficiency Heating Replacements</span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-lg border border-white/10">
-                  <Wrench className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">All Major Gas & Oil Brands Serviced</span>
-                </div>
-              </div>
+              <HeroFeatureBadges
+                className="mb-6 sm:mb-8"
+                items={[
+                  { text: 'Professional & Reliable Technicians', icon: <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" /> },
+                  { text: '24 Hours Emergency Service Available', icon: <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow shrink-0" /> },
+                  { text: 'High-Efficiency Heating Replacements', icon: <Flame className="w-4 h-4 sm:w-5 sm:h-5 text-brightRed shrink-0" /> },
+                  { text: 'All Major Gas & Oil Brands Serviced', icon: <Wrench className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" /> },
+                ]}
+              />
 
               {/* Action Buttons: Call Us Now & Get A Free Quote */}
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3.5 w-full sm:w-auto font-heading">
