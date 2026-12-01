@@ -27,7 +27,7 @@ export default function EmergencySection({ onOpenBooking }: EmergencySectionProp
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Content — Signs Your HVAC System May Need Attention */}
             <div className="lg:col-span-8">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#003399] tracking-tight leading-tight mb-4 font-heading">
+              <h2 className="type-h2 text-[#003399] mb-4">
                 Signs Your HVAC System May Need Attention
               </h2>
 

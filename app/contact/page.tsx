@@ -24,7 +24,9 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import PageBanner from '@/components/PageBanner';
+import FinalCtaBanner from '@/components/FinalCtaBanner';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
 
@@ -135,18 +137,12 @@ export default function ContactPage() {
       />
 
       {/* BREADCRUMB */}
-      <nav
-        aria-label="Breadcrumb"
-        className="bg-slate-100 border-b border-slate-200/80 py-2.5 text-xs text-slate-600 font-body"
-      >
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 font-medium">
-          <Link href="/" className="hover:text-royal transition-colors">
-            Home
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
-          <span className="text-navy font-bold">Contact Us</span>
-        </div>
-      </nav>
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Contact Us' },
+        ]}
+      />
 
       {/* ========================================================================= */}
       {/* 1. BANNER SECTION (EXACT HOMEPAGE BANNER DESIGN REPLICATED) */}
@@ -180,7 +176,7 @@ export default function ContactPage() {
                   <span>Prompt Response Guarantee</span>
                 </div>
                 {/* Exact Heading */}
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy font-heading tracking-tight">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy font-heading tracking-tight">
                   Contact Form
                 </h2>
                 <p className="text-sm text-slate-600 font-body mt-1">
@@ -443,7 +439,7 @@ export default function ContactPage() {
                     Direct Contact
                   </span>
                   {/* Exact Heading */}
-                  <h2 className="text-2xl sm:text-3xl font-black text-white font-heading tracking-tight">
+                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white font-heading tracking-tight">
                     HVAC Service
                   </h2>
                 </div>
@@ -564,43 +560,13 @@ export default function ContactPage() {
       {/* ========================================================================= */}
       {/* 4. CTA SECTION */}
       {/* ========================================================================= */}
-      <section className="py-16 md:py-20 bg-gradient-to-r from-[#003399] via-[#0055E7] to-[#006BFF] text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(#00BFFF_1px,transparent_1px)] [background-size:20px_20px] opacity-10 pointer-events-none" />
-        <div className="absolute -top-24 -right-24 w-96 h-96 bg-brightRed/20 rounded-full blur-3xl pointer-events-none" />
-
-        <div className="relative mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-electric text-xs font-black uppercase tracking-wider mb-4 border border-white/15 font-heading">
-            <Clock className="w-3.5 h-3.5 text-brightYellow" />
-            <span>24/7 Fast Response Across Long Island</span>
-          </div>
-
-          {/* Exact Heading */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight mb-4 font-heading">
-            Need a Reliable &amp; Professional HVAC Service - 24/7 Emergency
-          </h2>
-          <p className="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed mb-8 font-body">
-            Speak directly with our Long Island technicians for prompt heating and air conditioning repair or a free quote.
-          </p>
-
-          <div className="flex flex-wrap items-center justify-center gap-4 max-w-2xl mx-auto font-heading">
-            <a
-              href={PHONE_TEL}
-              className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-brightYellow hover:bg-brightYellow-hover text-navy font-black text-base shadow-xl active:scale-95 transition-all font-heading uppercase tracking-wide"
-            >
-              <Phone className="w-5 h-5 text-brightRed" />
-              <span>Call Now: (516) 717-7515</span>
-            </a>
-
-            <button
-              onClick={() => setIsQuoteOpen(true)}
-              className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-royal hover:bg-royal-hover text-white font-extrabold text-base shadow-xl border border-white/20 active:scale-95 transition-all font-heading uppercase tracking-wide"
-            >
-              <FileText className="w-5 h-5" />
-              <span>Get A Free Quote</span>
-            </button>
-          </div>
-        </div>
-      </section>
+      <FinalCtaBanner
+        badgeText="24/7 Fast Response Across Long Island"
+        heading="Need a Reliable & Professional HVAC Service - 24/7 Emergency"
+        description="Speak directly with our Long Island technicians for prompt heating and air conditioning repair or a free quote."
+        onOpenBooking={() => setIsBookingOpen(true)}
+        onOpenQuote={() => setIsQuoteOpen(true)}
+      />
 
       {/* FOOTER */}
       <Footer

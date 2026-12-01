@@ -37,7 +37,7 @@ export default function ManufacturerRelatedAndAreas({
               <Wrench className="w-4 h-4" />
               <span>Connected Services</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-2">
+            <h2 className="type-h2 text-navy mb-2">
               Related {manufacturer.name} HVAC Services
             </h2>
             <p className="text-sm sm:text-base text-slate-600 font-body mb-7 max-w-3xl">
@@ -81,7 +81,7 @@ export default function ManufacturerRelatedAndAreas({
             <MapPin className="w-4 h-4" />
             <span>Service Coverage</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-2">
+          <h2 className="type-h2 text-navy mb-2">
             {manufacturer.name} Service Areas Across Long Island &amp; NYC
           </h2>
           <p className="text-sm sm:text-base text-slate-600 font-body mb-6 max-w-3xl">
@@ -132,7 +132,7 @@ export default function ManufacturerRelatedAndAreas({
               <HelpCircle className="w-4 h-4" />
               <span>Frequently Asked Questions</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-6">
+            <h2 className="type-h2 text-navy mb-6">
               {manufacturer.name} Service &amp; Equipment FAQs
             </h2>
 

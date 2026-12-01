@@ -16,6 +16,7 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import PageBanner from '@/components/PageBanner';
 import FinalCtaBanner from '@/components/FinalCtaBanner';
 import Footer from '@/components/Footer';
@@ -125,6 +126,13 @@ export default function BusinessListingsPage() {
         onOpenPhotos={() => setIsQuoteOpen(true)}
       />
 
+      {/* BREADCRUMB */}
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          { label: 'Business Listings' },
+        ]}
+      />
       <PageBanner
         id="business-listings-banner"
         badgeText="Online Business Directory Profiles"
@@ -152,7 +160,7 @@ export default function BusinessListingsPage() {
                   <Building2 className="w-3.5 h-3.5 text-[#006BFF]" />
                   <span>{PUBLIC_BUSINESS_LISTINGS.length} Published Business Listings</span>
                 </div>
-                <h2 className="text-2xl sm:text-3xl font-black text-navy tracking-tight font-heading">
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy tracking-tight font-heading">
                   Verified Directory &amp; Platform Profiles
                 </h2>
                 <p className="text-sm sm:text-base text-slate-600 mt-1 font-body">

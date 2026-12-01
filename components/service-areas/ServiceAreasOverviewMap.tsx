@@ -66,7 +66,7 @@ export default function ServiceAreasOverviewMap() {
             <MapPin className="w-3.5 h-3.5 text-royal" />
             <span>Interactive Territory Map</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-black text-navy tracking-tight font-heading mb-3">
+          <h2 className="type-h2 text-navy mb-3">
             Long Island &amp; New York City Service Area Map
           </h2>
           <p className="text-sm sm:text-base text-slate-600 font-body">

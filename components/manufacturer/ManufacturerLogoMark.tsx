@@ -31,6 +31,7 @@ export default function ManufacturerLogoMark({
             src={logo}
             alt={logoAlt}
             fill
+            unoptimized={logo.endsWith('.svg')}
             sizes="220px"
             className="object-contain object-center"
           />

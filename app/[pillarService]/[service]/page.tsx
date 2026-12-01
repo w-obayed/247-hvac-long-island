@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ServicePageBlueprint from '@/components/service/ServicePageBlueprint';
 import ServiceStructuredData from '@/components/seo/ServiceStructuredData';
-import { getManufacturersForService } from '@/lib/manufacturers';
+import { getAllManufacturers } from '@/lib/manufacturers';
 import { getServiceContent } from '@/lib/service-content';
 import {
   isAllowedPillarSlug,
@@ -77,7 +77,7 @@ export default function CanonicalServicePage({
     .filter((item) => item.Service_ID !== srv.Service_ID)
     .slice(0, 6);
 
-  const relatedManufacturers = getManufacturersForService(srv.Service_ID);
+  const relatedManufacturers = getAllManufacturers();
 
   return (
     <>

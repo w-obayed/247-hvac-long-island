@@ -22,13 +22,16 @@ import {
 import ManufacturerStrip from '@/components/ManufacturerStrip';
 import MainHeader from '@/components/MainHeader';
 import Navbar from '@/components/Navbar';
+import Breadcrumb from '@/components/Breadcrumb';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
 import ServiceCarousel from '@/components/service/ServiceCarousel';
 import RelatedServicesCarousel from '@/components/service/RelatedServicesCarousel';
 import ServiceFAQSection from '@/components/service/ServiceFAQSection';
+import HeroFeatureBadges from '@/components/HeroFeatureBadges';
 import ManufacturerCarousel from '@/components/manufacturer/ManufacturerCarousel';
+import FinalCtaBanner from '@/components/FinalCtaBanner';
 import QuoteModal from '@/components/Modals/QuoteModal';
 import BookingModal from '@/components/Modals/BookingModal';
 import CouponModal from '@/components/Modals/CouponModal';
@@ -115,6 +118,18 @@ export default function ServicePageBlueprint({
         onOpenPhotos={() => setIsQuoteOpen(true)}
       />
 
+      <Breadcrumb
+        items={[
+          { label: 'Home', href: '/' },
+          ...(isHub
+            ? [{ label: service.Primary_Pillar }]
+            : [
+                { label: service.Primary_Pillar, href: `/${service.Pillar_Slug}` },
+                { label: service.Service_Name },
+              ]),
+        ]}
+      />
+
       {/* Section 01 — Homepage-Style Service / Category Banner */}
       <section className="relative bg-[#0055E7] text-white overflow-hidden py-8 sm:py-12 md:py-16 lg:py-20">
         {/* Background Banner Image with Homepage-Style Soft Gradient Blend */}
@@ -136,34 +151,6 @@ export default function ServicePageBlueprint({
         <div className="absolute inset-0 bg-[radial-gradient(#006BFF_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none z-10" />
 
         <div className="relative mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 z-20">
-          <nav aria-label="Breadcrumb" className="mb-4">
-            <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-slate-200 font-body">
-              <li>
-                <Link href="/" className="hover:text-white hover:underline">
-                  Home
-                </Link>
-              </li>
-              <li aria-hidden="true">
-                <ChevronRight className="w-3.5 h-3.5 text-electric" />
-              </li>
-              <li>
-                <Link href={`/${service.Pillar_Slug}`} className="hover:text-white hover:underline">
-                  {service.Primary_Pillar}
-                </Link>
-              </li>
-              {!isHub && (
-                <>
-                  <li aria-hidden="true">
-                    <ChevronRight className="w-3.5 h-3.5 text-electric" />
-                  </li>
-                  <li aria-current="page" className="font-bold text-white">
-                    {service.Service_Name}
-                  </li>
-                </>
-              )}
-            </ol>
-          </nav>
-
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Column */}
             <div className="lg:col-span-7 xl:col-span-8 flex flex-col items-start text-left w-full">
@@ -181,20 +168,18 @@ export default function ServicePageBlueprint({
               </p>
 
               {/* Four Trust Highlights */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 w-full max-w-xl mb-6 sm:mb-8">
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3.5 py-2.5 rounded-lg border border-white/10">
-                  <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                    Residential &amp; Commercial
-                  </span>
-                </div>
-                <div className="flex items-center gap-2.5 bg-white/10 backdrop-blur-sm px-3.5 py-2.5 rounded-lg border border-white/10">
-                  <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow flex-shrink-0" />
-                  <span className="text-xs sm:text-sm font-bold text-white font-heading">
-                    24/7 Emergency Dispatch
-                  </span>
-                </div>
-              </div>
+              <HeroFeatureBadges
+                items={[
+                  {
+                    text: 'Residential & Commercial',
+                    icon: <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-electric shrink-0" />,
+                  },
+                  {
+                    text: '24/7 Emergency Dispatch',
+                    icon: <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-brightYellow shrink-0" />,
+                  },
+                ]}
+              />
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto font-heading">
                 <button
@@ -221,9 +206,9 @@ export default function ServicePageBlueprint({
                 <p className="text-xs uppercase tracking-wider font-extrabold text-electric font-heading mb-1">
                   24/7 Local Dispatch
                 </p>
-                <h2 className="text-2xl font-bold text-white font-heading mb-2.5">
+                <h3 className="type-h3 text-white mb-2.5">
                   {displayName}
-                </h2>
+                </h3>
                 <p className="text-xs text-slate-200 font-body mb-4 leading-relaxed">
                   Serving Nassau County, Suffolk County, and all 5 NYC boroughs with
                   upfront estimates and responsive field technicians.
@@ -253,7 +238,7 @@ export default function ServicePageBlueprint({
               <span className="text-xs uppercase tracking-widest font-black text-royal font-heading">
                 {service.Subcategory} • {service.Primary_Pillar}
               </span>
-              <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mt-1 mb-4">
+              <h2 className="type-h2 text-navy mt-1 mb-4">
                 {content.introHeading}
               </h2>
               <div className="space-y-4 text-base text-slate-600 leading-relaxed font-body mb-6">
@@ -311,7 +296,7 @@ export default function ServicePageBlueprint({
         <section className="py-12 sm:py-16 bg-[#EAF4FF]/45 text-slate-800 border-b border-slate-200">
           <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
-              <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading">
+              <h2 className="type-h2 text-navy">
                 Related {service.Primary_Pillar} Services
               </h2>
               <Link
@@ -344,7 +329,7 @@ export default function ServicePageBlueprint({
             <span className="text-xs uppercase tracking-widest font-black text-royal font-heading">
               {isHub ? `${service.Primary_Pillar} Services` : 'Tailored Solutions'}
             </span>
-            <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mt-1 mb-2">
+            <h2 className="type-h2 text-navy mt-1 mb-2">
               {isHub ? hubServicesHeading : content.solutionsHeading}
             </h2>
             <p className="text-sm sm:text-base text-slate-600 font-body">
@@ -390,7 +375,7 @@ export default function ServicePageBlueprint({
               <AlertTriangle className="w-4 h-4" />
               <span>Diagnostic Focus</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mt-1 mb-2">
+            <h2 className="type-h2 text-navy mt-1 mb-2">
               {content.problemsHeading}
             </h2>
             <p className="text-sm sm:text-base text-slate-600 font-body">
@@ -428,7 +413,7 @@ export default function ServicePageBlueprint({
             <ListChecks className="w-4 h-4" />
             <span>Step-by-Step Approach</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-8">
+          <h2 className="type-h2 text-navy mb-8">
             {content.processHeading}
           </h2>
 
@@ -460,7 +445,7 @@ export default function ServicePageBlueprint({
             <Layers className="w-4 h-4" />
             <span>Supported Equipment</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-7">
+          <h2 className="type-h2 text-navy mb-7">
             {content.equipmentHeading}
           </h2>
 
@@ -492,7 +477,7 @@ export default function ServicePageBlueprint({
                   <Award className="w-4 h-4" />
                   <span>Manufacturer Equipment Support</span>
                 </div>
-                <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading">
+                <h2 className="type-h2 text-navy">
                   Trusted HVAC Brands We Service
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 font-body mt-1">
@@ -523,7 +508,7 @@ export default function ServicePageBlueprint({
             <ShieldCheck className="w-4 h-4" />
             <span>Why 247 HVAC of Long Island</span>
           </div>
-          <h2 className="text-2xl sm:text-3xl font-black font-heading mb-7">
+          <h2 className="type-h2 mb-7">
             Why Property Owners Choose Us for {displayName}
           </h2>
 
@@ -562,9 +547,9 @@ export default function ServicePageBlueprint({
             <div className="flex items-center gap-3">
               <MapPin className="w-6 h-6 text-royal flex-shrink-0" />
               <div>
-                <h2 className="text-lg font-extrabold text-navy font-heading">
+                <h3 className="type-h3 text-navy">
                   {displayName} Across Long Island &amp; NYC
-                </h2>
+                </h3>
                 <p className="text-xs sm:text-sm text-slate-600 font-body">
                   Select your region to view local dispatch coverage.
                 </p>
@@ -590,7 +575,7 @@ export default function ServicePageBlueprint({
       {isHub && otherPillarHubs.length > 0 && (
         <section className="py-12 sm:py-16 bg-[#EAF4FF]/45 text-slate-800 border-b border-slate-200">
           <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
-            <h2 className="text-2xl sm:text-3xl font-black text-navy font-heading mb-6">
+            <h2 className="type-h2 text-navy mb-6">
               Related Service Categories
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -627,33 +612,12 @@ export default function ServicePageBlueprint({
       />
 
       {/* Section 13 — Final CTA */}
-      <section className="py-14 sm:py-16 bg-gradient-to-r from-[#003399] via-[#0055E7] to-[#006BFF] text-white">
-        <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black font-heading mb-3">
-            {content.finalCtaHeading}
-          </h2>
-          <p className="text-sm sm:text-base text-slate-100 font-body max-w-2xl mx-auto mb-7">
-            {content.finalCtaDescription}
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 font-heading">
-            <a
-              href={PHONE_TEL}
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-brightRed hover:bg-brightRed-hover text-white font-black text-sm sm:text-base uppercase tracking-wider shadow-lg transition-all min-h-[48px]"
-            >
-              <Phone className="w-4 h-4" />
-              <span>Call {PHONE_NUMBER}</span>
-            </a>
-            <button
-              type="button"
-              onClick={() => setIsBookingOpen(true)}
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-hvacGreen hover:bg-hvacGreen-hover text-white font-black text-sm sm:text-base uppercase tracking-wider shadow-lg transition-all min-h-[48px]"
-            >
-              <Calendar className="w-4 h-4" />
-              <span>Request Service</span>
-            </button>
-          </div>
-        </div>
-      </section>
+      <FinalCtaBanner
+        heading={content.finalCtaHeading}
+        description={content.finalCtaDescription}
+        onOpenBooking={() => setIsBookingOpen(true)}
+        onOpenQuote={() => setIsQuoteOpen(true)}
+      />
 
       <Footer onSelectService={handleSelectServiceByName} onOpenArea={handleSelectAreaByName} />
       <FloatingActionBar
