@@ -13,6 +13,7 @@ import {
   getNearbyLocations,
   getLocationCoordinates,
 } from '@/lib/routing';
+import { getLocationExtras } from '@/lib/location-extras';
 
 export const dynamicParams = false;
 
@@ -73,6 +74,7 @@ export default function LocalLocationPage({
         imageAvailable={imageAvailable}
         nearbyLocations={getNearbyLocations(route, 12)}
         currentCoordinates={getLocationCoordinates(route.Route_ID)}
+        extras={getLocationExtras(route)}
       />
     </>
   );

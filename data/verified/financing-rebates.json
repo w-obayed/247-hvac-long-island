@@ -1,0 +1,142 @@
+{
+  "financing": null,
+  "incentives": [],
+  "programs": [
+    {
+      "id": "FIN-001",
+      "verificationStatus": "Verified Official Program",
+      "programType": "Utility Rebate + On-Bill / Clean Heat",
+      "name": "PSEG Long Island — Home Comfort Heat Pump Rebates (2026)",
+      "details": "Point-of-sale / post-installation utility rebate when installed by a PSEG Long Island Participating Partner; can be paired with NYSERDA GJGNY residential financing.",
+      "interestRate": "N/A (Direct Rebate)",
+      "eligibility": "Must be a PSEG Long Island residential electric customer using a PSEG Long Island Participating Partner; equipment must meet cold-climate ENERGY STAR specs.",
+      "rebateOrIncentive": "Cold-Climate Air Source Heat Pumps: $4,000 (Market Rate), $5,000 (Moderate Income / DAC <80% AMI), $7,500 (Low Income <60% AMI). Ground Source Heat Pumps: $12,000–$24,000 (new) / $6,000–$12,000 (replacement).",
+      "officialSourceUrl": "https://www.psegliny.com/saveenergyandmoney/homeefficiency/homecomfort/heatpumps",
+      "availability": "Nassau County & Suffolk County (PSEG Long Island Territory)",
+      "applicableRegions": [
+        "Nassau County",
+        "Suffolk County"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-002",
+      "verificationStatus": "Verified Official Program",
+      "programType": "Utility Rebate",
+      "name": "PSEG Long Island — ENERGY STAR Water Heater & Smart Thermostat Rebates (2026)",
+      "details": "Direct post-purchase/installation rebate issued via check or bill credit within ~10 weeks.",
+      "interestRate": "N/A (Direct Rebate)",
+      "eligibility": "PSEG Long Island residential electric customer; Heat Pump Water Heater limit 1 per account every 5 years; Smart Thermostat limit 2 per calendar year (up to 50% of retail price).",
+      "rebateOrIncentive": "Heat Pump Water Heater: Up to $1,200; ENERGY STAR Smart Thermostat: Up to $100–$130; Weatherization (Insulation/Air Sealing/Duct Sealing): $500–$5,200.",
+      "officialSourceUrl": "https://www.psegliny.com/saveenergyandmoney/energystarrebates/rebaterequirements",
+      "availability": "Nassau County & Suffolk County (PSEG Long Island Territory)",
+      "applicableRegions": [
+        "Nassau County",
+        "Suffolk County"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-003",
+      "verificationStatus": "Verified Official Program",
+      "programType": "Utility Clean Heat Rebate",
+      "name": "Con Edison — Clean Heat Air-Source Heat Pump Incentives (2026)",
+      "details": "Contractor-applied instant discount deducted directly from customer invoice when working with an approved Con Edison Clean Heat Participating Contractor.",
+      "interestRate": "N/A (Instant Invoice Credit)",
+      "eligibility": "Active Con Edison electric account in NYC; full-load sizing backed by Manual J; higher rates for Weatherized Tier and Disadvantaged Communities (DAC). Capped at 70% of project cost (85% in DAC).",
+      "rebateOrIncentive": "Full-Load Decommissioning (Category 2b): $7,000 (Standard) / $10,000 (Weatherized) for single-family homes ($8,000 / $11,000 in DAC); $3,500–$5,500 per apartment. Integrated Controls (Category 2a): $2,500 single-family / $4,500 DAC.",
+      "officialSourceUrl": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/save-on-a-central-air-source-heat-pump",
+      "availability": "New York City (Manhattan, Queens, Brooklyn, The Bronx, Staten Island)",
+      "applicableRegions": [
+        "New York City"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-004",
+      "verificationStatus": "Verified Official Program",
+      "programType": "Utility Instant Rebate",
+      "name": "Con Edison — Heat Pump Water Heater Instant Rebate (2026)",
+      "details": "Instant coupon or distributor discount applied at checkout/installation for qualified ENERGY STAR heat pump water heaters (<120 gal).",
+      "interestRate": "N/A (Instant Rebate)",
+      "eligibility": "Active Con Edison residential electric customer; ENERGY STAR certified heat pump water heater under 120 gallons.",
+      "rebateOrIncentive": "$1,300 standard instant rebate ($1,500 promotional rate ran Sept 1 – Nov 30, 2026).",
+      "officialSourceUrl": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/swap-your-water-heater-and-save",
+      "availability": "New York City (5 Boroughs)",
+      "applicableRegions": [
+        "New York City"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-005",
+      "verificationStatus": "Verified Official Program",
+      "programType": "Commercial Electrification & HVAC Rebate",
+      "name": "Con Edison — Commercial & Industrial (C&I) HVAC & Electrification Incentives (2026)",
+      "details": "Prescriptive and custom electrification incentives for commercial buildings, multifamily properties, and small businesses.",
+      "interestRate": "N/A (Commercial Incentive)",
+      "eligibility": "Con Edison commercial/industrial electric or gas customer; pre-approval required prior to equipment purchase/installation.",
+      "rebateOrIncentive": "Full Building Space Heating Electrification: $120/MMBtu; Phased Electrification: $70/MMBtu; Domestic Hot Water Electrification: $200/MMBtu; Gas HVAC/Boiler controls & pipe insulation prescriptive rebates.",
+      "officialSourceUrl": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-commercial-industrial-buildings-customers/electric-heating-and-cooling-technology-for-commercial-industrial-buildings/c-and-i-heat-pump-incentives",
+      "availability": "New York City (5 Boroughs)",
+      "applicableRegions": [
+        "New York City"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-006",
+      "verificationStatus": "Verified Official Program",
+      "programType": "State Low-Interest Financing",
+      "name": "NYSERDA — Green Jobs – Green New York (GJGNY) Residential Financing",
+      "details": "Low-interest On-Bill Recovery Loans (repaid via utility bill; transferable upon home sale) or Smart Energy Loans (unsecured monthly direct payment) for 1–4 family homes.",
+      "interestRate": "Low-interest fixed rates set by NYSERDA (verify current rate tier at application; historically 2.99% On-Bill / 3.49%–3.99% Smart Energy based on income eligibility).",
+      "eligibility": "1–4 family residential property owners in NY State working with a NYSERDA-participating contractor (Comfort Home, EmPower+, or NYS Clean Heat); subject to credit & income tier guidelines.",
+      "rebateOrIncentive": "Finances up to $25,000 for qualified energy efficiency, cold-climate heat pumps, and weatherization upgrades; stackable with utility rebates.",
+      "officialSourceUrl": "https://www.nyserda.ny.gov/All-Programs/Green-Jobs-Green-New-York",
+      "availability": "Statewide — Nassau County, Suffolk County & New York City",
+      "applicableRegions": [
+        "Nassau County",
+        "Suffolk County",
+        "New York City"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-007",
+      "verificationStatus": "Verified Official Program",
+      "programType": "State Weatherization & Envelope Rebate",
+      "name": "NYSERDA — Comfort Home Program (Seal & Insulate Packages)",
+      "details": "Direct contractor-applied incentives for air sealing, attic/rim joist insulation, and exterior wall insulation prior to or alongside heat pump upgrades.",
+      "interestRate": "N/A (Direct Package Incentive)",
+      "eligibility": "1–4 family homes in NY State served by participating electric utilities; work completed by a NYSERDA Comfort Home participating contractor.",
+      "rebateOrIncentive": "$2,000 to $3,000 in seal-and-insulate package incentives (helps homes qualify for higher Weatherized Tier heat pump rebates).",
+      "officialSourceUrl": "https://www.nyserda.ny.gov/All-Programs/Comfort-Home-Program",
+      "availability": "Statewide — Nassau County, Suffolk County & New York City",
+      "applicableRegions": [
+        "Nassau County",
+        "Suffolk County",
+        "New York City"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    },
+    {
+      "id": "FIN-008",
+      "verificationStatus": "Verified Official Program",
+      "programType": "Demand Response & Energy Assessment",
+      "name": "National Grid NY — ConnectedSolutions Smart Thermostat & Home Energy Assessment",
+      "details": "No-cost in-home energy assessment (includes free LED bulbs & smart power strips) plus annual demand-response rewards for enrolled smart thermostats.",
+      "interestRate": "N/A (Assessment & Demand Response)",
+      "eligibility": "National Grid NY residential gas/electric customers in Long Island & NYC (note: National Grid's legacy Total Home Comfort heat pump/boiler purchase rebate closed to new applications in 2026).",
+      "rebateOrIncentive": "No-cost Home Energy Assessment + $25 enrollment reward & $25/season for eligible ConnectedSolutions smart thermostats.",
+      "officialSourceUrl": "https://www.nationalgridus.com/services-rebates",
+      "availability": "Nassau County, Suffolk County & NYC (National Grid Gas/Electric Territory)",
+      "applicableRegions": [
+        "Nassau County",
+        "Suffolk County",
+        "New York City"
+      ],
+      "lastVerifiedDate": "2026-12-02"
+    }
+  ]
+}

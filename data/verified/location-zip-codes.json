@@ -1,0 +1,1127 @@
+{
+  "LOC-0022": {
+    "routeId": "LOC-0022",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Atlantic Beach",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "atlantic-beach",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/atlantic-beach",
+    "zipCodes": [
+      "11509"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0023": {
+    "routeId": "LOC-0023",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Baldwin",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "baldwin",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/baldwin",
+    "zipCodes": [
+      "11510"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0024": {
+    "routeId": "LOC-0024",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Baldwin Harbor",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "baldwin-harbor",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/baldwin-harbor",
+    "zipCodes": [
+      "11510"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0025": {
+    "routeId": "LOC-0025",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Barnum Island",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "barnum-island",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/barnum-island",
+    "zipCodes": [
+      "11558"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0026": {
+    "routeId": "LOC-0026",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Bay Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "bay-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/bay-park",
+    "zipCodes": [
+      "11518"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0027": {
+    "routeId": "LOC-0027",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Bellmore",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "bellmore",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/bellmore",
+    "zipCodes": [
+      "11710"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0028": {
+    "routeId": "LOC-0028",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Bellerose",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "bellerose",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/bellerose",
+    "zipCodes": [
+      "11426",
+      "11001"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0029": {
+    "routeId": "LOC-0029",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Bellerose Terrace",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "bellerose-terrace",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/bellerose-terrace",
+    "zipCodes": [
+      "11001"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0030": {
+    "routeId": "LOC-0030",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Cedarhurst",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "cedarhurst",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/cedarhurst",
+    "zipCodes": [
+      "11516"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0031": {
+    "routeId": "LOC-0031",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "East Atlantic Beach",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "east-atlantic-beach",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/east-atlantic-beach",
+    "zipCodes": [
+      "11561"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0032": {
+    "routeId": "LOC-0032",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "East Garden City",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "east-garden-city",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/east-garden-city",
+    "zipCodes": [
+      "11530",
+      "11553"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0033": {
+    "routeId": "LOC-0033",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "East Meadow",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "east-meadow",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/east-meadow",
+    "zipCodes": [
+      "11554"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0034": {
+    "routeId": "LOC-0034",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "East Rockaway",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "east-rockaway",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/east-rockaway",
+    "zipCodes": [
+      "11518"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0035": {
+    "routeId": "LOC-0035",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Elmont",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "elmont",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/elmont",
+    "zipCodes": [
+      "11003"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0036": {
+    "routeId": "LOC-0036",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Floral Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "floral-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/floral-park",
+    "zipCodes": [
+      "11001",
+      "11002"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0037": {
+    "routeId": "LOC-0037",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Franklin Square",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "franklin-square",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/franklin-square",
+    "zipCodes": [
+      "11010"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0038": {
+    "routeId": "LOC-0038",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Freeport",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "freeport",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/freeport",
+    "zipCodes": [
+      "11520"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0039": {
+    "routeId": "LOC-0039",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Garden City",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "garden-city",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/garden-city",
+    "zipCodes": [
+      "11530",
+      "11531"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0040": {
+    "routeId": "LOC-0040",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Garden City South",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "garden-city-south",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/garden-city-south",
+    "zipCodes": [
+      "11530"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0041": {
+    "routeId": "LOC-0041",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Harbor Isle",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "harbor-isle",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/harbor-isle",
+    "zipCodes": [
+      "11558"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0042": {
+    "routeId": "LOC-0042",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Hempstead",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "hempstead",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/hempstead",
+    "zipCodes": [
+      "11550",
+      "11549"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0043": {
+    "routeId": "LOC-0043",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Hewlett",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "hewlett",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/hewlett",
+    "zipCodes": [
+      "11557"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0044": {
+    "routeId": "LOC-0044",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Hewlett Bay Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "hewlett-bay-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/hewlett-bay-park",
+    "zipCodes": [
+      "11557"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0045": {
+    "routeId": "LOC-0045",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Hewlett Harbor",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "hewlett-harbor",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/hewlett-harbor",
+    "zipCodes": [
+      "11557"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0046": {
+    "routeId": "LOC-0046",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Hewlett Neck",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "hewlett-neck",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/hewlett-neck",
+    "zipCodes": [
+      "11598"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0047": {
+    "routeId": "LOC-0047",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Inwood",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "inwood",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/inwood",
+    "zipCodes": [
+      "11096"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0048": {
+    "routeId": "LOC-0048",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Island Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "island-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/island-park",
+    "zipCodes": [
+      "11558"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0049": {
+    "routeId": "LOC-0049",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Lakeview",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "lakeview",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/lakeview",
+    "zipCodes": [
+      "11552"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0050": {
+    "routeId": "LOC-0050",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Lawrence",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "lawrence",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/lawrence",
+    "zipCodes": [
+      "11559"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0051": {
+    "routeId": "LOC-0051",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Levittown",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "levittown",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/levittown",
+    "zipCodes": [
+      "11756"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0052": {
+    "routeId": "LOC-0052",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Lido Beach",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "lido-beach",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/lido-beach",
+    "zipCodes": [
+      "11561"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0053": {
+    "routeId": "LOC-0053",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Lynbrook",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "lynbrook",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/lynbrook",
+    "zipCodes": [
+      "11563"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0054": {
+    "routeId": "LOC-0054",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Malverne",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "malverne",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/malverne",
+    "zipCodes": [
+      "11565"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0055": {
+    "routeId": "LOC-0055",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Malverne Park Oaks",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "malverne-park-oaks",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/malverne-park-oaks",
+    "zipCodes": [
+      "11565"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0056": {
+    "routeId": "LOC-0056",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Merrick",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "merrick",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/merrick",
+    "zipCodes": [
+      "11566"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0057": {
+    "routeId": "LOC-0057",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "North Bellmore",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "north-bellmore",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/north-bellmore",
+    "zipCodes": [
+      "11710"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0058": {
+    "routeId": "LOC-0058",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "North Lynbrook",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "north-lynbrook",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/north-lynbrook",
+    "zipCodes": [
+      "11563"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0059": {
+    "routeId": "LOC-0059",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "North Merrick",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "north-merrick",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/north-merrick",
+    "zipCodes": [
+      "11566"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0060": {
+    "routeId": "LOC-0060",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "North Valley Stream",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "north-valley-stream",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/north-valley-stream",
+    "zipCodes": [
+      "11580"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0061": {
+    "routeId": "LOC-0061",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "North Wantagh",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "north-wantagh",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/north-wantagh",
+    "zipCodes": [
+      "11793"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0062": {
+    "routeId": "LOC-0062",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "North Woodmere",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "north-woodmere",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/north-woodmere",
+    "zipCodes": [
+      "11581"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0063": {
+    "routeId": "LOC-0063",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Oceanside",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "oceanside",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/oceanside",
+    "zipCodes": [
+      "11572"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0064": {
+    "routeId": "LOC-0064",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Point Lookout",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "point-lookout",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/point-lookout",
+    "zipCodes": [
+      "11569"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0065": {
+    "routeId": "LOC-0065",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Rockville Centre",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "rockville-centre",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/rockville-centre",
+    "zipCodes": [
+      "11570",
+      "11571"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0066": {
+    "routeId": "LOC-0066",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Roosevelt",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "roosevelt",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/roosevelt",
+    "zipCodes": [
+      "11575"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0067": {
+    "routeId": "LOC-0067",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Salisbury",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "salisbury",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/salisbury",
+    "zipCodes": [
+      "11590"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0068": {
+    "routeId": "LOC-0068",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Seaford",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "seaford",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/seaford",
+    "zipCodes": [
+      "11783"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0069": {
+    "routeId": "LOC-0069",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "South Floral Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "south-floral-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/south-floral-park",
+    "zipCodes": [
+      "11001"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0070": {
+    "routeId": "LOC-0070",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "South Hempstead",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "south-hempstead",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/south-hempstead",
+    "zipCodes": [
+      "11550"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0071": {
+    "routeId": "LOC-0071",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Stewart Manor",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "stewart-manor",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/stewart-manor",
+    "zipCodes": [
+      "11530"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0072": {
+    "routeId": "LOC-0072",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Uniondale",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "uniondale",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/uniondale",
+    "zipCodes": [
+      "11553",
+      "11555",
+      "11556"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0073": {
+    "routeId": "LOC-0073",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Valley Stream",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "valley-stream",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/valley-stream",
+    "zipCodes": [
+      "11580",
+      "11581",
+      "11582"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0074": {
+    "routeId": "LOC-0074",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Wantagh",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "wantagh",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/wantagh",
+    "zipCodes": [
+      "11793"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0075": {
+    "routeId": "LOC-0075",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "West Hempstead",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "west-hempstead",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/west-hempstead",
+    "zipCodes": [
+      "11552"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0076": {
+    "routeId": "LOC-0076",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Woodmere",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "woodmere",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/woodmere",
+    "zipCodes": [
+      "11598"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0077": {
+    "routeId": "LOC-0077",
+    "region": "Nassau County",
+    "municipality": "Town of Hempstead",
+    "locationName": "Woodsburgh",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-hempstead",
+    "locationSlug": "woodsburgh",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-hempstead/woodsburgh",
+    "zipCodes": [
+      "11598"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0086": {
+    "routeId": "LOC-0086",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "Great Neck",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "great-neck",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/great-neck",
+    "zipCodes": [
+      "11020",
+      "11021",
+      "11022",
+      "11023",
+      "11024"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0096": {
+    "routeId": "LOC-0096",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "Manhasset",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "manhasset",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/manhasset",
+    "zipCodes": [
+      "11030"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0099": {
+    "routeId": "LOC-0099",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "Mineola",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "mineola",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/mineola",
+    "zipCodes": [
+      "11501"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0102": {
+    "routeId": "LOC-0102",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "New Hyde Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "new-hyde-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/new-hyde-park",
+    "zipCodes": [
+      "11040"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0109": {
+    "routeId": "LOC-0109",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "Port Washington",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "port-washington",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/port-washington",
+    "zipCodes": [
+      "11050"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0111": {
+    "routeId": "LOC-0111",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "Roslyn",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "roslyn",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/roslyn",
+    "zipCodes": [
+      "11576"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0121": {
+    "routeId": "LOC-0121",
+    "region": "Nassau County",
+    "municipality": "Town of North Hempstead",
+    "locationName": "Westbury",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-north-hempstead",
+    "locationSlug": "westbury",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-north-hempstead/westbury",
+    "zipCodes": [
+      "11590"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0124": {
+    "routeId": "LOC-0124",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Bethpage",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "bethpage",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/bethpage",
+    "zipCodes": [
+      "11714"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0130": {
+    "routeId": "LOC-0130",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Farmingdale",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "farmingdale",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/farmingdale",
+    "zipCodes": [
+      "11735"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0132": {
+    "routeId": "LOC-0132",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Hicksville",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "hicksville",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/hicksville",
+    "zipCodes": [
+      "11801",
+      "11802"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0133": {
+    "routeId": "LOC-0133",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Jericho",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "jericho",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/jericho",
+    "zipCodes": [
+      "11753"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0137": {
+    "routeId": "LOC-0137",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Massapequa",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "massapequa",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/massapequa",
+    "zipCodes": [
+      "11758"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0138": {
+    "routeId": "LOC-0138",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Massapequa Park",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "massapequa-park",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/massapequa-park",
+    "zipCodes": [
+      "11762"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0145": {
+    "routeId": "LOC-0145",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Oyster Bay",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "oyster-bay",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/oyster-bay",
+    "zipCodes": [
+      "11771"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0147": {
+    "routeId": "LOC-0147",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Plainview",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "plainview",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/plainview",
+    "zipCodes": [
+      "11803"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0150": {
+    "routeId": "LOC-0150",
+    "region": "Nassau County",
+    "municipality": "Town of Oyster Bay",
+    "locationName": "Syosset",
+    "pageType": "Village / Hamlet",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "town-of-oyster-bay",
+    "locationSlug": "syosset",
+    "targetUrlPath": "/service-areas/nassau-county/town-of-oyster-bay/syosset",
+    "zipCodes": [
+      "11791"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0153": {
+    "routeId": "LOC-0153",
+    "region": "Nassau County",
+    "municipality": "Independent Cities (Nassau)",
+    "locationName": "Glen Cove",
+    "pageType": "Independent City",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "independent-cities",
+    "locationSlug": "glen-cove",
+    "targetUrlPath": "/service-areas/nassau-county/independent-cities/glen-cove",
+    "zipCodes": [
+      "11542"
+    ],
+    "verificationStatus": "Verified"
+  },
+  "LOC-0154": {
+    "routeId": "LOC-0154",
+    "region": "Nassau County",
+    "municipality": "Independent Cities (Nassau)",
+    "locationName": "Long Beach",
+    "pageType": "Independent City",
+    "regionSlug": "nassau-county",
+    "municipalitySlug": "independent-cities",
+    "locationSlug": "long-beach",
+    "targetUrlPath": "/service-areas/nassau-county/independent-cities/long-beach",
+    "zipCodes": [
+      "11561"
+    ],
+    "verificationStatus": "Verified"
+  }
+}

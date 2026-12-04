@@ -431,7 +431,7 @@ export default function ServiceAreasPage() {
                 {/* Sub-Card Footer details */}
                 <div className="p-3.5 flex items-center justify-between bg-white border-t border-slate-100">
                   <span className="text-xs text-slate-500 font-body flex items-center gap-1 font-medium">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-hvacGreen" /> 100% Certified Install
+                    <CheckCircle2 className="w-3.5 h-3.5 text-hvacGreen" /> Professional HVAC Installation
                   </span>
                   <button
                     onClick={() => setIsQuoteOpen(true)}

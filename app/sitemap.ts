@@ -44,8 +44,6 @@ const ROUTE_PRIORITY_OVERRIDES: Record<
   '/service-areas': { priority: 0.9, changeFrequency: 'weekly' },
   '/manufacturers': { priority: 0.85, changeFrequency: 'weekly' },
   '/24-7-emergency-hvac-services': { priority: 0.85, changeFrequency: 'weekly' },
-  '/residential': { priority: 0.85, changeFrequency: 'weekly' },
-  '/commercial': { priority: 0.85, changeFrequency: 'weekly' },
   '/business-listings': { priority: 0.6, changeFrequency: 'monthly' },
   '/privacy-policy': { priority: 0.3, changeFrequency: 'yearly' },
   '/terms-of-service': { priority: 0.3, changeFrequency: 'yearly' },

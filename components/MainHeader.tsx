@@ -4,7 +4,13 @@ import React from "react";
 import Link from "next/link";
 import BrandLogo from "./BrandLogo";
 import { Phone, Clock, FileText, Wrench } from "lucide-react";
+import Image from "next/image";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/utils";
+
+const MANUFACTURER_LOGOS = [1, 2, 3, 4, 5, 6].map((n) => ({
+  src: `/247 havc/logo/logo-${n}.jpg`,
+  alt: `HVAC manufacturer logo ${n}`,
+}));
 
 interface MainHeaderProps {
   onOpenQuote: () => void;
@@ -41,6 +47,26 @@ export default function MainHeader({
             </div>
           </div>
 
+          {/* Center: Six manufacturer logos */}
+          <div
+            className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-2 sm:gap-2.5 lg:gap-3.5 xl:gap-5 w-full lg:w-auto lg:flex-1 min-w-0"
+            aria-label="HVAC manufacturer brands we service"
+          >
+            {MANUFACTURER_LOGOS.map((logo) => (
+              <div
+                key={logo.src}
+                className="relative flex-shrink-0 w-12 h-12 sm:w-16 sm:h-16 lg:w-10 lg:h-10 xl:w-14 xl:h-14 2xl:w-16 2xl:h-16 rounded-lg border border-slate-200 bg-white overflow-hidden"
+              >
+                <Image
+                  src={logo.src}
+                  alt={logo.alt}
+                  fill
+                  sizes="64px"
+                  className="object-center"
+                />
+              </div>
+            ))}
+          </div>
           {/* Right Side: Contact Information & Both CTA Buttons in a Vertical Column */}
           <div className="flex flex-wrap sm:flex-nowrap items-center justify-center lg:justify-end gap-4 sm:gap-6 w-full lg:w-auto">
             {/* Contact Details: Call Us Now, (516) 717-7515, 24 Hours - 7 Days */}

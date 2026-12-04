@@ -26,6 +26,10 @@ import RegionInteractiveMap from '@/components/service-areas/RegionInteractiveMa
 import LocationIntroMediaCard from '@/components/service-areas/LocationIntroMediaCard';
 import LocationIntroCtaPair from '@/components/service-areas/LocationIntroCtaPair';
 import FinalCtaBanner from '@/components/FinalCtaBanner';
+import type { LocationExtras } from '@/lib/location-extras';
+import ZipCodesServedSection from '@/components/service-areas/ZipCodesServedSection';
+import LocalProjectsSection from '@/components/service-areas/LocalProjectsSection';
+import FinancingRebatesSection from '@/components/service-areas/FinancingRebatesSection';
 import Footer from '@/components/Footer';
 import FloatingActionBar from '@/components/FloatingActionBar';
 
@@ -46,12 +50,14 @@ interface RegionHubTemplateProps {
   route: LocationRoute;
   scope?: 'region' | 'municipality';
   imageAvailable?: boolean;
+  extras?: LocationExtras;
 }
 
 export default function RegionHubTemplate({
   route,
   scope = 'region',
   imageAvailable = false,
+  extras,
 }: RegionHubTemplateProps) {
   const introImage =
     imageAvailable && route.Image_Public_Path
@@ -227,6 +233,31 @@ export default function RegionHubTemplate({
             </div>
           </div>
         </section>
+      )}
+
+      {/* NEW — Town Hub summaries (municipality scope only; each hides without verified data) */}
+      {scope === 'municipality' && extras && (
+        <>
+          <ZipCodesServedSection
+            compact
+            locationName={route.Location_Name}
+            zipCodes={extras.zipCodes}
+            description={extras.zipDescription}
+          />
+          <LocalProjectsSection
+            compact
+            locationName={route.Location_Name}
+            galleryItems={extras.galleryItems}
+            projects={extras.projects}
+          />
+          {extras.financing && (
+            <FinancingRebatesSection
+              compact
+              locationName={route.Location_Name}
+              data={extras.financing}
+            />
+          )}
+        </>
       )}
 
       {/* 3–8 / 4–9. SIX INDEPENDENT SERVICE CATEGORY CAROUSELS */}

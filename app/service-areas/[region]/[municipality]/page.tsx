@@ -8,6 +8,7 @@ import {
   getAllLocations,
   getLocationByParams,
 } from '@/lib/routing';
+import { getLocationExtras } from '@/lib/location-extras';
 
 export const dynamicParams = false;
 
@@ -59,7 +60,12 @@ export default function MunicipalityHubPage({
   return (
     <>
       <LocationStructuredData route={route} />
-      <RegionHubTemplate route={route} scope="municipality" imageAvailable={imageAvailable} />
+      <RegionHubTemplate
+        route={route}
+        scope="municipality"
+        imageAvailable={imageAvailable}
+        extras={getLocationExtras(route)}
+      />
     </>
   );
 }

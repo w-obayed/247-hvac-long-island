@@ -159,18 +159,18 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
           {/* Column 2 — Heating Services */}
           <div>
             <Link
-              href="/heating-services"
+              href="/heating-service"
               className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading block hover:text-electric transition-colors"
             >
               Heating Services »
             </Link>
             <ul className="space-y-2 text-sm sm:text-xs font-body">
               {[
-                { title: 'All Heating Services', href: '/heating-services' },
-                { title: 'Furnace Services', href: '/furnace-installation-repair-replacement' },
-                { title: 'Boiler Services', href: '/boiler-installation-repair' },
-                { title: 'Water Heater Services', href: '/water-heater-installation-repair-replacement' },
-                { title: 'Heating Repairs', href: '/furnace-installation-repair-replacement' },
+                { title: 'All Heating Services', href: '/heating-service' },
+                { title: 'Furnace Services', href: '/heating-service/furnaces' },
+                { title: 'Boiler Services', href: '/heating-service/boiler-services' },
+                { title: 'Water Heater Services', href: '/plumbing-service/water-heater-installation-and-replacement' },
+                { title: 'Heating Repairs', href: '/heating-service/furnaces' },
               ].map((item) => (
                 <li key={item.title}>
                   <Link
@@ -187,19 +187,19 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
           {/* Column 3 — Cooling Services */}
           <div>
             <Link
-              href="/cooling-services"
+              href="/cooling-service"
               className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading block hover:text-electric transition-colors"
             >
               Cooling Services »
             </Link>
             <ul className="space-y-2 text-sm sm:text-xs font-body">
               {[
-                { title: 'All Cooling Services', href: '/cooling-services' },
-                { title: 'AC Installation', href: '/air-conditioners-installation-replacement' },
-                { title: 'AC Repair', href: '/air-conditioning-repair' },
-                { title: 'Mini-Split Systems', href: '/mini-splits-ductless-heat-pumps-air-conditioners' },
-                { title: 'AC Maintenance', href: '/air-conditioning-repair' },
-                { title: 'Commercial Cooling', href: '/commercial' },
+                { title: 'All Cooling Services', href: '/cooling-service' },
+                { title: 'AC Installation', href: '/cooling-service/air-conditioning-installation-and-replacements' },
+                { title: 'AC Repair', href: '/cooling-service/ac-repair' },
+                { title: 'Mini-Split Systems', href: '/heating-service/ductless-mini-split-ac-systems' },
+                { title: 'AC Maintenance', href: '/cooling-service/ac-repair' },
+                { title: 'Commercial Cooling', href: '/commercial-service' },
               ].map((item) => (
                 <li key={item.title}>
                   <Link

@@ -107,7 +107,7 @@ export default function Navbar({
               >
                 <span>Home</span>
                 {isHomeActive && (
-                  <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
+                  <span className="absolute bottom-1 left-0 right-2 h-0.5 bg-electric rounded-full" />
                 )}
               </Link>
 

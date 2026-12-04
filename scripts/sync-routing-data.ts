@@ -79,7 +79,6 @@ async function main() {
 
   // Routes that remain live static pages or have no destination route yet
   const SKIP_AUDIT_SOURCES = new Set<string>([
-    '/air-conditioning-repair', // Active live static page
     '/blog/:slug', // No /resources/:slug route exists yet
   ]);
 
@@ -124,12 +123,23 @@ async function main() {
     { source: '/about', destination: '/about-us', permanent: true, reason: 'Legacy alias -> canonical' },
     { source: '/contact-us', destination: '/contact', permanent: true, reason: 'Legacy alias -> canonical' },
     { source: '/emergency-hvac-services', destination: '/24-7-emergency-hvac-services', permanent: true, reason: 'Legacy alias -> canonical' },
-    { source: '/air-conditioner-installation-replacement', destination: '/air-conditioners-installation-replacement', permanent: true, reason: 'Legacy alias -> canonical' },
-    { source: '/air-conditioners-repair-maintenance', destination: '/air-conditioning-repair', permanent: true, reason: 'Legacy alias -> canonical' },
+    { source: '/air-conditioner-installation-replacement', destination: '/cooling-service/air-conditioning-installation-and-replacements', permanent: true, reason: 'Legacy alias -> canonical dynamic service' },
+    { source: '/air-conditioners-repair-maintenance', destination: '/cooling-service/ac-repair', permanent: true, reason: 'Legacy alias -> canonical dynamic service' },
     { source: '/air-duct-cleaning', destination: '/air-duct-and-ventilation-cleaning-service', permanent: true, reason: 'Legacy alias -> canonical' },
-    { source: '/furnace-installation-repair', destination: '/furnace-installation-repair-replacement', permanent: true, reason: 'Legacy alias -> canonical' },
-    { source: '/mini-splits', destination: '/mini-splits-ductless-heat-pumps-air-conditioners', permanent: true, reason: 'Legacy alias -> canonical' },
-    { source: '/water-heater-installation-repair', destination: '/water-heater-installation-repair-replacement', permanent: true, reason: 'Legacy alias -> canonical' },
+    { source: '/furnace-installation-repair', destination: '/heating-service/furnaces', permanent: true, reason: 'Legacy alias -> canonical dynamic service' },
+    { source: '/mini-splits', destination: '/heating-service/ductless-mini-split-ac-systems', permanent: true, reason: 'Legacy alias -> canonical dynamic service' },
+    { source: '/water-heater-installation-repair', destination: '/plumbing-service/water-heater-installation-and-replacement', permanent: true, reason: 'Legacy alias -> canonical dynamic service' },
+    // 10 Removed Legacy Static Service Pages -> Canonical Dynamic Service Routes
+    { source: '/heating-services', destination: '/heating-service', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/cooling-services', destination: '/cooling-service', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/residential', destination: '/residential-service', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/commercial', destination: '/commercial-service', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/air-conditioning-repair', destination: '/cooling-service/ac-repair', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/air-conditioners-installation-replacement', destination: '/cooling-service/air-conditioning-installation-and-replacements', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/boiler-installation-repair', destination: '/heating-service/boiler-services', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/furnace-installation-repair-replacement', destination: '/heating-service/furnaces', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/mini-splits-ductless-heat-pumps-air-conditioners', destination: '/heating-service/ductless-mini-split-ac-systems', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
+    { source: '/water-heater-installation-repair-replacement', destination: '/plumbing-service/water-heater-installation-and-replacement', permanent: true, reason: 'Consolidated legacy static service page -> canonical dynamic route' },
     { source: '/suffolk', destination: '/service-areas/suffolk-county', permanent: true, reason: 'Legacy alias -> canonical Suffolk hub' },
     // Overlapping Root Location Pages -> Canonical Geographic Hubs
     { source: '/queens', destination: '/service-areas/new-york-city/queens', permanent: true, reason: 'Legacy root location -> canonical Queens hub' },

@@ -186,19 +186,14 @@ export default function WhyChooseUsSection() {
             {/* FEATURE 04 — Quality Workmanship */}
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between group motion-reduce:transform-none">
               <div>
-                {/* Header Row: Icon + Number Badge + OEM Badge */}
+                {/* Header Row: Icon + Number Badge */}
                 <div className="flex items-center justify-between mb-4">
                   <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-hvacGreen border border-emerald-100 flex items-center justify-center shadow-sm group-hover:scale-110 group-hover:-rotate-6 transition-transform duration-300 flex-shrink-0 motion-reduce:transform-none">
                     <Medal className="w-6 h-6 text-hvacGreen" />
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-bold text-hvacGreen uppercase tracking-wider bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-100 font-heading">
-                      OEM Certified
-                    </span>
-                    <span className="text-xs font-black font-heading tracking-widest text-hvacGreen bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
-                      04
-                    </span>
-                  </div>
+                  <span className="text-xs font-black font-heading tracking-widest text-hvacGreen bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+                    04
+                  </span>
                 </div>
 
                 {/* Animated Accent Line */}
@@ -209,7 +204,7 @@ export default function WhyChooseUsSection() {
                   Quality Workmanship
                 </h3>
                 <p className="text-base text-slate-600 leading-relaxed font-body">
-                  High-grade OEM replacement parts, factory warranty protection, and precision code-compliant installations.
+                  Quality replacement components, thorough system testing, and precision code-compliant installations.
                 </p>
               </div>
 

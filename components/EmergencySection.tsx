@@ -38,7 +38,7 @@ export default function EmergencySection({ onOpenBooking }: EmergencySectionProp
               <p className="text-sm text-[#003399] leading-relaxed max-w-2xl mb-6 font-body">
                 If your system is showing these signs, you can explore{' '}
                 <Link
-                  href="/air-conditioning-repair"
+                  href="/cooling-service/ac-repair"
                   className="text-[#0055E7] font-bold hover:underline"
                 >
                   air conditioner repair and maintenance

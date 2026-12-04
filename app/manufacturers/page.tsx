@@ -26,7 +26,12 @@ export const metadata: Metadata = {
 };
 
 export default function ManufacturersDirectoryPage() {
-  const manufacturers = getAllManufacturers();
+  const manufacturers = getAllManufacturers().map((m) => ({
+    ...m,
+    credentials: m.credentials.filter(
+      (c) => c.published && c.verificationStatus === 'verified'
+    ),
+  }));
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',

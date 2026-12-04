@@ -73,15 +73,15 @@
   },
   {
     "source": "/air-conditioner-installation-replacement",
-    "destination": "/air-conditioners-installation-replacement",
+    "destination": "/cooling-service/air-conditioning-installation-and-replacements",
     "permanent": true,
-    "reason": "Legacy alias -> canonical"
+    "reason": "Legacy alias -> canonical dynamic service"
   },
   {
     "source": "/air-conditioners-repair-maintenance",
-    "destination": "/air-conditioning-repair",
+    "destination": "/cooling-service/ac-repair",
     "permanent": true,
-    "reason": "Legacy alias -> canonical"
+    "reason": "Legacy alias -> canonical dynamic service"
   },
   {
     "source": "/air-duct-cleaning",
@@ -91,21 +91,81 @@
   },
   {
     "source": "/furnace-installation-repair",
-    "destination": "/furnace-installation-repair-replacement",
+    "destination": "/heating-service/furnaces",
     "permanent": true,
-    "reason": "Legacy alias -> canonical"
+    "reason": "Legacy alias -> canonical dynamic service"
   },
   {
     "source": "/mini-splits",
-    "destination": "/mini-splits-ductless-heat-pumps-air-conditioners",
+    "destination": "/heating-service/ductless-mini-split-ac-systems",
     "permanent": true,
-    "reason": "Legacy alias -> canonical"
+    "reason": "Legacy alias -> canonical dynamic service"
   },
   {
     "source": "/water-heater-installation-repair",
-    "destination": "/water-heater-installation-repair-replacement",
+    "destination": "/plumbing-service/water-heater-installation-and-replacement",
     "permanent": true,
-    "reason": "Legacy alias -> canonical"
+    "reason": "Legacy alias -> canonical dynamic service"
+  },
+  {
+    "source": "/heating-services",
+    "destination": "/heating-service",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/cooling-services",
+    "destination": "/cooling-service",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/residential",
+    "destination": "/residential-service",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/commercial",
+    "destination": "/commercial-service",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/air-conditioning-repair",
+    "destination": "/cooling-service/ac-repair",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/air-conditioners-installation-replacement",
+    "destination": "/cooling-service/air-conditioning-installation-and-replacements",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/boiler-installation-repair",
+    "destination": "/heating-service/boiler-services",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/furnace-installation-repair-replacement",
+    "destination": "/heating-service/furnaces",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/mini-splits-ductless-heat-pumps-air-conditioners",
+    "destination": "/heating-service/ductless-mini-split-ac-systems",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
+  },
+  {
+    "source": "/water-heater-installation-repair-replacement",
+    "destination": "/plumbing-service/water-heater-installation-and-replacement",
+    "permanent": true,
+    "reason": "Consolidated legacy static service page -> canonical dynamic route"
   },
   {
     "source": "/suffolk",

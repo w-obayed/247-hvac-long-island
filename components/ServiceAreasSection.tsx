@@ -212,7 +212,7 @@ export default function ServiceAreasSection({ onSelectArea }: ServiceAreasSectio
                         <div key={service} className="flex items-start gap-2 text-xs sm:text-xs text-slate-700">
                           <span className="w-1.5 h-1.5 rounded-full bg-royal flex-shrink-0 mt-1.5" />
                           {service.toLowerCase().includes('boiler') ? (
-                            <Link href="/boiler-installation-repair" className="leading-tight text-royal hover:underline font-semibold">
+                            <Link href="/heating-service/boiler-services" className="leading-tight text-royal hover:underline font-semibold">
                               {service}
                             </Link>
                           ) : (
@@ -299,7 +299,7 @@ export default function ServiceAreasSection({ onSelectArea }: ServiceAreasSectio
                     <div key={service} className="flex items-start gap-1.5 text-xs sm:text-xs text-slate-700">
                       <CheckCircle2 className="w-3.5 h-3.5 text-hvacGreen flex-shrink-0 mt-0.5" />
                       {service.toLowerCase().includes('boiler') || service.toLowerCase().includes('hydronic') ? (
-                        <Link href="/boiler-installation-repair" className="leading-tight text-royal hover:underline font-semibold">
+                        <Link href="/heating-service/boiler-services" className="leading-tight text-royal hover:underline font-semibold">
                           {service}
                         </Link>
                       ) : (

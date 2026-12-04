@@ -16,48 +16,117 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, and maintains Bosch inverter ducted split systems, residential and light-commercial boilers, and tankless hot water equipment across Nassau County, Suffolk County, and NYC."
     },
     "equipmentCategories": [
-      { "name": "Inverter Ducted Split (IDS) Heat Pumps", "summary": "Variable-capacity air-to-air heat pump systems designed for quiet operation and cold-weather performance." },
-      { "name": "Condensing Gas & Combi Boilers", "summary": "Wall-mounted and floor-standing hydronic boilers delivering space heating and domestic hot water." },
-      { "name": "Tankless Water Heaters", "summary": "On-demand condensing water heaters engineered for continuous hot water supply." },
-      { "name": "Smart Thermostats & Controls", "summary": "Connected controls supporting staged and modulating Bosch equipment." }
+      {
+        "name": "Inverter Ducted Split (IDS) Heat Pumps",
+        "summary": "Variable-capacity air-to-air heat pump systems designed for quiet operation and cold-weather performance."
+      },
+      {
+        "name": "Condensing Gas & Combi Boilers",
+        "summary": "Wall-mounted and floor-standing hydronic boilers delivering space heating and domestic hot water."
+      },
+      {
+        "name": "Tankless Water Heaters",
+        "summary": "On-demand condensing water heaters engineered for continuous hot water supply."
+      },
+      {
+        "name": "Smart Thermostats & Controls",
+        "summary": "Connected controls supporting staged and modulating Bosch equipment."
+      }
     ],
     "installationServices": [
-      { "title": "Bosch Inverter Ducted Split Heat Pump Installation", "description": "Full load calculation, air handler pairing, and commissioning for Bosch IDS heat pump systems.", "serviceId": "SRV-085", "anchorText": "Explore Bosch Inverter Ducted Split Heat Pumps" },
-      { "title": "Gas Boiler & Combi Replacement", "description": "High-efficiency hydronic boiler installation, near-boiler piping, and venting setup.", "serviceId": "SRV-038", "anchorText": "View Gas Boiler Repair & Replacement" },
-      { "title": "Tankless Water Heater Installation", "description": "Properly sized gas line, venting, and recirculation setup for tankless hot water.", "serviceId": "SRV-024", "anchorText": "View Tankless Water Heaters" }
+      {
+        "title": "Bosch Inverter Ducted Split Heat Pump Installation",
+        "description": "Full load calculation, air handler pairing, and commissioning for Bosch IDS heat pump systems.",
+        "serviceId": "SRV-085",
+        "anchorText": "Explore Bosch Inverter Ducted Split Heat Pumps"
+      },
+      {
+        "title": "Gas Boiler & Combi Replacement",
+        "description": "High-efficiency hydronic boiler installation, near-boiler piping, and venting setup.",
+        "serviceId": "SRV-038",
+        "anchorText": "View Gas Boiler Repair & Replacement"
+      },
+      {
+        "title": "Tankless Water Heater Installation",
+        "description": "Properly sized gas line, venting, and recirculation setup for tankless hot water.",
+        "serviceId": "SRV-024",
+        "anchorText": "View Tankless Water Heaters"
+      }
     ],
     "repairServices": [
-      { "title": "Heat Pump Diagnostics & Repair", "description": "Inverter board diagnostics, refrigerant charge verification, and defrost cycle troubleshooting.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" },
-      { "title": "Heating System Emergency Repair", "description": "24/7 response for no-heat calls, ignition faults, and hydronic circulation issues.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Air Conditioning Troubleshooting", "description": "Airflow testing, coil inspection, and thermostat communication repair.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" }
+      {
+        "title": "Heat Pump Diagnostics & Repair",
+        "description": "Inverter board diagnostics, refrigerant charge verification, and defrost cycle troubleshooting.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      },
+      {
+        "title": "Heating System Emergency Repair",
+        "description": "24/7 response for no-heat calls, ignition faults, and hydronic circulation issues.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Air Conditioning Troubleshooting",
+        "description": "Airflow testing, coil inspection, and thermostat communication repair.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Seasonal Heating & Boiler Tune-Up", "description": "Combustion analysis, condensate trap cleaning, and hydronic pressure checks.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" },
-      { "title": "Cooling & Heat Pump Tune-Up", "description": "Coil cleaning, electrical inspection, and seasonal changeover verification.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Annual Residential HVAC Maintenance", "description": "Year-round preventive inspections for dual-fuel and all-electric Bosch systems.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Seasonal Heating & Boiler Tune-Up",
+        "description": "Combustion analysis, condensate trap cleaning, and hydronic pressure checks.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      },
+      {
+        "title": "Cooling & Heat Pump Tune-Up",
+        "description": "Coil cleaning, electrical inspection, and seasonal changeover verification.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Annual Residential HVAC Maintenance",
+        "description": "Year-round preventive inspections for dual-fuel and all-electric Bosch systems.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "24/7 Long Island & NYC Dispatch", "detail": "Round-the-clock emergency response across Nassau County, Suffolk County, and the five boroughs." },
-      { "title": "Hydronic & Inverter Expertise", "detail": "Technicians experienced with both modulating inverter heat pumps and condensing boiler piping." },
-      { "title": "Upfront, Transparent Estimates", "detail": "Clear diagnostic findings and installation scopes before any work begins." },
-      { "title": "Complete System Lifecycle Support", "detail": "From initial sizing and installation to seasonal tune-ups and emergency repairs." }
+      {
+        "title": "24/7 Long Island & NYC Dispatch",
+        "detail": "Round-the-clock emergency response across Nassau County, Suffolk County, and the five boroughs."
+      },
+      {
+        "title": "Hydronic & Inverter Expertise",
+        "detail": "Technicians experienced with both modulating inverter heat pumps and condensing boiler piping."
+      },
+      {
+        "title": "Upfront, Transparent Estimates",
+        "detail": "Clear diagnostic findings and installation scopes before any work begins."
+      },
+      {
+        "title": "Complete System Lifecycle Support",
+        "detail": "From initial sizing and installation to seasonal tune-ups and emergency repairs."
+      }
     ],
     "credentials": [
       {
         "name": "Bosch Home Comfort PRO",
         "issuingManufacturer": "Bosch Home Comfort",
-        "verificationStatus": "verified",
-        "evidenceSource": "Verified partner badge asset in repository (logo-1.jpg)",
+        "verificationStatus": "unverified",
+        "evidenceSource": "Client verification required — badge image alone is insufficient without official manufacturer documentation or dealer ID (Verified partner badge asset in repository (logo-1.jpg))",
         "badgeImage": "/247 havc/logo/logo-1.jpg",
-        "published": true
+        "published": false
       },
       {
         "name": "Bosch 2025 Gold Home Comfort PRO",
         "issuingManufacturer": "Bosch Home Comfort",
-        "verificationStatus": "verified",
-        "evidenceSource": "Verified partner badge asset in repository (logo-3.jpg)",
+        "verificationStatus": "unverified",
+        "evidenceSource": "Client verification required — badge image alone is insufficient without official manufacturer documentation or dealer ID (Verified partner badge asset in repository (logo-3.jpg))",
         "badgeImage": "/247 havc/logo/logo-3.jpg",
-        "published": true
+        "published": false
       }
     ],
     "faq": [
@@ -82,7 +151,11 @@
       "title": "Bosch HVAC Installation & Repair Services | 247 HVAC of Long Island",
       "description": "Explore Bosch HVAC equipment installation, repair, and maintenance services from 247 HVAC of Long Island. Servicing Bosch IDS heat pumps, boilers, and tankless systems 24/7.",
       "h1": "Bosch HVAC Installation, Repair & Maintenance",
-      "keywords": ["Bosch HVAC Long Island", "Bosch IDS heat pump installation", "Bosch boiler repair Nassau County", "Bosch Home Comfort PRO"]
+      "keywords": [
+        "Bosch HVAC Long Island",
+        "Bosch IDS heat pump installation",
+        "Bosch boiler repair Nassau County"
+      ]
     },
     "published": true
   },
@@ -103,40 +176,109 @@
       "equipmentSummary": "247 HVAC of Long Island provides sizing, installation, error-code diagnostics, and seasonal cleaning for Fujitsu ductless mini-split systems throughout Long Island and NYC."
     },
     "equipmentCategories": [
-      { "name": "Single-Zone Ductless Mini-Splits", "summary": "High-SEER wall-mounted cooling and heating units for additions, garages, and individual rooms." },
-      { "name": "Multi-Zone Heat Pump Systems", "summary": "One outdoor condenser supporting multiple independent indoor zones." },
-      { "name": "Cold-Climate Inverter Heat Pumps", "summary": "Low-ambient heating systems built to maintain capacity in freezing temperatures." },
-      { "name": "Slim-Duct & Cassette Indoor Units", "summary": "Concealed ceiling and low-profile air handlers for architectural flexibility." }
+      {
+        "name": "Single-Zone Ductless Mini-Splits",
+        "summary": "High-SEER wall-mounted cooling and heating units for additions, garages, and individual rooms."
+      },
+      {
+        "name": "Multi-Zone Heat Pump Systems",
+        "summary": "One outdoor condenser supporting multiple independent indoor zones."
+      },
+      {
+        "name": "Cold-Climate Inverter Heat Pumps",
+        "summary": "Low-ambient heating systems built to maintain capacity in freezing temperatures."
+      },
+      {
+        "name": "Slim-Duct & Cassette Indoor Units",
+        "summary": "Concealed ceiling and low-profile air handlers for architectural flexibility."
+      }
     ],
     "installationServices": [
-      { "title": "Fujitsu Ductless Mini-Split Installation", "description": "Zone-by-zone load calculation, line-set routing, and nitrogen pressure testing.", "serviceId": "SRV-047", "anchorText": "Ductless Mini Split AC Systems" },
-      { "title": "Multi-Zone Heat Pump Design & Setup", "description": "Balanced multi-room piping and dedicated circuit coordination.", "serviceId": "SRV-048", "anchorText": "Multi-Zone HVAC Systems" },
-      { "title": "Cold-Climate Heat Pump Installation", "description": "Low-ambient inverter systems sized for Long Island heating loads.", "serviceId": "SRV-046", "anchorText": "Cold-Climate Heat Pumps" }
+      {
+        "title": "Fujitsu Ductless Mini-Split Installation",
+        "description": "Zone-by-zone load calculation, line-set routing, and nitrogen pressure testing.",
+        "serviceId": "SRV-047",
+        "anchorText": "Ductless Mini Split AC Systems"
+      },
+      {
+        "title": "Multi-Zone Heat Pump Design & Setup",
+        "description": "Balanced multi-room piping and dedicated circuit coordination.",
+        "serviceId": "SRV-048",
+        "anchorText": "Multi-Zone HVAC Systems"
+      },
+      {
+        "title": "Cold-Climate Heat Pump Installation",
+        "description": "Low-ambient inverter systems sized for Long Island heating loads.",
+        "serviceId": "SRV-046",
+        "anchorText": "Cold-Climate Heat Pumps"
+      }
     ],
     "repairServices": [
-      { "title": "Fujitsu Mini-Split Error Code Diagnostics", "description": "Troubleshooting blinking timer/operation lights, thermistor faults, and communication errors.", "serviceId": "SRV-086", "anchorText": "Fujitsu Mini-Split Error Codes Guide" },
-      { "title": "Ductless Cooling & Heating Repair", "description": "Refrigerant leak detection, drain line clearing, and inverter fan motor replacement.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Heat Pump Heating Troubleshooting", "description": "Defrost sensor testing, reversing valve inspection, and winter performance checks.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" }
+      {
+        "title": "Fujitsu Mini-Split Error Code Diagnostics",
+        "description": "Troubleshooting blinking timer/operation lights, thermistor faults, and communication errors.",
+        "serviceId": "SRV-086",
+        "anchorText": "Fujitsu Mini-Split Error Codes Guide"
+      },
+      {
+        "title": "Ductless Cooling & Heating Repair",
+        "description": "Refrigerant leak detection, drain line clearing, and inverter fan motor replacement.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Heat Pump Heating Troubleshooting",
+        "description": "Defrost sensor testing, reversing valve inspection, and winter performance checks.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Deep Coil & Blower Wheel Cleaning", "description": "Removing buildup from indoor ductless blower wheels, coils, and condensate pans.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Pre-Winter Heat Pump Inspection", "description": "Outdoor coil clearance, drain pan heater check, and heating mode verification.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" },
-      { "title": "Annual Ductless Care Plans", "description": "Scheduled multi-zone cleanings to preserve airflow and indoor air quality.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Deep Coil & Blower Wheel Cleaning",
+        "description": "Removing buildup from indoor ductless blower wheels, coils, and condensate pans.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Pre-Winter Heat Pump Inspection",
+        "description": "Outdoor coil clearance, drain pan heater check, and heating mode verification.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      },
+      {
+        "title": "Annual Ductless Care Plans",
+        "description": "Scheduled multi-zone cleanings to preserve airflow and indoor air quality.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Ductless Diagnostic Experience", "detail": "Familiarity with Fujitsu inverter boards, flare connections, and error-code sequences." },
-      { "title": "Clean, Low-Impact Installations", "detail": "Neat exterior line-hide routing and proper condensate drainage for Long Island homes." },
-      { "title": "24/7 Emergency Support", "detail": "Fast dispatch when a primary heating or cooling zone stops responding." },
-      { "title": "Nassau, Suffolk & NYC Coverage", "detail": "Serving single-family homes, brownstones, co-ops, and offices." }
+      {
+        "title": "Ductless Diagnostic Experience",
+        "detail": "Familiarity with Fujitsu inverter boards, flare connections, and error-code sequences."
+      },
+      {
+        "title": "Clean, Low-Impact Installations",
+        "detail": "Neat exterior line-hide routing and proper condensate drainage for Long Island homes."
+      },
+      {
+        "title": "24/7 Emergency Support",
+        "detail": "Fast dispatch when a primary heating or cooling zone stops responding."
+      },
+      {
+        "title": "Nassau, Suffolk & NYC Coverage",
+        "detail": "Serving single-family homes, brownstones, co-ops, and offices."
+      }
     ],
     "credentials": [
       {
         "name": "Fujitsu Airstage Contractor Elite Plus",
         "issuingManufacturer": "Fujitsu General",
-        "verificationStatus": "verified",
-        "evidenceSource": "Verified partner badge asset in repository (logo-4.jpg)",
+        "verificationStatus": "unverified",
+        "evidenceSource": "Client verification required — badge image alone is insufficient without official manufacturer documentation or dealer ID (Verified partner badge asset in repository (logo-4.jpg))",
         "badgeImage": "/247 havc/logo/logo-4.jpg",
-        "published": true
+        "published": false
       }
     ],
     "faq": [
@@ -161,7 +303,11 @@
       "title": "Fujitsu Mini-Split Installation & Repair | 247 HVAC of Long Island",
       "description": "Fujitsu Airstage ductless mini-split installation, error-code diagnostics, repair, and maintenance across Long Island & NYC by 247 HVAC.",
       "h1": "Fujitsu Ductless Mini-Split Installation, Repair & Service",
-      "keywords": ["Fujitsu mini split Long Island", "Fujitsu Airstage Contractor Elite Plus", "Fujitsu error codes repair", "Fujitsu heat pump Nassau County"]
+      "keywords": [
+        "Fujitsu mini split Long Island",
+        "Fujitsu error codes repair",
+        "Fujitsu heat pump Nassau County"
+      ]
     },
     "published": true
   },
@@ -182,56 +328,125 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, and maintains Daikin ductless systems, unitary heat pumps, furnaces, and commercial VRV equipment."
     },
     "equipmentCategories": [
-      { "name": "Ductless Single & Multi-Zone Systems", "summary": "Wall-mounted, ceiling-cassette, and concealed ducted inverter heat pumps." },
-      { "name": "Daikin Fit & Unitary Heat Pumps", "summary": "Low-profile side-discharge condensers for central ducted homes with limited yard clearance." },
-      { "name": "VRV / VRF Commercial Systems", "summary": "Simultaneous heating and cooling zoning for offices, retail, and multi-family buildings." },
-      { "name": "Gas Furnaces & Air Handlers", "summary": "Variable-speed indoor air handlers and high-AFUE gas furnaces." }
+      {
+        "name": "Ductless Single & Multi-Zone Systems",
+        "summary": "Wall-mounted, ceiling-cassette, and concealed ducted inverter heat pumps."
+      },
+      {
+        "name": "Daikin Fit & Unitary Heat Pumps",
+        "summary": "Low-profile side-discharge condensers for central ducted homes with limited yard clearance."
+      },
+      {
+        "name": "VRV / VRF Commercial Systems",
+        "summary": "Simultaneous heating and cooling zoning for offices, retail, and multi-family buildings."
+      },
+      {
+        "name": "Gas Furnaces & Air Handlers",
+        "summary": "Variable-speed indoor air handlers and high-AFUE gas furnaces."
+      }
     ],
     "installationServices": [
-      { "title": "Daikin Ductless & Multi-Zone Installation", "description": "Custom multi-room zoning with wall, floor, or concealed-duct indoor units.", "serviceId": "SRV-047", "anchorText": "Ductless Mini Split AC Systems" },
-      { "title": "VRF & VRV Commercial Installation", "description": "Engineered refrigerant piping, branch selector boxes, and centralized controls.", "serviceId": "SRV-068", "anchorText": "VRF & VRV Systems" },
-      { "title": "Central AC & Heat Pump Replacement", "description": "Side-discharge and traditional split system upgrades with airflow balancing.", "serviceId": "SRV-055", "anchorText": "AC Installation Services" }
+      {
+        "title": "Daikin Ductless & Multi-Zone Installation",
+        "description": "Custom multi-room zoning with wall, floor, or concealed-duct indoor units.",
+        "serviceId": "SRV-047",
+        "anchorText": "Ductless Mini Split AC Systems"
+      },
+      {
+        "title": "VRF & VRV Commercial Installation",
+        "description": "Engineered refrigerant piping, branch selector boxes, and centralized controls.",
+        "serviceId": "SRV-068",
+        "anchorText": "VRF & VRV Systems"
+      },
+      {
+        "title": "Central AC & Heat Pump Replacement",
+        "description": "Side-discharge and traditional split system upgrades with airflow balancing.",
+        "serviceId": "SRV-055",
+        "anchorText": "AC Installation Services"
+      }
     ],
     "repairServices": [
-      { "title": "Daikin Inverter & Compressor Diagnostics", "description": "Resolving inverter fault codes, EEV issues, and refrigerant charge imbalances.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Commercial HVAC & VRV Troubleshooting", "description": "Minimizing downtime for commercial tenants and multi-zone buildings.", "serviceId": "SRV-064", "anchorText": "Commercial HVAC Services" },
-      { "title": "Heat Pump & Furnace Repair", "description": "Ignition, blower motor, and reversing valve diagnostics.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" }
+      {
+        "title": "Daikin Inverter & Compressor Diagnostics",
+        "description": "Resolving inverter fault codes, EEV issues, and refrigerant charge imbalances.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Commercial HVAC & VRV Troubleshooting",
+        "description": "Minimizing downtime for commercial tenants and multi-zone buildings.",
+        "serviceId": "SRV-064",
+        "anchorText": "Commercial HVAC Services"
+      },
+      {
+        "title": "Heat Pump & Furnace Repair",
+        "description": "Ignition, blower motor, and reversing valve diagnostics.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Residential Inverter System Maintenance", "description": "Seasonal coil cleaning, static pressure checks, and drain line treatment.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" },
-      { "title": "Commercial VRV Preventive Service", "description": "Filter, coil, condensate pump, and controller health checks for commercial buildings.", "serviceId": "SRV-083", "anchorText": "Commercial HVAC Maintenance" },
-      { "title": "Pre-Season Cooling Tune-Up", "description": "Ensuring peak summer efficiency before Long Island heat waves.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" }
+      {
+        "title": "Residential Inverter System Maintenance",
+        "description": "Seasonal coil cleaning, static pressure checks, and drain line treatment.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      },
+      {
+        "title": "Commercial VRV Preventive Service",
+        "description": "Filter, coil, condensate pump, and controller health checks for commercial buildings.",
+        "serviceId": "SRV-083",
+        "anchorText": "Commercial HVAC Maintenance"
+      },
+      {
+        "title": "Pre-Season Cooling Tune-Up",
+        "description": "Ensuring peak summer efficiency before Long Island heat waves.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Residential & Commercial VRV Capability", "detail": "Equipped to support both single-family ductless setups and multi-zone commercial VRV systems." },
-      { "title": "Compact Urban & Suburban Sizing", "detail": "Experience placing low-clearance side-discharge units for NYC and Nassau lot requirements." },
-      { "title": "24/7 Emergency Dispatch", "detail": "Rapid response across Nassau County, Suffolk County, and NYC." },
-      { "title": "Accurate Load & Airflow Testing", "detail": "Preventing short-cycling and premature compressor wear through proper commissioning." }
+      {
+        "title": "Residential & Commercial VRV Capability",
+        "detail": "Equipped to support both single-family ductless setups and multi-zone commercial VRV systems."
+      },
+      {
+        "title": "Compact Urban & Suburban Sizing",
+        "detail": "Experience placing low-clearance side-discharge units for NYC and Nassau lot requirements."
+      },
+      {
+        "title": "24/7 Emergency Dispatch",
+        "detail": "Rapid response across Nassau County, Suffolk County, and NYC."
+      },
+      {
+        "title": "Accurate Load & Airflow Testing",
+        "detail": "Preventing short-cycling and premature compressor wear through proper commissioning."
+      }
     ],
     "credentials": [
       {
         "name": "Daikin Comfort PRO",
         "issuingManufacturer": "Daikin",
-        "verificationStatus": "verified",
-        "evidenceSource": "Verified partner badge asset in repository (logo-2.jpg)",
+        "verificationStatus": "unverified",
+        "evidenceSource": "Client verification required — badge image alone is insufficient without official manufacturer documentation or dealer ID (Verified partner badge asset in repository (logo-2.jpg))",
         "badgeImage": "/247 havc/logo/logo-2.jpg",
-        "published": true
+        "published": false
       },
       {
         "name": "Daikin Design PRO Ductless",
         "issuingManufacturer": "Daikin",
-        "verificationStatus": "verified",
-        "evidenceSource": "Verified partner badge asset in repository (logo-5.jpg)",
+        "verificationStatus": "unverified",
+        "evidenceSource": "Client verification required — badge image alone is insufficient without official manufacturer documentation or dealer ID (Verified partner badge asset in repository (logo-5.jpg))",
         "badgeImage": "/247 havc/logo/logo-5.jpg",
-        "published": true
+        "published": false
       },
       {
         "name": "Daikin Design PRO VRV",
         "issuingManufacturer": "Daikin",
-        "verificationStatus": "verified",
-        "evidenceSource": "Verified partner badge asset in repository (logo-6.jpg)",
+        "verificationStatus": "unverified",
+        "evidenceSource": "Client verification required — badge image alone is insufficient without official manufacturer documentation or dealer ID (Verified partner badge asset in repository (logo-6.jpg))",
         "badgeImage": "/247 havc/logo/logo-6.jpg",
-        "published": true
+        "published": false
       }
     ],
     "faq": [
@@ -254,9 +469,14 @@
     ],
     "seo": {
       "title": "Daikin HVAC, Ductless & VRV Installation & Repair | 247 HVAC",
-      "description": "Daikin Comfort PRO & Design PRO VRV/Ductless HVAC installation, repair, and maintenance across Long Island and NYC from 247 HVAC.",
+      "description": "Daikin HVAC, ductless mini-split, and commercial VRV installation, repair, and maintenance across Long Island and NYC from 247 HVAC.",
       "h1": "Daikin HVAC, Ductless & VRV Installation & Repair",
-      "keywords": ["Daikin Comfort PRO Long Island", "Daikin VRV service NYC", "Daikin Fit installation", "Daikin ductless repair Nassau"]
+      "keywords": [
+        "Daikin HVAC Long Island",
+        "Daikin VRV service NYC",
+        "Daikin Fit installation",
+        "Daikin ductless repair Nassau"
+      ]
     },
     "published": true
   },
@@ -277,31 +497,100 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, and maintains Mitsubishi ductless and multi-zone heat pump systems for residential and commercial properties."
     },
     "equipmentCategories": [
-      { "name": "M-Series Residential Ductless", "summary": "Single- and multi-zone wall-mounted and floor-mounted heat pumps." },
-      { "name": "Hyper-Heating (H2i) Cold-Climate Units", "summary": "Engineered for reliable heating capacity in sub-freezing Northeast winters." },
-      { "name": "P-Series Light Commercial", "summary": "Ducted and ceiling-cassette systems for offices, retail, and server rooms." },
-      { "name": "CITY MULTI VRF Systems", "summary": "Scalable variable refrigerant flow zoning for larger commercial properties." }
+      {
+        "name": "M-Series Residential Ductless",
+        "summary": "Single- and multi-zone wall-mounted and floor-mounted heat pumps."
+      },
+      {
+        "name": "Hyper-Heating (H2i) Cold-Climate Units",
+        "summary": "Engineered for reliable heating capacity in sub-freezing Northeast winters."
+      },
+      {
+        "name": "P-Series Light Commercial",
+        "summary": "Ducted and ceiling-cassette systems for offices, retail, and server rooms."
+      },
+      {
+        "name": "CITY MULTI VRF Systems",
+        "summary": "Scalable variable refrigerant flow zoning for larger commercial properties."
+      }
     ],
     "installationServices": [
-      { "title": "Mitsubishi Mini-Split Installation", "description": "Precision flaring, triple evacuation, and multi-zone commissioning.", "serviceId": "SRV-047", "anchorText": "Ductless Mini Split AC Systems" },
-      { "title": "Cold-Climate Heat Pump Retrofits", "description": "Whole-home or supplemental electric heating sized for winter design temps.", "serviceId": "SRV-046", "anchorText": "Cold-Climate Heat Pumps" },
-      { "title": "Multi-Zone & VRF Setup", "description": "Branch box and multi-head piping for zoned comfort.", "serviceId": "SRV-048", "anchorText": "Multi-Zone HVAC Systems" }
+      {
+        "title": "Mitsubishi Mini-Split Installation",
+        "description": "Precision flaring, triple evacuation, and multi-zone commissioning.",
+        "serviceId": "SRV-047",
+        "anchorText": "Ductless Mini Split AC Systems"
+      },
+      {
+        "title": "Cold-Climate Heat Pump Retrofits",
+        "description": "Whole-home or supplemental electric heating sized for winter design temps.",
+        "serviceId": "SRV-046",
+        "anchorText": "Cold-Climate Heat Pumps"
+      },
+      {
+        "title": "Multi-Zone & VRF Setup",
+        "description": "Branch box and multi-head piping for zoned comfort.",
+        "serviceId": "SRV-048",
+        "anchorText": "Multi-Zone HVAC Systems"
+      }
     ],
     "repairServices": [
-      { "title": "Mitsubishi Fault & Communication Repair", "description": "Diagnosing outdoor inverter boards, LEV valves, and indoor control wiring.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Heat Pump Winter Service", "description": "Defrost operation checks, outdoor sensor testing, and heating recovery.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" },
-      { "title": "VRF Commercial Troubleshooting", "description": "Addressing multi-zone commercial cooling and heating faults.", "serviceId": "SRV-068", "anchorText": "VRF & VRV Systems" }
+      {
+        "title": "Mitsubishi Fault & Communication Repair",
+        "description": "Diagnosing outdoor inverter boards, LEV valves, and indoor control wiring.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Heat Pump Winter Service",
+        "description": "Defrost operation checks, outdoor sensor testing, and heating recovery.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      },
+      {
+        "title": "VRF Commercial Troubleshooting",
+        "description": "Addressing multi-zone commercial cooling and heating faults.",
+        "serviceId": "SRV-068",
+        "anchorText": "VRF & VRV Systems"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Annual Ductless Deep Cleaning", "description": "Cleaning blower wheels, nano-platinum filters, coils, and condensate drains.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Fall Heating Readiness Check", "description": "Verifying heating changeover and outdoor drainage before freezing weather.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" },
-      { "title": "Residential Maintenance Agreements", "description": "Routine care to keep multi-zone systems running quietly and efficiently.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Annual Ductless Deep Cleaning",
+        "description": "Cleaning blower wheels, nano-platinum filters, coils, and condensate drains.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Fall Heating Readiness Check",
+        "description": "Verifying heating changeover and outdoor drainage before freezing weather.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      },
+      {
+        "title": "Residential Maintenance Agreements",
+        "description": "Routine care to keep multi-zone systems running quietly and efficiently.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Cold-Climate Sizing Knowledge", "detail": "Proper room-by-room capacity planning for Long Island's coastal winters." },
-      { "title": "24/7 Emergency Response", "detail": "Fast technician dispatch when cooling or heating zones go down." },
-      { "title": "Clean Line-Set & Drain Routing", "detail": "Protective line-hide covers and pitched condensate lines to prevent leaks." },
-      { "title": "Broad Long Island & NYC Coverage", "detail": "Serving Nassau County, Suffolk County, Queens, Brooklyn, and Manhattan." }
+      {
+        "title": "Cold-Climate Sizing Knowledge",
+        "detail": "Proper room-by-room capacity planning for Long Island's coastal winters."
+      },
+      {
+        "title": "24/7 Emergency Response",
+        "detail": "Fast technician dispatch when cooling or heating zones go down."
+      },
+      {
+        "title": "Clean Line-Set & Drain Routing",
+        "detail": "Protective line-hide covers and pitched condensate lines to prevent leaks."
+      },
+      {
+        "title": "Broad Long Island & NYC Coverage",
+        "detail": "Serving Nassau County, Suffolk County, Queens, Brooklyn, and Manhattan."
+      }
     ],
     "credentials": [
       {
@@ -334,7 +623,12 @@
       "title": "Mitsubishi Electric Mini-Split Repair & Installation | 247 HVAC",
       "description": "Independent installation, repair, and maintenance for Mitsubishi Electric ductless mini-splits and Hyper-Heating heat pumps on Long Island & NYC.",
       "h1": "Mitsubishi Electric Ductless & Heat Pump Services",
-      "keywords": ["Mitsubishi mini split Long Island", "Mitsubishi Hyper-Heating repair", "Mitsubishi ductless Nassau County", "Mitsubishi HVAC service"]
+      "keywords": [
+        "Mitsubishi mini split Long Island",
+        "Mitsubishi Hyper-Heating repair",
+        "Mitsubishi ductless Nassau County",
+        "Mitsubishi HVAC service"
+      ]
     },
     "published": true
   },
@@ -355,31 +649,100 @@
       "equipmentSummary": "247 HVAC of Long Island services, repairs, and replaces Carrier residential furnaces, central AC condensers, heat pumps, and commercial rooftop units."
     },
     "equipmentCategories": [
-      { "name": "Central Air Conditioners", "summary": "Single-stage, two-stage, and variable-speed condensers for ducted homes." },
-      { "name": "Gas Furnaces", "summary": "80% and 96%+ AFUE condensing furnaces with ECM variable-speed blowers." },
-      { "name": "Heat Pumps & Fan Coils", "summary": "Electric heating and cooling split systems and dual-fuel configurations." },
-      { "name": "Commercial Rooftop Units (RTUs)", "summary": "Packaged gas/electric and heat pump rooftops for commercial buildings." }
+      {
+        "name": "Central Air Conditioners",
+        "summary": "Single-stage, two-stage, and variable-speed condensers for ducted homes."
+      },
+      {
+        "name": "Gas Furnaces",
+        "summary": "80% and 96%+ AFUE condensing furnaces with ECM variable-speed blowers."
+      },
+      {
+        "name": "Heat Pumps & Fan Coils",
+        "summary": "Electric heating and cooling split systems and dual-fuel configurations."
+      },
+      {
+        "name": "Commercial Rooftop Units (RTUs)",
+        "summary": "Packaged gas/electric and heat pump rooftops for commercial buildings."
+      }
     ],
     "installationServices": [
-      { "title": "Carrier Central AC Replacement", "description": "Matched condenser and evaporator coil installation with refrigerant line testing.", "serviceId": "SRV-055", "anchorText": "AC Installation Services" },
-      { "title": "Carrier Gas Furnace Replacement", "description": "Safe venting, gas piping, and airflow calibration for new furnaces.", "serviceId": "SRV-044", "anchorText": "Furnace Replacement Services" },
-      { "title": "Commercial Rooftop HVAC Installation", "description": "Curb-matched RTU replacement and economizer setup for commercial properties.", "serviceId": "SRV-065", "anchorText": "Commercial Rooftop HVAC Units" }
+      {
+        "title": "Carrier Central AC Replacement",
+        "description": "Matched condenser and evaporator coil installation with refrigerant line testing.",
+        "serviceId": "SRV-055",
+        "anchorText": "AC Installation Services"
+      },
+      {
+        "title": "Carrier Gas Furnace Replacement",
+        "description": "Safe venting, gas piping, and airflow calibration for new furnaces.",
+        "serviceId": "SRV-044",
+        "anchorText": "Furnace Replacement Services"
+      },
+      {
+        "title": "Commercial Rooftop HVAC Installation",
+        "description": "Curb-matched RTU replacement and economizer setup for commercial properties.",
+        "serviceId": "SRV-065",
+        "anchorText": "Commercial Rooftop HVAC Units"
+      }
     ],
     "repairServices": [
-      { "title": "Carrier AC & Heat Pump Repair", "description": "Capacitor, contactor, compressor, and refrigerant leak diagnostics.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Carrier Furnace Troubleshooting", "description": "Flame sensor, igniter, inducer motor, and limit switch repairs.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Commercial Carrier RTU Service", "description": "Rapid commercial diagnostics to protect business operations.", "serviceId": "SRV-064", "anchorText": "Commercial HVAC Services" }
+      {
+        "title": "Carrier AC & Heat Pump Repair",
+        "description": "Capacitor, contactor, compressor, and refrigerant leak diagnostics.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Carrier Furnace Troubleshooting",
+        "description": "Flame sensor, igniter, inducer motor, and limit switch repairs.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Commercial Carrier RTU Service",
+        "description": "Rapid commercial diagnostics to protect business operations.",
+        "serviceId": "SRV-064",
+        "anchorText": "Commercial HVAC Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Seasonal Cooling Tune-Up", "description": "Condenser coil wash, subcooling/superheat check, and drain clearing.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Residential HVAC Maintenance", "description": "Biannual heating and cooling inspections for reliable seasonal transitions.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" },
-      { "title": "Commercial Maintenance Plans", "description": "Filter, belt, and economizer inspections for Carrier commercial units.", "serviceId": "SRV-083", "anchorText": "Commercial HVAC Maintenance" }
+      {
+        "title": "Seasonal Cooling Tune-Up",
+        "description": "Condenser coil wash, subcooling/superheat check, and drain clearing.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Residential HVAC Maintenance",
+        "description": "Biannual heating and cooling inspections for reliable seasonal transitions.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      },
+      {
+        "title": "Commercial Maintenance Plans",
+        "description": "Filter, belt, and economizer inspections for Carrier commercial units.",
+        "serviceId": "SRV-083",
+        "anchorText": "Commercial HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "24/7 Emergency Breakdown Service", "detail": "Immediate dispatch for summer AC outages and winter furnace failures." },
-      { "title": "Residential & Commercial Readiness", "detail": "Supporting both single-family ducted systems and commercial rooftop units." },
-      { "title": "Complete Airflow & Duct Checks", "detail": "Evaluating static pressure and duct sealing alongside equipment replacement." },
-      { "title": "Long Island & NYC Service Coverage", "detail": "Serving Nassau County, Suffolk County, and NYC neighborhoods." }
+      {
+        "title": "24/7 Emergency Breakdown Service",
+        "detail": "Immediate dispatch for summer AC outages and winter furnace failures."
+      },
+      {
+        "title": "Residential & Commercial Readiness",
+        "detail": "Supporting both single-family ducted systems and commercial rooftop units."
+      },
+      {
+        "title": "Complete Airflow & Duct Checks",
+        "detail": "Evaluating static pressure and duct sealing alongside equipment replacement."
+      },
+      {
+        "title": "Long Island & NYC Service Coverage",
+        "detail": "Serving Nassau County, Suffolk County, and NYC neighborhoods."
+      }
     ],
     "credentials": [
       {
@@ -412,7 +775,12 @@
       "title": "Carrier HVAC Repair, Maintenance & Replacement | 247 HVAC",
       "description": "Independent Carrier AC, gas furnace, heat pump, and commercial rooftop HVAC repair, maintenance, and replacement in Long Island & NYC.",
       "h1": "Carrier HVAC Repair, Replacement & Maintenance",
-      "keywords": ["Carrier HVAC repair Long Island", "Carrier furnace service Nassau", "Carrier AC replacement Suffolk", "Carrier rooftop HVAC NYC"]
+      "keywords": [
+        "Carrier HVAC repair Long Island",
+        "Carrier furnace service Nassau",
+        "Carrier AC replacement Suffolk",
+        "Carrier rooftop HVAC NYC"
+      ]
     },
     "published": true
   },
@@ -433,31 +801,100 @@
       "equipmentSummary": "247 HVAC of Long Island provides diagnostics, repair, preventive maintenance, and replacement for Trane residential and commercial systems."
     },
     "equipmentCategories": [
-      { "name": "Residential Central Air Conditioners", "summary": "Single-stage, multi-stage, and variable-speed outdoor condensing units." },
-      { "name": "Gas Furnaces & Air Handlers", "summary": "High-efficiency forced-air heating and matched indoor air handlers." },
-      { "name": "Commercial Rooftops & Packaged Units", "summary": "Voyager and Precedent-style commercial heating and cooling units." },
-      { "name": "Commercial Chillers & Hydronics", "summary": "Large-scale commercial cooling plant service and support." }
+      {
+        "name": "Residential Central Air Conditioners",
+        "summary": "Single-stage, multi-stage, and variable-speed outdoor condensing units."
+      },
+      {
+        "name": "Gas Furnaces & Air Handlers",
+        "summary": "High-efficiency forced-air heating and matched indoor air handlers."
+      },
+      {
+        "name": "Commercial Rooftops & Packaged Units",
+        "summary": "Voyager and Precedent-style commercial heating and cooling units."
+      },
+      {
+        "name": "Commercial Chillers & Hydronics",
+        "summary": "Large-scale commercial cooling plant service and support."
+      }
     ],
     "installationServices": [
-      { "title": "Trane AC & Heat Pump Installation", "description": "Properly sized residential and commercial cooling replacements.", "serviceId": "SRV-055", "anchorText": "AC Installation Services" },
-      { "title": "Trane Furnace Replacement", "description": "High-efficiency forced-air furnace installation and duct balancing.", "serviceId": "SRV-044", "anchorText": "Furnace Replacement Services" },
-      { "title": "Commercial Rooftop & Chiller Support", "description": "Commercial HVAC equipment replacement and commissioning.", "serviceId": "SRV-065", "anchorText": "Commercial Rooftop HVAC Units" }
+      {
+        "title": "Trane AC & Heat Pump Installation",
+        "description": "Properly sized residential and commercial cooling replacements.",
+        "serviceId": "SRV-055",
+        "anchorText": "AC Installation Services"
+      },
+      {
+        "title": "Trane Furnace Replacement",
+        "description": "High-efficiency forced-air furnace installation and duct balancing.",
+        "serviceId": "SRV-044",
+        "anchorText": "Furnace Replacement Services"
+      },
+      {
+        "title": "Commercial Rooftop & Chiller Support",
+        "description": "Commercial HVAC equipment replacement and commissioning.",
+        "serviceId": "SRV-065",
+        "anchorText": "Commercial Rooftop HVAC Units"
+      }
     ],
     "repairServices": [
-      { "title": "Trane AC & Coil Repair", "description": "Diagnosing compressor faults, TXVs, control boards, and airflow restrictions.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Trane Furnace & Heating Repair", "description": "24/7 heating diagnostics for residential and commercial Trane systems.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Commercial Chiller & RTU Repair", "description": "Targeted commercial troubleshooting to restore building comfort.", "serviceId": "SRV-067", "anchorText": "Commercial Chillers" }
+      {
+        "title": "Trane AC & Coil Repair",
+        "description": "Diagnosing compressor faults, TXVs, control boards, and airflow restrictions.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Trane Furnace & Heating Repair",
+        "description": "24/7 heating diagnostics for residential and commercial Trane systems.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Commercial Chiller & RTU Repair",
+        "description": "Targeted commercial troubleshooting to restore building comfort.",
+        "serviceId": "SRV-067",
+        "anchorText": "Commercial Chillers"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Spine Fin Coil & Condenser Care", "description": "Gentle, thorough coil cleaning and electrical testing.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Residential Annual Inspections", "description": "Keeping residential Trane furnaces and AC units ready for peak seasons.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" },
-      { "title": "Commercial HVAC Maintenance", "description": "Scheduled filter, belt, and control checks for commercial Trane equipment.", "serviceId": "SRV-083", "anchorText": "Commercial HVAC Maintenance" }
+      {
+        "title": "Spine Fin Coil & Condenser Care",
+        "description": "Gentle, thorough coil cleaning and electrical testing.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Residential Annual Inspections",
+        "description": "Keeping residential Trane furnaces and AC units ready for peak seasons.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      },
+      {
+        "title": "Commercial HVAC Maintenance",
+        "description": "Scheduled filter, belt, and control checks for commercial Trane equipment.",
+        "serviceId": "SRV-083",
+        "anchorText": "Commercial HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Experienced Commercial & Residential Techs", "detail": "Capable of servicing both home split systems and commercial rooftop/chiller plants." },
-      { "title": "24/7 Emergency Availability", "detail": "Round-the-clock dispatch for urgent heating or cooling failures." },
-      { "title": "Careful Coil & Component Handling", "detail": "Proper cleaning methods for Trane outdoor coils and variable-speed blowers." },
-      { "title": "Long Island & NYC Coverage", "detail": "Serving Nassau, Suffolk, Queens, Brooklyn, and Manhattan." }
+      {
+        "title": "Experienced Commercial & Residential Techs",
+        "detail": "Capable of servicing both home split systems and commercial rooftop/chiller plants."
+      },
+      {
+        "title": "24/7 Emergency Availability",
+        "detail": "Round-the-clock dispatch for urgent heating or cooling failures."
+      },
+      {
+        "title": "Careful Coil & Component Handling",
+        "detail": "Proper cleaning methods for Trane outdoor coils and variable-speed blowers."
+      },
+      {
+        "title": "Long Island & NYC Coverage",
+        "detail": "Serving Nassau, Suffolk, Queens, Brooklyn, and Manhattan."
+      }
     ],
     "credentials": [
       {
@@ -490,7 +927,12 @@
       "title": "Trane HVAC Repair, Maintenance & Replacement | 247 HVAC",
       "description": "Independent Trane AC, furnace, heat pump, commercial rooftop, and chiller repair and maintenance across Long Island & NYC by 247 HVAC.",
       "h1": "Trane HVAC Repair, Replacement & Maintenance",
-      "keywords": ["Trane HVAC repair Long Island", "Trane commercial service NYC", "Trane furnace repair Nassau", "Trane AC maintenance Suffolk"]
+      "keywords": [
+        "Trane HVAC repair Long Island",
+        "Trane commercial service NYC",
+        "Trane furnace repair Nassau",
+        "Trane AC maintenance Suffolk"
+      ]
     },
     "published": true
   },
@@ -511,31 +953,100 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, and maintains Amana residential furnaces, air conditioners, and heat pumps across Long Island and NYC."
     },
     "equipmentCategories": [
-      { "name": "Residential Gas Furnaces", "summary": "80% and 96%+ AFUE single-stage, two-stage, and modulating furnaces." },
-      { "name": "Central Air Conditioners", "summary": "Split-system cooling units matched to residential ductwork." },
-      { "name": "Residential Heat Pumps", "summary": "All-electric heating and cooling split systems." },
-      { "name": "Air Handlers & Coils", "summary": "Matched indoor coils and variable-speed air handlers." }
+      {
+        "name": "Residential Gas Furnaces",
+        "summary": "80% and 96%+ AFUE single-stage, two-stage, and modulating furnaces."
+      },
+      {
+        "name": "Central Air Conditioners",
+        "summary": "Split-system cooling units matched to residential ductwork."
+      },
+      {
+        "name": "Residential Heat Pumps",
+        "summary": "All-electric heating and cooling split systems."
+      },
+      {
+        "name": "Air Handlers & Coils",
+        "summary": "Matched indoor coils and variable-speed air handlers."
+      }
     ],
     "installationServices": [
-      { "title": "Amana Furnace Installation & Replacement", "description": "Safe venting, gas pressure setup, and airflow calibration.", "serviceId": "SRV-044", "anchorText": "Furnace Replacement Services" },
-      { "title": "Amana Central AC Installation", "description": "Properly sized condenser and evaporator coil installations.", "serviceId": "SRV-055", "anchorText": "AC Installation Services" },
-      { "title": "Residential HVAC System Upgrades", "description": "Full heating and cooling system replacements for Long Island homes.", "serviceId": "SRV-069", "anchorText": "Residential HVAC Services" }
+      {
+        "title": "Amana Furnace Installation & Replacement",
+        "description": "Safe venting, gas pressure setup, and airflow calibration.",
+        "serviceId": "SRV-044",
+        "anchorText": "Furnace Replacement Services"
+      },
+      {
+        "title": "Amana Central AC Installation",
+        "description": "Properly sized condenser and evaporator coil installations.",
+        "serviceId": "SRV-055",
+        "anchorText": "AC Installation Services"
+      },
+      {
+        "title": "Residential HVAC System Upgrades",
+        "description": "Full heating and cooling system replacements for Long Island homes.",
+        "serviceId": "SRV-069",
+        "anchorText": "Residential HVAC Services"
+      }
     ],
     "repairServices": [
-      { "title": "Amana Furnace Repair", "description": "Troubleshooting igniters, flame sensors, pressure switches, and blower motors.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Amana AC Repair", "description": "Diagnosing refrigerant leaks, capacitors, contactors, and frozen coils.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Heat Pump Troubleshooting", "description": "Restoring heating and cooling changeover and defrost operation.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" }
+      {
+        "title": "Amana Furnace Repair",
+        "description": "Troubleshooting igniters, flame sensors, pressure switches, and blower motors.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Amana AC Repair",
+        "description": "Diagnosing refrigerant leaks, capacitors, contactors, and frozen coils.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Heat Pump Troubleshooting",
+        "description": "Restoring heating and cooling changeover and defrost operation.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Heating Tune-Ups & Safety Checks", "description": "Heat exchanger inspection, combustion check, and filter replacement.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" },
-      { "title": "Summer AC Tune-Ups", "description": "Outdoor coil cleaning, electrical testing, and drain line flushing.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Annual Residential Maintenance", "description": "Routine spring and fall visits to reduce unexpected breakdowns.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Heating Tune-Ups & Safety Checks",
+        "description": "Heat exchanger inspection, combustion check, and filter replacement.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      },
+      {
+        "title": "Summer AC Tune-Ups",
+        "description": "Outdoor coil cleaning, electrical testing, and drain line flushing.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Annual Residential Maintenance",
+        "description": "Routine spring and fall visits to reduce unexpected breakdowns.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Residential Comfort Specialists", "detail": "Tailored solutions for Long Island ranches, colonials, capes, and townhomes." },
-      { "title": "24/7 Emergency Dispatch", "detail": "Prompt response when your furnace or AC stops working." },
-      { "title": "Clear Repair vs. Replace Guidance", "detail": "Honest assessments so you can make informed equipment decisions." },
-      { "title": "Full Nassau, Suffolk & NYC Reach", "detail": "Local technicians dispatched across Long Island and New York City." }
+      {
+        "title": "Residential Comfort Specialists",
+        "detail": "Tailored solutions for Long Island ranches, colonials, capes, and townhomes."
+      },
+      {
+        "title": "24/7 Emergency Dispatch",
+        "detail": "Prompt response when your furnace or AC stops working."
+      },
+      {
+        "title": "Clear Repair vs. Replace Guidance",
+        "detail": "Honest assessments so you can make informed equipment decisions."
+      },
+      {
+        "title": "Full Nassau, Suffolk & NYC Reach",
+        "detail": "Local technicians dispatched across Long Island and New York City."
+      }
     ],
     "credentials": [
       {
@@ -568,7 +1079,12 @@
       "title": "Amana HVAC Repair, Maintenance & Installation | 247 HVAC",
       "description": "Independent Amana gas furnace, central AC, and heat pump repair, maintenance, and replacement services in Long Island & NYC by 247 HVAC.",
       "h1": "Amana Furnace & Air Conditioning Services",
-      "keywords": ["Amana HVAC repair Long Island", "Amana furnace service Nassau", "Amana AC repair Suffolk", "Amana heating and cooling"]
+      "keywords": [
+        "Amana HVAC repair Long Island",
+        "Amana furnace service Nassau",
+        "Amana AC repair Suffolk",
+        "Amana heating and cooling"
+      ]
     },
     "published": true
   },
@@ -589,31 +1105,100 @@
       "equipmentSummary": "247 HVAC of Long Island stocks common replacement components and services Goodman furnaces, central AC systems, and heat pumps 24/7."
     },
     "equipmentCategories": [
-      { "name": "Central Air Conditioners", "summary": "Reliable single-stage and multi-stage residential cooling condensers." },
-      { "name": "Gas Furnaces", "summary": "Standard and high-efficiency condensing furnaces for forced-air homes." },
-      { "name": "Heat Pumps & Air Handlers", "summary": "Electric split systems and modular indoor air handlers." },
-      { "name": "Packaged HVAC Units", "summary": "All-in-one heating and cooling units for residential and light-commercial spaces." }
+      {
+        "name": "Central Air Conditioners",
+        "summary": "Reliable single-stage and multi-stage residential cooling condensers."
+      },
+      {
+        "name": "Gas Furnaces",
+        "summary": "Standard and high-efficiency condensing furnaces for forced-air homes."
+      },
+      {
+        "name": "Heat Pumps & Air Handlers",
+        "summary": "Electric split systems and modular indoor air handlers."
+      },
+      {
+        "name": "Packaged HVAC Units",
+        "summary": "All-in-one heating and cooling units for residential and light-commercial spaces."
+      }
     ],
     "installationServices": [
-      { "title": "Goodman AC Installation", "description": "Matched condenser and evaporator coil installation with proper airflow setup.", "serviceId": "SRV-055", "anchorText": "AC Installation Services" },
-      { "title": "Goodman Furnace Replacement", "description": "Clean removal and code-compliant installation of new gas furnaces.", "serviceId": "SRV-044", "anchorText": "Furnace Replacement Services" },
-      { "title": "Residential Heating & Cooling Upgrades", "description": "Complete forced-air system replacements for Long Island homes.", "serviceId": "SRV-069", "anchorText": "Residential HVAC Services" }
+      {
+        "title": "Goodman AC Installation",
+        "description": "Matched condenser and evaporator coil installation with proper airflow setup.",
+        "serviceId": "SRV-055",
+        "anchorText": "AC Installation Services"
+      },
+      {
+        "title": "Goodman Furnace Replacement",
+        "description": "Clean removal and code-compliant installation of new gas furnaces.",
+        "serviceId": "SRV-044",
+        "anchorText": "Furnace Replacement Services"
+      },
+      {
+        "title": "Residential Heating & Cooling Upgrades",
+        "description": "Complete forced-air system replacements for Long Island homes.",
+        "serviceId": "SRV-069",
+        "anchorText": "Residential HVAC Services"
+      }
     ],
     "repairServices": [
-      { "title": "Goodman AC Troubleshooting", "description": "Capacitor, fan motor, contactor, and refrigerant diagnostics.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Goodman Furnace Repair", "description": "Control board, igniter, pressure switch, and gas valve repairs.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Heat Pump Repair", "description": "Defrost control and reversing valve troubleshooting.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" }
+      {
+        "title": "Goodman AC Troubleshooting",
+        "description": "Capacitor, fan motor, contactor, and refrigerant diagnostics.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Goodman Furnace Repair",
+        "description": "Control board, igniter, pressure switch, and gas valve repairs.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Heat Pump Repair",
+        "description": "Defrost control and reversing valve troubleshooting.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Annual Cooling Tune-Ups", "description": "Coil cleaning, subcooling checks, and condensate drain service.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Annual Heating Inspections", "description": "Burner cleaning, heat exchanger safety check, and amp-draw testing.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" },
-      { "title": "Residential Maintenance Plans", "description": "Preventive seasonal checkups to extend equipment life.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Annual Cooling Tune-Ups",
+        "description": "Coil cleaning, subcooling checks, and condensate drain service.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Annual Heating Inspections",
+        "description": "Burner cleaning, heat exchanger safety check, and amp-draw testing.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      },
+      {
+        "title": "Residential Maintenance Plans",
+        "description": "Preventive seasonal checkups to extend equipment life.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Fast Parts Availability", "detail": "Common Goodman capacitors, igniters, sensors, and motors are widely serviceable." },
-      { "title": "Proper Installation Standards", "detail": "Careful brazing, nitrogen purging, and vacuum testing for long-term reliability." },
-      { "title": "24/7 Emergency Support", "detail": "Round-the-clock dispatch for no-cool and no-heat emergencies." },
-      { "title": "Nassau, Suffolk & NYC Coverage", "detail": "Serving homeowners and property managers across the region." }
+      {
+        "title": "Fast Parts Availability",
+        "detail": "Common Goodman capacitors, igniters, sensors, and motors are widely serviceable."
+      },
+      {
+        "title": "Proper Installation Standards",
+        "detail": "Careful brazing, nitrogen purging, and vacuum testing for long-term reliability."
+      },
+      {
+        "title": "24/7 Emergency Support",
+        "detail": "Round-the-clock dispatch for no-cool and no-heat emergencies."
+      },
+      {
+        "title": "Nassau, Suffolk & NYC Coverage",
+        "detail": "Serving homeowners and property managers across the region."
+      }
     ],
     "credentials": [
       {
@@ -646,7 +1231,12 @@
       "title": "Goodman HVAC Repair, Maintenance & Replacement | 247 HVAC",
       "description": "Independent Goodman air conditioner, gas furnace, and heat pump repair, maintenance, and installation across Long Island & NYC by 247 HVAC.",
       "h1": "Goodman HVAC Repair, Installation & Maintenance",
-      "keywords": ["Goodman HVAC repair Long Island", "Goodman furnace repair Nassau", "Goodman AC service Suffolk", "Goodman heat pump NYC"]
+      "keywords": [
+        "Goodman HVAC repair Long Island",
+        "Goodman furnace repair Nassau",
+        "Goodman AC service Suffolk",
+        "Goodman heat pump NYC"
+      ]
     },
     "published": true
   },
@@ -667,29 +1257,90 @@
       "equipmentSummary": "247 HVAC of Long Island provides installation, troubleshooting, refrigerant service, and seasonal cleaning for TCL ductless HVAC systems."
     },
     "equipmentCategories": [
-      { "name": "Ductless Mini-Split Systems", "summary": "Wall-mounted inverter cooling and heating units for bedrooms, offices, and additions." },
-      { "name": "Inverter Heat Pumps", "summary": "Variable-speed outdoor condensers for year-round comfort." },
-      { "name": "Smart Wi-Fi Ductless Controls", "summary": "App-connected scheduling and temperature management." }
+      {
+        "name": "Ductless Mini-Split Systems",
+        "summary": "Wall-mounted inverter cooling and heating units for bedrooms, offices, and additions."
+      },
+      {
+        "name": "Inverter Heat Pumps",
+        "summary": "Variable-speed outdoor condensers for year-round comfort."
+      },
+      {
+        "name": "Smart Wi-Fi Ductless Controls",
+        "summary": "App-connected scheduling and temperature management."
+      }
     ],
     "installationServices": [
-      { "title": "Ductless Mini-Split Installation", "description": "Proper electrical, line-set, and condensate setup for TCL split units.", "serviceId": "SRV-047", "anchorText": "Ductless Mini Split AC Systems" },
-      { "title": "Ductless HVAC System Setup", "description": "Zone planning and clean wall-mount installation.", "serviceId": "SRV-060", "anchorText": "Ductless HVAC Services" },
-      { "title": "AC Installation & Replacement", "description": "Replacing aging room or split cooling equipment.", "serviceId": "SRV-055", "anchorText": "AC Installation Services" }
+      {
+        "title": "Ductless Mini-Split Installation",
+        "description": "Proper electrical, line-set, and condensate setup for TCL split units.",
+        "serviceId": "SRV-047",
+        "anchorText": "Ductless Mini Split AC Systems"
+      },
+      {
+        "title": "Ductless HVAC System Setup",
+        "description": "Zone planning and clean wall-mount installation.",
+        "serviceId": "SRV-060",
+        "anchorText": "Ductless HVAC Services"
+      },
+      {
+        "title": "AC Installation & Replacement",
+        "description": "Replacing aging room or split cooling equipment.",
+        "serviceId": "SRV-055",
+        "anchorText": "AC Installation Services"
+      }
     ],
     "repairServices": [
-      { "title": "TCL Mini-Split Repair", "description": "Diagnosing error codes, refrigerant leaks, and drainage issues.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" },
-      { "title": "Heat Pump Troubleshooting", "description": "Restoring heating mode, fan operation, and sensor accuracy.", "serviceId": "SRV-045", "anchorText": "Heat Pump Installation & Repair" },
-      { "title": "Residential HVAC Diagnostics", "description": "Electrical and airflow testing for home comfort systems.", "serviceId": "SRV-069", "anchorText": "Residential HVAC Services" }
+      {
+        "title": "TCL Mini-Split Repair",
+        "description": "Diagnosing error codes, refrigerant leaks, and drainage issues.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      },
+      {
+        "title": "Heat Pump Troubleshooting",
+        "description": "Restoring heating mode, fan operation, and sensor accuracy.",
+        "serviceId": "SRV-045",
+        "anchorText": "Heat Pump Installation & Repair"
+      },
+      {
+        "title": "Residential HVAC Diagnostics",
+        "description": "Electrical and airflow testing for home comfort systems.",
+        "serviceId": "SRV-069",
+        "anchorText": "Residential HVAC Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Ductless Coil & Blower Cleaning", "description": "Removing dust and mold buildup from indoor blower wheels and drains.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Annual Residential Maintenance", "description": "Routine performance and refrigerant checks before peak summer/winter.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Ductless Coil & Blower Cleaning",
+        "description": "Removing dust and mold buildup from indoor blower wheels and drains.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Annual Residential Maintenance",
+        "description": "Routine performance and refrigerant checks before peak summer/winter.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Proper Flare & Vacuum Commissioning", "detail": "Preventing slow refrigerant leaks common in improperly installed mini-splits." },
-      { "title": "24/7 Emergency Availability", "detail": "Prompt repair service when your cooling or heating zone goes offline." },
-      { "title": "Thorough Indoor Unit Cleaning", "detail": "Keeping ductless coils and drain pans clean for healthy indoor air." },
-      { "title": "Long Island & NYC Service", "detail": "Available across Nassau County, Suffolk County, and the five boroughs." }
+      {
+        "title": "Proper Flare & Vacuum Commissioning",
+        "detail": "Preventing slow refrigerant leaks common in improperly installed mini-splits."
+      },
+      {
+        "title": "24/7 Emergency Availability",
+        "detail": "Prompt repair service when your cooling or heating zone goes offline."
+      },
+      {
+        "title": "Thorough Indoor Unit Cleaning",
+        "detail": "Keeping ductless coils and drain pans clean for healthy indoor air."
+      },
+      {
+        "title": "Long Island & NYC Service",
+        "detail": "Available across Nassau County, Suffolk County, and the five boroughs."
+      }
     ],
     "credentials": [
       {
@@ -722,7 +1373,12 @@
       "title": "TCL Mini-Split Installation & Repair | 247 HVAC of Long Island",
       "description": "Independent TCL ductless mini-split installation, repair, and maintenance across Long Island and NYC by 247 HVAC.",
       "h1": "TCL Ductless Mini-Split Installation & Repair",
-      "keywords": ["TCL mini split Long Island", "TCL AC repair Nassau", "TCL ductless installation NYC", "TCL HVAC service"]
+      "keywords": [
+        "TCL mini split Long Island",
+        "TCL AC repair Nassau",
+        "TCL ductless installation NYC",
+        "TCL HVAC service"
+      ]
     },
     "published": true
   },
@@ -743,31 +1399,100 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, and maintains Rheem gas furnaces, heat pumps, central AC units, and water heaters across Long Island and NYC."
     },
     "equipmentCategories": [
-      { "name": "Rheem Gas Furnaces", "summary": "80% and 95%+ AFUE forced-air heating systems." },
-      { "name": "Rheem Heat Pumps & Central AC", "summary": "Split-system cooling and year-round electric heat pumps." },
-      { "name": "Tank & Tankless Water Heaters", "summary": "Gas, electric, and hybrid heat pump water heaters for reliable hot water." },
-      { "name": "Commercial Water & Comfort Units", "summary": "Light-commercial water heating and packaged HVAC solutions." }
+      {
+        "name": "Rheem Gas Furnaces",
+        "summary": "80% and 95%+ AFUE forced-air heating systems."
+      },
+      {
+        "name": "Rheem Heat Pumps & Central AC",
+        "summary": "Split-system cooling and year-round electric heat pumps."
+      },
+      {
+        "name": "Tank & Tankless Water Heaters",
+        "summary": "Gas, electric, and hybrid heat pump water heaters for reliable hot water."
+      },
+      {
+        "name": "Commercial Water & Comfort Units",
+        "summary": "Light-commercial water heating and packaged HVAC solutions."
+      }
     ],
     "installationServices": [
-      { "title": "Rheem Gas Furnace Installation", "description": "Code-compliant venting, gas sizing, and airflow setup.", "serviceId": "SRV-089", "anchorText": "Explore Rheem Gas Furnaces" },
-      { "title": "Rheem Heat Pump Installation", "description": "Matched indoor air handler and outdoor heat pump commissioning.", "serviceId": "SRV-090", "anchorText": "Explore Rheem Heat Pumps" },
-      { "title": "Rheem Water Heater Replacement", "description": "Tank, tankless, and hybrid water heater installation with expansion tank setup.", "serviceId": "SRV-091", "anchorText": "Explore Rheem Water Heaters" }
+      {
+        "title": "Rheem Gas Furnace Installation",
+        "description": "Code-compliant venting, gas sizing, and airflow setup.",
+        "serviceId": "SRV-089",
+        "anchorText": "Explore Rheem Gas Furnaces"
+      },
+      {
+        "title": "Rheem Heat Pump Installation",
+        "description": "Matched indoor air handler and outdoor heat pump commissioning.",
+        "serviceId": "SRV-090",
+        "anchorText": "Explore Rheem Heat Pumps"
+      },
+      {
+        "title": "Rheem Water Heater Replacement",
+        "description": "Tank, tankless, and hybrid water heater installation with expansion tank setup.",
+        "serviceId": "SRV-091",
+        "anchorText": "Explore Rheem Water Heaters"
+      }
     ],
     "repairServices": [
-      { "title": "Water Heater Diagnostics & Repair", "description": "Resolving pilot/igniter faults, thermostats, heating elements, and leaks.", "serviceId": "SRV-023", "anchorText": "Water Heaters Service" },
-      { "title": "Rheem Furnace & Heating Repair", "description": "24/7 no-heat response for ignition, blower, and sensor failures.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Rheem AC & Heat Pump Repair", "description": "Refrigerant, electrical, and defrost cycle troubleshooting.", "serviceId": "SRV-054", "anchorText": "AC Repair Services" }
+      {
+        "title": "Water Heater Diagnostics & Repair",
+        "description": "Resolving pilot/igniter faults, thermostats, heating elements, and leaks.",
+        "serviceId": "SRV-023",
+        "anchorText": "Water Heaters Service"
+      },
+      {
+        "title": "Rheem Furnace & Heating Repair",
+        "description": "24/7 no-heat response for ignition, blower, and sensor failures.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Rheem AC & Heat Pump Repair",
+        "description": "Refrigerant, electrical, and defrost cycle troubleshooting.",
+        "serviceId": "SRV-054",
+        "anchorText": "AC Repair Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Water Heater Flushing & Anode Checks", "description": "Sediment flushing and safety valve testing to extend tank life.", "serviceId": "SRV-025", "anchorText": "Water Heater Installation & Replacement" },
-      { "title": "Seasonal Cooling Maintenance", "description": "Coil cleaning and refrigerant pressure verification.", "serviceId": "SRV-056", "anchorText": "AC Maintenance Services" },
-      { "title": "Annual Residential HVAC Care", "description": "Combined heating and cooling tune-ups for Rheem comfort systems.", "serviceId": "SRV-079", "anchorText": "Residential HVAC Maintenance" }
+      {
+        "title": "Water Heater Flushing & Anode Checks",
+        "description": "Sediment flushing and safety valve testing to extend tank life.",
+        "serviceId": "SRV-025",
+        "anchorText": "Water Heater Installation & Replacement"
+      },
+      {
+        "title": "Seasonal Cooling Maintenance",
+        "description": "Coil cleaning and refrigerant pressure verification.",
+        "serviceId": "SRV-056",
+        "anchorText": "AC Maintenance Services"
+      },
+      {
+        "title": "Annual Residential HVAC Care",
+        "description": "Combined heating and cooling tune-ups for Rheem comfort systems.",
+        "serviceId": "SRV-079",
+        "anchorText": "Residential HVAC Maintenance"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Combined HVAC & Plumbing Capability", "detail": "One team for Rheem furnaces, heat pumps, AC units, and water heaters." },
-      { "title": "24/7 Emergency Dispatch", "detail": "Fast response for no-hot-water, no-heat, or no-AC emergencies." },
-      { "title": "Proper Venting & Gas Line Sizing", "detail": "Ensuring safe combustion and manufacturer-compliant clearances." },
-      { "title": "Nassau, Suffolk & NYC Coverage", "detail": "Serving residential and commercial properties throughout the region." }
+      {
+        "title": "Combined HVAC & Plumbing Capability",
+        "detail": "One team for Rheem furnaces, heat pumps, AC units, and water heaters."
+      },
+      {
+        "title": "24/7 Emergency Dispatch",
+        "detail": "Fast response for no-hot-water, no-heat, or no-AC emergencies."
+      },
+      {
+        "title": "Proper Venting & Gas Line Sizing",
+        "detail": "Ensuring safe combustion and manufacturer-compliant clearances."
+      },
+      {
+        "title": "Nassau, Suffolk & NYC Coverage",
+        "detail": "Serving residential and commercial properties throughout the region."
+      }
     ],
     "credentials": [
       {
@@ -800,7 +1525,12 @@
       "title": "Rheem Furnaces, Heat Pumps & Water Heaters | 247 HVAC",
       "description": "Independent Rheem gas furnace, heat pump, AC, and water heater installation, repair, and maintenance across Long Island & NYC by 247 HVAC.",
       "h1": "Rheem HVAC & Water Heater Installation & Repair",
-      "keywords": ["Rheem water heater Long Island", "Rheem furnace repair Nassau", "Rheem heat pump Suffolk", "Rheem HVAC service NYC"]
+      "keywords": [
+        "Rheem water heater Long Island",
+        "Rheem furnace repair Nassau",
+        "Rheem heat pump Suffolk",
+        "Rheem HVAC service NYC"
+      ]
     },
     "published": true
   },
@@ -821,29 +1551,90 @@
       "equipmentSummary": "247 HVAC of Long Island provides Navien installation, descaling, error-code diagnostics, and hydronic piping service across Nassau, Suffolk, and NYC."
     },
     "equipmentCategories": [
-      { "name": "Condensing Tankless Water Heaters", "summary": "High-efficiency wall-hung units delivering continuous domestic hot water." },
-      { "name": "Tankless Combi Boilers", "summary": "Dual-purpose units providing both hydronic home heating and domestic hot water." },
-      { "name": "Condensing Hydronic Boilers", "summary": "Space-heating boilers for baseboard, radiator, and radiant floor zones." }
+      {
+        "name": "Condensing Tankless Water Heaters",
+        "summary": "High-efficiency wall-hung units delivering continuous domestic hot water."
+      },
+      {
+        "name": "Tankless Combi Boilers",
+        "summary": "Dual-purpose units providing both hydronic home heating and domestic hot water."
+      },
+      {
+        "name": "Condensing Hydronic Boilers",
+        "summary": "Space-heating boilers for baseboard, radiator, and radiant floor zones."
+      }
     ],
     "installationServices": [
-      { "title": "Navien Tankless Water Heater Installation", "description": "Proper gas sizing, PVC/PP venting, condensate neutralization, and isolation valves.", "serviceId": "SRV-024", "anchorText": "Tankless Water Heaters" },
-      { "title": "Navien Tankless Combi Boiler Setup", "description": "Primary-secondary hydronic piping, air elimination, and zone balancing.", "serviceId": "SRV-042", "anchorText": "Tankless Combi Services" },
-      { "title": "Hydronic & Radiant Heating Integration", "description": "Connecting condensing boilers to radiant floor loops and baseboards.", "serviceId": "SRV-049", "anchorText": "Hydronic Heating Systems" }
+      {
+        "title": "Navien Tankless Water Heater Installation",
+        "description": "Proper gas sizing, PVC/PP venting, condensate neutralization, and isolation valves.",
+        "serviceId": "SRV-024",
+        "anchorText": "Tankless Water Heaters"
+      },
+      {
+        "title": "Navien Tankless Combi Boiler Setup",
+        "description": "Primary-secondary hydronic piping, air elimination, and zone balancing.",
+        "serviceId": "SRV-042",
+        "anchorText": "Tankless Combi Services"
+      },
+      {
+        "title": "Hydronic & Radiant Heating Integration",
+        "description": "Connecting condensing boilers to radiant floor loops and baseboards.",
+        "serviceId": "SRV-049",
+        "anchorText": "Hydronic Heating Systems"
+      }
     ],
     "repairServices": [
-      { "title": "Navien Error Code & Ignition Repair", "description": "Diagnosing flow sensors, igniters, gas valves, and three-way valves.", "serviceId": "SRV-038", "anchorText": "Gas Boiler Repair & Replacement" },
-      { "title": "No-Hot-Water & Boiler Emergency Repair", "description": "24/7 response for cold showers or loss of hydronic heat.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" },
-      { "title": "Water Heater Troubleshooting", "description": "Addressing fluctuating water temperatures and recirculation issues.", "serviceId": "SRV-023", "anchorText": "Water Heaters Service" }
+      {
+        "title": "Navien Error Code & Ignition Repair",
+        "description": "Diagnosing flow sensors, igniters, gas valves, and three-way valves.",
+        "serviceId": "SRV-038",
+        "anchorText": "Gas Boiler Repair & Replacement"
+      },
+      {
+        "title": "No-Hot-Water & Boiler Emergency Repair",
+        "description": "24/7 response for cold showers or loss of hydronic heat.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      },
+      {
+        "title": "Water Heater Troubleshooting",
+        "description": "Addressing fluctuating water temperatures and recirculation issues.",
+        "serviceId": "SRV-023",
+        "anchorText": "Water Heaters Service"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Annual Tankless Descaling & Flush", "description": "Circulating descaling solution through heat exchangers and cleaning inlet filters.", "serviceId": "SRV-025", "anchorText": "Water Heater Installation & Replacement" },
-      { "title": "Condensing Boiler Annual Tune-Up", "description": "Combustion check, condensate neutralizer inspection, and system pressure test.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" }
+      {
+        "title": "Annual Tankless Descaling & Flush",
+        "description": "Circulating descaling solution through heat exchangers and cleaning inlet filters.",
+        "serviceId": "SRV-025",
+        "anchorText": "Water Heater Installation & Replacement"
+      },
+      {
+        "title": "Condensing Boiler Annual Tune-Up",
+        "description": "Combustion check, condensate neutralizer inspection, and system pressure test.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Hydronic & Plumbing Combined", "detail": "Experienced with both domestic hot water recirculation and multi-zone hydronic heating." },
-      { "title": "Proper Descaling & Venting Care", "detail": "Routine flushing prevents scale buildup and keeps heat exchangers protected." },
-      { "title": "24/7 Emergency Response", "detail": "Rapid dispatch for no-heat or no-hot-water calls." },
-      { "title": "Long Island & NYC Service", "detail": "Supporting homes and commercial properties in Nassau, Suffolk, and NYC." }
+      {
+        "title": "Hydronic & Plumbing Combined",
+        "detail": "Experienced with both domestic hot water recirculation and multi-zone hydronic heating."
+      },
+      {
+        "title": "Proper Descaling & Venting Care",
+        "detail": "Routine flushing prevents scale buildup and keeps heat exchangers protected."
+      },
+      {
+        "title": "24/7 Emergency Response",
+        "detail": "Rapid dispatch for no-heat or no-hot-water calls."
+      },
+      {
+        "title": "Long Island & NYC Service",
+        "detail": "Supporting homes and commercial properties in Nassau, Suffolk, and NYC."
+      }
     ],
     "credentials": [
       {
@@ -876,7 +1667,12 @@
       "title": "Navien Tankless & Combi Boiler Repair & Install | 247 HVAC",
       "description": "Independent Navien condensing tankless water heater and combi boiler installation, descaling, and repair across Long Island & NYC by 247 HVAC.",
       "h1": "Navien Tankless & Combi Boiler Services",
-      "keywords": ["Navien repair Long Island", "Navien combi boiler Nassau", "Navien tankless flush Suffolk", "Navien service NYC"]
+      "keywords": [
+        "Navien repair Long Island",
+        "Navien combi boiler Nassau",
+        "Navien tankless flush Suffolk",
+        "Navien service NYC"
+      ]
     },
     "published": true
   },
@@ -897,30 +1693,94 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, converts (oil-to-gas), and maintains Weil-McLain water and steam boilers across Nassau, Suffolk, and NYC."
     },
     "equipmentCategories": [
-      { "name": "Cast-Iron Gas Boilers", "summary": "Atmospheric and induced-draft boilers for durable hydronic heating." },
-      { "name": "Steam Boilers", "summary": "Low-pressure residential and commercial steam heating boilers." },
-      { "name": "Oil-Fired Boilers & Conversions", "summary": "Cast-iron oil boilers and oil-to-gas heating system conversions." },
-      { "name": "High-Efficiency Condensing Boilers", "summary": "Modulating-condensing gas boilers for maximum AFUE performance." }
+      {
+        "name": "Cast-Iron Gas Boilers",
+        "summary": "Atmospheric and induced-draft boilers for durable hydronic heating."
+      },
+      {
+        "name": "Steam Boilers",
+        "summary": "Low-pressure residential and commercial steam heating boilers."
+      },
+      {
+        "name": "Oil-Fired Boilers & Conversions",
+        "summary": "Cast-iron oil boilers and oil-to-gas heating system conversions."
+      },
+      {
+        "name": "High-Efficiency Condensing Boilers",
+        "summary": "Modulating-condensing gas boilers for maximum AFUE performance."
+      }
     ],
     "installationServices": [
-      { "title": "Weil-McLain Gas Boiler Installation", "description": "Custom header piping, circulator zoning, and chimney/direct-vent setup.", "serviceId": "SRV-088", "anchorText": "Explore Weil-McLain Gas Boilers" },
-      { "title": "Steam Boiler Replacement", "description": "Proper Hartford loop, equalizer piping, and near-boiler header installation.", "serviceId": "SRV-040", "anchorText": "Steam Boiler Services" },
-      { "title": "Oil to Gas Boiler Conversion", "description": "Transitioning from oil-fired heating to clean, reliable natural gas.", "serviceId": "SRV-035", "anchorText": "Oil to Gas Conversion" }
+      {
+        "title": "Weil-McLain Gas Boiler Installation",
+        "description": "Custom header piping, circulator zoning, and chimney/direct-vent setup.",
+        "serviceId": "SRV-088",
+        "anchorText": "Explore Weil-McLain Gas Boilers"
+      },
+      {
+        "title": "Steam Boiler Replacement",
+        "description": "Proper Hartford loop, equalizer piping, and near-boiler header installation.",
+        "serviceId": "SRV-040",
+        "anchorText": "Steam Boiler Services"
+      },
+      {
+        "title": "Oil to Gas Boiler Conversion",
+        "description": "Transitioning from oil-fired heating to clean, reliable natural gas.",
+        "serviceId": "SRV-035",
+        "anchorText": "Oil to Gas Conversion"
+      }
     ],
     "repairServices": [
-      { "title": "Gas Boiler Repair & Diagnostics", "description": "Aquastats, zone valves, circulators, thermocouples, and gas valves.", "serviceId": "SRV-038", "anchorText": "Gas Boiler Repair & Replacement" },
-      { "title": "Oil Boiler Troubleshooting", "description": "Burner tuning, cad cells, nozzles, and oil pump repairs.", "serviceId": "SRV-039", "anchorText": "Oil Boiler Repair & Replacement" },
-      { "title": "Commercial Boiler Repair", "description": "Restoring heat for multi-family and commercial buildings.", "serviceId": "SRV-041", "anchorText": "Commercial Boiler Services" }
+      {
+        "title": "Gas Boiler Repair & Diagnostics",
+        "description": "Aquastats, zone valves, circulators, thermocouples, and gas valves.",
+        "serviceId": "SRV-038",
+        "anchorText": "Gas Boiler Repair & Replacement"
+      },
+      {
+        "title": "Oil Boiler Troubleshooting",
+        "description": "Burner tuning, cad cells, nozzles, and oil pump repairs.",
+        "serviceId": "SRV-039",
+        "anchorText": "Oil Boiler Repair & Replacement"
+      },
+      {
+        "title": "Commercial Boiler Repair",
+        "description": "Restoring heat for multi-family and commercial buildings.",
+        "serviceId": "SRV-041",
+        "anchorText": "Commercial Boiler Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Annual Boiler Tune-Up & Safety Check", "description": "Flue inspection, low-water cutoff testing, and expansion tank service.", "serviceId": "SRV-037", "anchorText": "Boiler Services" },
-      { "title": "Seasonal Heating Maintenance", "description": "Purging air from baseboard zones and verifying relief valve operation.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" }
+      {
+        "title": "Annual Boiler Tune-Up & Safety Check",
+        "description": "Flue inspection, low-water cutoff testing, and expansion tank service.",
+        "serviceId": "SRV-037",
+        "anchorText": "Boiler Services"
+      },
+      {
+        "title": "Seasonal Heating Maintenance",
+        "description": "Purging air from baseboard zones and verifying relief valve operation.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Water & Steam Boiler Expertise", "detail": "Experienced with both hydronic baseboard/radiant loops and traditional steam piping." },
-      { "title": "24/7 Winter Emergency Dispatch", "detail": "Immediate response when freezing weather hits and your boiler goes down." },
-      { "title": "Oil-to-Gas Conversion Support", "detail": "Helping Long Island homeowners upgrade aging oil boilers to gas." },
-      { "title": "Nassau, Suffolk & NYC Coverage", "detail": "Serving older pre-war NYC buildings and Long Island residences alike." }
+      {
+        "title": "Water & Steam Boiler Expertise",
+        "detail": "Experienced with both hydronic baseboard/radiant loops and traditional steam piping."
+      },
+      {
+        "title": "24/7 Winter Emergency Dispatch",
+        "detail": "Immediate response when freezing weather hits and your boiler goes down."
+      },
+      {
+        "title": "Oil-to-Gas Conversion Support",
+        "detail": "Helping Long Island homeowners upgrade aging oil boilers to gas."
+      },
+      {
+        "title": "Nassau, Suffolk & NYC Coverage",
+        "detail": "Serving older pre-war NYC buildings and Long Island residences alike."
+      }
     ],
     "credentials": [
       {
@@ -953,7 +1813,12 @@
       "title": "Weil-McLain Boiler Repair & Installation | 247 HVAC",
       "description": "Independent Weil-McLain cast-iron gas, oil, steam, and condensing boiler repair, maintenance, and replacement across Long Island & NYC.",
       "h1": "Weil-McLain Boiler Repair, Replacement & Maintenance",
-      "keywords": ["Weil-McLain boiler repair Long Island", "Weil-McLain steam boiler NYC", "Weil-McLain gas boiler Nassau", "boiler replacement Suffolk"]
+      "keywords": [
+        "Weil-McLain boiler repair Long Island",
+        "Weil-McLain steam boiler NYC",
+        "Weil-McLain gas boiler Nassau",
+        "boiler replacement Suffolk"
+      ]
     },
     "published": true
   },
@@ -974,29 +1839,90 @@
       "equipmentSummary": "247 HVAC of Long Island repairs, tunes up, and replaces Williamson boilers and furnaces, including oil-to-gas upgrades across Nassau, Suffolk, and NYC."
     },
     "equipmentCategories": [
-      { "name": "Cast-Iron Gas & Oil Boilers", "summary": "Hydronic water boilers engineered for long-term residential service." },
-      { "name": "Cast-Iron Steam Boilers", "summary": "Reliable steam boilers for radiator-heated homes." },
-      { "name": "Gas & Oil Warm-Air Furnaces", "summary": "Forced-air furnaces for ducted residential heating." }
+      {
+        "name": "Cast-Iron Gas & Oil Boilers",
+        "summary": "Hydronic water boilers engineered for long-term residential service."
+      },
+      {
+        "name": "Cast-Iron Steam Boilers",
+        "summary": "Reliable steam boilers for radiator-heated homes."
+      },
+      {
+        "name": "Gas & Oil Warm-Air Furnaces",
+        "summary": "Forced-air furnaces for ducted residential heating."
+      }
     ],
     "installationServices": [
-      { "title": "Boiler Replacement & Piping", "description": "Replacing aging cast-iron water or steam boilers with proper near-boiler piping.", "serviceId": "SRV-036", "anchorText": "Boiler Installation & Services" },
-      { "title": "Furnace Replacement", "description": "Upgrading older oil or gas warm-air furnaces to modern high-efficiency units.", "serviceId": "SRV-044", "anchorText": "Furnace Replacement Services" },
-      { "title": "Oil to Gas Heating Conversions", "description": "Safe decommissioning of oil burners and transition to natural gas.", "serviceId": "SRV-035", "anchorText": "Oil to Gas Conversion" }
+      {
+        "title": "Boiler Replacement & Piping",
+        "description": "Replacing aging cast-iron water or steam boilers with proper near-boiler piping.",
+        "serviceId": "SRV-036",
+        "anchorText": "Boiler Installation & Services"
+      },
+      {
+        "title": "Furnace Replacement",
+        "description": "Upgrading older oil or gas warm-air furnaces to modern high-efficiency units.",
+        "serviceId": "SRV-044",
+        "anchorText": "Furnace Replacement Services"
+      },
+      {
+        "title": "Oil to Gas Heating Conversions",
+        "description": "Safe decommissioning of oil burners and transition to natural gas.",
+        "serviceId": "SRV-035",
+        "anchorText": "Oil to Gas Conversion"
+      }
     ],
     "repairServices": [
-      { "title": "Williamson Gas Boiler Repair", "description": "Troubleshooting controls, circulators, gas valves, and zone valves.", "serviceId": "SRV-038", "anchorText": "Gas Boiler Repair & Replacement" },
-      { "title": "Williamson Oil Boiler & Burner Service", "description": "Nozzle, electrode, oil pump, and primary control diagnostics.", "serviceId": "SRV-039", "anchorText": "Oil Boiler Repair & Replacement" },
-      { "title": "24/7 Heating Emergency Repair", "description": "Rapid no-heat response for boilers and warm-air furnaces.", "serviceId": "SRV-029", "anchorText": "Heating Repair Services" }
+      {
+        "title": "Williamson Gas Boiler Repair",
+        "description": "Troubleshooting controls, circulators, gas valves, and zone valves.",
+        "serviceId": "SRV-038",
+        "anchorText": "Gas Boiler Repair & Replacement"
+      },
+      {
+        "title": "Williamson Oil Boiler & Burner Service",
+        "description": "Nozzle, electrode, oil pump, and primary control diagnostics.",
+        "serviceId": "SRV-039",
+        "anchorText": "Oil Boiler Repair & Replacement"
+      },
+      {
+        "title": "24/7 Heating Emergency Repair",
+        "description": "Rapid no-heat response for boilers and warm-air furnaces.",
+        "serviceId": "SRV-029",
+        "anchorText": "Heating Repair Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Annual Boiler & Steam Tune-Up", "description": "Cleaning flue passages, testing low-water cutoffs, and checking pressure.", "serviceId": "SRV-037", "anchorText": "Boiler Services" },
-      { "title": "Pre-Winter Heating Inspection", "description": "Ensuring safe combustion and reliable operation before cold snaps.", "serviceId": "SRV-031", "anchorText": "Heating Maintenance Services" }
+      {
+        "title": "Annual Boiler & Steam Tune-Up",
+        "description": "Cleaning flue passages, testing low-water cutoffs, and checking pressure.",
+        "serviceId": "SRV-037",
+        "anchorText": "Boiler Services"
+      },
+      {
+        "title": "Pre-Winter Heating Inspection",
+        "description": "Ensuring safe combustion and reliable operation before cold snaps.",
+        "serviceId": "SRV-031",
+        "anchorText": "Heating Maintenance Services"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Gas & Oil Heating Experience", "detail": "Capable of servicing both oil-fired and gas-fired Williamson boilers and furnaces." },
-      { "title": "24/7 Winter Dispatch", "detail": "Emergency technicians available day and night during freezing weather." },
-      { "title": "Honest Repair vs. Replacement Advice", "detail": "Clear inspection of cast-iron sections, heat exchangers, and safety controls." },
-      { "title": "Long Island & NYC Service Area", "detail": "Serving Nassau County, Suffolk County, and NYC." }
+      {
+        "title": "Gas & Oil Heating Experience",
+        "detail": "Capable of servicing both oil-fired and gas-fired Williamson boilers and furnaces."
+      },
+      {
+        "title": "24/7 Winter Dispatch",
+        "detail": "Emergency technicians available day and night during freezing weather."
+      },
+      {
+        "title": "Honest Repair vs. Replacement Advice",
+        "detail": "Clear inspection of cast-iron sections, heat exchangers, and safety controls."
+      },
+      {
+        "title": "Long Island & NYC Service Area",
+        "detail": "Serving Nassau County, Suffolk County, and NYC."
+      }
     ],
     "credentials": [
       {
@@ -1029,7 +1955,12 @@
       "title": "Williamson Boiler & Furnace Repair & Service | 247 HVAC",
       "description": "Independent Williamson cast-iron gas, oil, and steam boiler and furnace repair, maintenance, and replacement on Long Island & NYC by 247 HVAC.",
       "h1": "Williamson Boiler & Furnace Repair & Service",
-      "keywords": ["Williamson boiler repair Long Island", "Williamson furnace service Nassau", "Williamson oil boiler Suffolk", "Williamson heating repair"]
+      "keywords": [
+        "Williamson boiler repair Long Island",
+        "Williamson furnace service Nassau",
+        "Williamson oil boiler Suffolk",
+        "Williamson heating repair"
+      ]
     },
     "published": true
   },
@@ -1050,30 +1981,94 @@
       "equipmentSummary": "247 HVAC of Long Island installs, repairs, flushes, and replaces A. O. Smith residential and commercial water heaters across Nassau, Suffolk, and NYC."
     },
     "equipmentCategories": [
-      { "name": "Gas & Power-Vent Tank Water Heaters", "summary": "40- to 75-gallon and commercial-capacity gas water heaters." },
-      { "name": "Tankless Water Heaters", "summary": "High-efficiency on-demand condensing gas water heaters." },
-      { "name": "Electric & Hybrid Heat Pump Units", "summary": "Energy-saving electric water heating options." },
-      { "name": "Commercial Water Heating Systems", "summary": "High-recovery water heaters for restaurants, offices, and multi-family properties." }
+      {
+        "name": "Gas & Power-Vent Tank Water Heaters",
+        "summary": "40- to 75-gallon and commercial-capacity gas water heaters."
+      },
+      {
+        "name": "Tankless Water Heaters",
+        "summary": "High-efficiency on-demand condensing gas water heaters."
+      },
+      {
+        "name": "Electric & Hybrid Heat Pump Units",
+        "summary": "Energy-saving electric water heating options."
+      },
+      {
+        "name": "Commercial Water Heating Systems",
+        "summary": "High-recovery water heaters for restaurants, offices, and multi-family properties."
+      }
     ],
     "installationServices": [
-      { "title": "A. O. Smith Water Heater Installation", "description": "Code-compliant installation with shutoff valves, thermal expansion tanks, and venting.", "serviceId": "SRV-092", "anchorText": "Explore AO Smith Water Heaters" },
-      { "title": "Tankless Water Heater Conversions", "description": "Upgrading from storage tanks to continuous hot water systems.", "serviceId": "SRV-024", "anchorText": "Tankless Water Heaters" },
-      { "title": "Plumbing Installation & Replacements", "description": "Complete hot-water piping, recirculation, and mixing valve setup.", "serviceId": "SRV-009", "anchorText": "Plumbing Installation & Replacements" }
+      {
+        "title": "A. O. Smith Water Heater Installation",
+        "description": "Code-compliant installation with shutoff valves, thermal expansion tanks, and venting.",
+        "serviceId": "SRV-092",
+        "anchorText": "Explore AO Smith Water Heaters"
+      },
+      {
+        "title": "Tankless Water Heater Conversions",
+        "description": "Upgrading from storage tanks to continuous hot water systems.",
+        "serviceId": "SRV-024",
+        "anchorText": "Tankless Water Heaters"
+      },
+      {
+        "title": "Plumbing Installation & Replacements",
+        "description": "Complete hot-water piping, recirculation, and mixing valve setup.",
+        "serviceId": "SRV-009",
+        "anchorText": "Plumbing Installation & Replacements"
+      }
     ],
     "repairServices": [
-      { "title": "No-Hot-Water & Leak Diagnostics", "description": "Troubleshooting gas control valves, thermopiles, elements, and relief valves.", "serviceId": "SRV-023", "anchorText": "Water Heaters Service" },
-      { "title": "Plumbing Repair Services", "description": "Addressing leaking shutoffs, corroded nipples, and pressure issues.", "serviceId": "SRV-008", "anchorText": "Plumbing Repair Services" },
-      { "title": "Commercial Water Heater Repair", "description": "Fast response for commercial properties needing reliable hot water.", "serviceId": "SRV-013", "anchorText": "Commercial Plumbing Services" }
+      {
+        "title": "No-Hot-Water & Leak Diagnostics",
+        "description": "Troubleshooting gas control valves, thermopiles, elements, and relief valves.",
+        "serviceId": "SRV-023",
+        "anchorText": "Water Heaters Service"
+      },
+      {
+        "title": "Plumbing Repair Services",
+        "description": "Addressing leaking shutoffs, corroded nipples, and pressure issues.",
+        "serviceId": "SRV-008",
+        "anchorText": "Plumbing Repair Services"
+      },
+      {
+        "title": "Commercial Water Heater Repair",
+        "description": "Fast response for commercial properties needing reliable hot water.",
+        "serviceId": "SRV-013",
+        "anchorText": "Commercial Plumbing Services"
+      }
     ],
     "maintenanceServices": [
-      { "title": "Tank Flushing & Anode Rod Inspection", "description": "Clearing sediment and checking sacrificial anode rods to prevent tank corrosion.", "serviceId": "SRV-025", "anchorText": "Water Heater Installation & Replacement" },
-      { "title": "Plumbing Maintenance", "description": "Testing T&P relief valves, expansion tanks, and recirculation pumps.", "serviceId": "SRV-010", "anchorText": "Plumbing Maintenance Services" }
+      {
+        "title": "Tank Flushing & Anode Rod Inspection",
+        "description": "Clearing sediment and checking sacrificial anode rods to prevent tank corrosion.",
+        "serviceId": "SRV-025",
+        "anchorText": "Water Heater Installation & Replacement"
+      },
+      {
+        "title": "Plumbing Maintenance",
+        "description": "Testing T&P relief valves, expansion tanks, and recirculation pumps.",
+        "serviceId": "SRV-010",
+        "anchorText": "Plumbing Maintenance Services"
+      }
     ],
     "whyChoosePoints": [
-      { "title": "Same-Day Water Heater Response", "detail": "24/7 dispatch when a leaking tank or cold water disrupts your home or business." },
-      { "title": "Code-Compliant Venting & Safety", "detail": "Proper flue drafting, gas shutoffs, and thermal expansion tank installation." },
-      { "title": "Residential & Commercial Sizing", "detail": "Matching recovery rates and gallon capacities to household or business demand." },
-      { "title": "Nassau, Suffolk & NYC Coverage", "detail": "Serving Long Island and New York City properties." }
+      {
+        "title": "Same-Day Water Heater Response",
+        "detail": "24/7 dispatch when a leaking tank or cold water disrupts your home or business."
+      },
+      {
+        "title": "Code-Compliant Venting & Safety",
+        "detail": "Proper flue drafting, gas shutoffs, and thermal expansion tank installation."
+      },
+      {
+        "title": "Residential & Commercial Sizing",
+        "detail": "Matching recovery rates and gallon capacities to household or business demand."
+      },
+      {
+        "title": "Nassau, Suffolk & NYC Coverage",
+        "detail": "Serving Long Island and New York City properties."
+      }
     ],
     "credentials": [
       {
@@ -1106,7 +2101,12 @@
       "title": "A. O. Smith Water Heater Repair & Installation | 247 HVAC",
       "description": "Independent A. O. Smith residential and commercial tank, tankless, and hybrid water heater installation, repair, and maintenance in Long Island & NYC.",
       "h1": "A. O. Smith Water Heater Installation & Repair",
-      "keywords": ["A. O. Smith water heater Long Island", "AO Smith repair Nassau", "AO Smith tankless Suffolk", "water heater replacement NYC"]
+      "keywords": [
+        "A. O. Smith water heater Long Island",
+        "AO Smith repair Nassau",
+        "AO Smith tankless Suffolk",
+        "water heater replacement NYC"
+      ]
     },
     "published": true
   }

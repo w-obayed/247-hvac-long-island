@@ -56,11 +56,18 @@ export default function ManufacturerDetailPage({
   const relatedServices = getServicesForManufacturer(mfg.id);
   const { regions, featuredLocations } = getLocationsForManufacturer(mfg.id);
 
+  const sanitizedManufacturer = {
+    ...mfg,
+    credentials: mfg.credentials.filter(
+      (c) => c.published && c.verificationStatus === 'verified'
+    ),
+  };
+
   return (
     <>
-      <ManufacturerStructuredData manufacturer={mfg} />
+      <ManufacturerStructuredData manufacturer={sanitizedManufacturer} />
       <ManufacturerPageTemplate
-        manufacturer={mfg}
+        manufacturer={sanitizedManufacturer}
         relatedServices={relatedServices}
         regions={regions}
         featuredLocations={featuredLocations}

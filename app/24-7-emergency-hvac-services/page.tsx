@@ -50,20 +50,7 @@ import { SERVICE_AREAS, ServiceAreaItem } from '@/components/ServiceAreasSection
 import { getAllManufacturers } from '@/lib/manufacturers';
 import { PHONE_NUMBER, PHONE_TEL, BUSINESS_LOCATION } from '@/lib/utils';
 
-const MANUFACTURER_PATH_BY_NAME = new Map(
-  getAllManufacturers().map((m) => [m.name.toLowerCase(), m.canonicalPath])
-);
-
-const EMERGENCY_BRANDS = [
-  { name: 'Mitsubishi', image: '/image-website/Mitsubisi_gajjhf.png' },
-  { name: 'Daikin', image: '/image-website/daikin_ykfzek.png' },
-  { name: 'Carrier', image: '/image-website/Carrier_wbzxx3.png' },
-  { name: 'Trane', image: '/image-website/Trane_puir6y.png' },
-  { name: 'York' },
-  { name: 'Bryant', image: '/image-website/Bryant_poezku.png' },
-  { name: 'Goodman', image: '/image-website/goodman_wpvlfi.png' },
-  { name: 'American Standard', image: '/image-website/American_tqzswh.png' },
-];
+const EMERGENCY_MANUFACTURERS = getAllManufacturers();
 
 const EMERGENCY_TESTIMONIALS = [
   {
@@ -538,36 +525,42 @@ export default function EmergencyHvacServicesPage() {
             </p>
           </div>
 
-          {/* Brands Grid (Reusing existing design from other service pages) */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-5xl mx-auto">
-            {EMERGENCY_BRANDS.map((brand) => {
-              const href =
-                MANUFACTURER_PATH_BY_NAME.get(brand.name.toLowerCase()) || '/manufacturers';
-              return (
-                <Link
-                  key={brand.name}
-                  href={href}
-                  aria-label={`${brand.name} HVAC Equipment & Service`}
-                  className="bg-white rounded-xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-royal/40 flex items-center justify-center h-24 sm:h-28 transition-all group"
-                >
-                  {brand.image ? (
-                    <div className="relative w-full h-12 sm:h-14">
-                      <Image
-                        src={brand.image}
-                        alt={`${brand.name} Emergency HVAC Service`}
-                        fill
-                        className="object-contain object-center transition-all duration-300"
-                        sizes="(max-width: 640px) 50vw, 25vw"
-                      />
-                    </div>
+          {/* All 14 Manufacturer Brands Grid */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3.5 sm:gap-4 lg:gap-5">
+            {EMERGENCY_MANUFACTURERS.map((mfg) => (
+              <Link
+                key={mfg.id}
+                href={mfg.canonicalPath}
+                aria-label={`${mfg.name} HVAC Equipment & Emergency Service`}
+                className="group relative bg-white rounded-2xl px-4 py-4 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-royal/50 hover:-translate-y-0.5 flex flex-col items-center justify-between h-[116px] sm:h-[124px] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal"
+              >
+                <ArrowRight
+                  className="absolute top-2.5 right-2.5 w-3.5 h-3.5 text-royal opacity-0 -translate-x-0.5 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200"
+                  aria-hidden="true"
+                />
+
+                <div className="relative w-full h-11 sm:h-12 flex items-center justify-center">
+                  {mfg.logo ? (
+                    <Image
+                      src={mfg.logo}
+                      alt={mfg.logoAlt || `${mfg.name} logo`}
+                      fill
+                      unoptimized={mfg.logo.endsWith('.svg')}
+                      className="object-contain object-center transition-transform duration-200 group-hover:scale-105"
+                      sizes="(max-width: 640px) 44vw, (max-width: 1024px) 23vw, 180px"
+                    />
                   ) : (
-                    <span className="text-lg sm:text-xl font-black text-slate-700 group-hover:text-navy transition-colors font-heading tracking-wide">
-                      {brand.name}
+                    <span className="text-base sm:text-lg font-black text-navy font-heading tracking-tight">
+                      {mfg.name}
                     </span>
                   )}
-                </Link>
-              );
-            })}
+                </div>
+
+                <span className="w-full pt-2 border-t border-slate-100 text-center text-xs sm:text-[13px] font-bold text-slate-700 group-hover:text-royal transition-colors font-heading tracking-wide truncate">
+                  {mfg.name}
+                </span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

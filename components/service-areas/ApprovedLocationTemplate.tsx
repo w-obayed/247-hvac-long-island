@@ -42,6 +42,10 @@ import { HVAC_SERVICES, ServiceItem } from '@/components/ServicesSection';
 import { SERVICE_AREAS, ServiceAreaItem } from '@/components/ServiceAreasSection';
 import { PHONE_NUMBER, PHONE_TEL } from '@/lib/utils';
 import type { LocationCoordinates, NearbyLocationItem } from '@/lib/routing';
+import type { LocationExtras } from '@/lib/location-extras';
+import ZipCodesServedSection from '@/components/service-areas/ZipCodesServedSection';
+import LocalProjectsSection from '@/components/service-areas/LocalProjectsSection';
+import FinancingRebatesSection from '@/components/service-areas/FinancingRebatesSection';
 import type { LocationRoute, ServiceRoute, ClientTestimonial } from '@/types/routing';
 
 interface ApprovedLocationTemplateProps {
@@ -54,6 +58,7 @@ interface ApprovedLocationTemplateProps {
   imageAvailable: boolean;
   nearbyLocations?: NearbyLocationItem[];
   currentCoordinates?: LocationCoordinates;
+  extras?: LocationExtras;
 }
 
 const FALLBACK_HERO_IMAGE =
@@ -67,6 +72,7 @@ export default function ApprovedLocationTemplate({
   imageAvailable,
   nearbyLocations = [],
   currentCoordinates,
+  extras,
 }: ApprovedLocationTemplateProps) {
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
   const [isBookingOpen, setIsBookingOpen] = useState(false);
@@ -245,6 +251,13 @@ export default function ApprovedLocationTemplate({
             />
           </div>
 
+          {/* NEW — ZIP Codes Served (renders only when verified ZIP codes exist) */}
+          <ZipCodesServedSection
+            variant="inline"
+            locationName={route.Location_Name}
+            zipCodes={extras?.zipCodes ?? []}
+          />
+
           {/* Accessible Service Area Sitemap (Preserved Card Styling) */}
           <nav
             aria-label="Service Area Sitemap"
@@ -338,6 +351,21 @@ export default function ApprovedLocationTemplate({
       {/* 3. SERVICES SECTION (Six Independent Category Carousels) */}
       {/* ========================================================================= */}
       <ServiceCategoriesCarousels />
+
+      {/* HVAC Installation & Service Gallery (independent of pending local project records) */}
+      <LocalProjectsSection
+        locationName={route.Location_Name}
+        galleryItems={extras?.galleryItems ?? []}
+        projects={extras?.projects ?? []}
+      />
+
+      {/* NEW — Financing & Rebates (renders only verified information) */}
+      {extras?.financing && (
+        <FinancingRebatesSection
+          locationName={route.Location_Name}
+          data={extras.financing}
+        />
+      )}
 
       {/* ========================================================================= */}
       {/* 4. TESTIMONIAL SECTION (Elfsight Real Customer Reviews) */}
