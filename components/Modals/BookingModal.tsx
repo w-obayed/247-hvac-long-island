@@ -244,7 +244,7 @@ export default function BookingModal({
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 font-body mt-1">
               Schedule HVAC service with our professional team. Tell us what you
-              need and when you'd prefer service.
+              need and when you&apos;d prefer service.
             </p>
           </div>
 
