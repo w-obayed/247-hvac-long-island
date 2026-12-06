@@ -108,7 +108,7 @@ export default function FlexibleFinancingSection() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100 group">
               <div className="relative h-64 xs:h-72 sm:h-80 md:h-96 lg:h-[460px] w-full" style={{ position: 'relative' }}>
                 <Image
-                  src="/image-website/Flexible-Financing-Options-for-Your-HVAC-Needs.jpeg"
+                  src="/images/shared/website-assets/Flexible-Financing-Options-for-Your-HVAC-Needs.jpeg"
                   alt="Flexible Financing Options for Your HVAC Needs - 247 HVAC of Long Island"
                   fill
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700"

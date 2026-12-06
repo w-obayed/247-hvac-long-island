@@ -50,7 +50,7 @@ export default function PageBanner({
   description,
   bullets,
   additionalText,
-  backgroundImage = '/247 havc/heat-pump-repair/23788f14-5d4f-4c4f-852b-2023d1705c81.jpg',
+  backgroundImage = '/images/services/heat-pump-repair/heat-pump-repair-image-11.jpg',
   backgroundAlt = '247 HVAC of Long Island technicians servicing outdoor equipment',
   onOpenBooking,
   bookButtonLabel = 'Book Now',
@@ -78,8 +78,9 @@ export default function PageBanner({
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center lg:object-right"
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw"
+          sizes="100vw"
         />
         {/* Soft edge blend for smooth transition into brand navy background */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#0055E7] via-[#0055E7]/60 sm:via-[#0055E7]/40 to-transparent" />

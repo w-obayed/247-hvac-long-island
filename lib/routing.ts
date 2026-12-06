@@ -46,7 +46,7 @@ const INDEPENDENT_CITIES_HUB: LocationRoute = {
   Image_Full_Path:
     '247 havc\\service-areas\\Nassau County\\Independent Cities\\hvac-services-nassau-county-ny.webp',
   Image_Public_Path:
-    '/247-havc/service-areas/nassau-county/independent-cities/hvac-services-nassau-county-ny.webp',
+    '/images/locations/nassau-county/glen-cove-nassau-county-ny-welcome-sign.webp',
   Image_ALT_Text:
     '24/7 heating, furnace, and central air conditioning repair and installation team in Glen Cove and Long Beach, Nassau County, NY',
   Image_Title_Attribute: 'Independent Cities (Nassau) Residential & Commercial HVAC Services',
@@ -77,38 +77,38 @@ const INDEPENDENT_CITIES_HUB: LocationRoute = {
 };
 
 const SERVICE_AREA_FOLDER_BY_SLUG: Record<string, string> = {
-  'nassau-county': 'Nassau County',
-  'suffolk-county': 'Suffolk County',
-  manhattan: 'Manhattan',
-  queens: 'Queens',
-  brooklyn: 'Brooklyn',
-  'the-bronx': 'Bronx',
-  'staten-island': 'Staten Island',
+  'nassau-county': 'nassau-county',
+  'suffolk-county': 'suffolk-county',
+  manhattan: 'manhattan',
+  queens: 'queens',
+  brooklyn: 'brooklyn',
+  'the-bronx': 'bronx',
+  'staten-island': 'staten-island',
 };
 
 const HUB_LOCATION_IMAGES: Record<string, string> = {
-  'nassau-county': '/247 havc/service-areas/Nassau County/mineola-nassau-county-ny-welcome-sign.webp',
-  'suffolk-county': '/247 havc/service-areas/Suffolk County/riverhead-suffolk-county-ny-welcome-sign.webp',
-  'new-york-city': '/247 havc/service-areas/Manhattan/manhattan-valley-manhattan-ny-welcome-sign.webp',
-  manhattan: '/247 havc/service-areas/Manhattan/manhattan-valley-manhattan-ny-welcome-sign.webp',
-  queens: '/247 havc/service-areas/Queens/queens-village-queens-ny-welcome-sign.webp',
-  brooklyn: '/247 havc/service-areas/Brooklyn/brooklyn-heights-brooklyn-ny-welcome-sign.webp',
-  'the-bronx': '/247 havc/service-areas/Bronx/fordham-bronx-ny-welcome-sign.webp',
-  'staten-island': '/247 havc/service-areas/Staten Island/st-george-staten-island-ny-welcome-sign.webp',
-  'town-of-hempstead': '/247 havc/service-areas/Nassau County/hempstead-nassau-county-ny-welcome-sign.webp',
-  'town-of-north-hempstead': '/247 havc/service-areas/Nassau County/great-neck-nassau-county-ny-welcome-sign.webp',
-  'town-of-oyster-bay': '/247 havc/service-areas/Nassau County/oyster-bay-nassau-county-ny-welcome-sign.webp',
-  'independent-cities': '/247 havc/service-areas/Nassau County/glen-cove-nassau-county-ny-welcome-sign.webp',
-  'town-of-babylon': '/247 havc/service-areas/Suffolk County/babylon-suffolk-county-ny-welcome-sign.webp',
-  'town-of-huntington': '/247 havc/service-areas/Suffolk County/huntington-station-suffolk-county-ny-welcome-sign.webp',
-  'town-of-smithtown': '/247 havc/service-areas/Suffolk County/smithtown-suffolk-county-ny-welcome-sign.webp',
-  'town-of-islip': '/247 havc/service-areas/Suffolk County/islip-suffolk-county-ny-welcome-sign.webp',
-  'town-of-brookhaven': '/247 havc/service-areas/Suffolk County/brookhaven-suffolk-county-ny-welcome-sign.webp',
-  'town-of-riverhead': '/247 havc/service-areas/Suffolk County/riverhead-suffolk-county-ny-welcome-sign.webp',
-  'town-of-southampton': '/247 havc/service-areas/Suffolk County/southampton-suffolk-county-ny-welcome-sign.webp',
-  'town-of-east-hampton': '/247 havc/service-areas/Suffolk County/east-hampton-suffolk-county-ny-welcome-sign.webp',
-  'town-of-southold': '/247 havc/service-areas/Suffolk County/southold-suffolk-county-ny-welcome-sign.webp',
-  'town-of-shelter-island': '/247 havc/service-areas/Suffolk County/shelter-island-suffolk-county-ny-welcome-sign.webp',
+  'nassau-county': '/images/locations/nassau-county/mineola-nassau-county-ny-welcome-sign.webp',
+  'suffolk-county': '/images/locations/suffolk-county/riverhead-suffolk-county-ny-welcome-sign.webp',
+  'new-york-city': '/images/locations/manhattan/manhattan-valley-manhattan-ny-welcome-sign.webp',
+  manhattan: '/images/locations/manhattan/manhattan-valley-manhattan-ny-welcome-sign.webp',
+  queens: '/images/locations/queens/queens-village-queens-ny-welcome-sign.webp',
+  brooklyn: '/images/locations/brooklyn/brooklyn-heights-brooklyn-ny-welcome-sign.webp',
+  'the-bronx': '/images/locations/bronx/fordham-bronx-ny-welcome-sign.webp',
+  'staten-island': '/images/locations/staten-island/st-george-staten-island-ny-welcome-sign.webp',
+  'town-of-hempstead': '/images/locations/nassau-county/hempstead-nassau-county-ny-welcome-sign.webp',
+  'town-of-north-hempstead': '/images/locations/nassau-county/great-neck-nassau-county-ny-welcome-sign.webp',
+  'town-of-oyster-bay': '/images/locations/nassau-county/oyster-bay-nassau-county-ny-welcome-sign.webp',
+  'independent-cities': '/images/locations/nassau-county/glen-cove-nassau-county-ny-welcome-sign.webp',
+  'town-of-babylon': '/images/locations/suffolk-county/babylon-suffolk-county-ny-welcome-sign.webp',
+  'town-of-huntington': '/images/locations/suffolk-county/huntington-station-suffolk-county-ny-welcome-sign.webp',
+  'town-of-smithtown': '/images/locations/suffolk-county/smithtown-suffolk-county-ny-welcome-sign.webp',
+  'town-of-islip': '/images/locations/suffolk-county/islip-suffolk-county-ny-welcome-sign.webp',
+  'town-of-brookhaven': '/images/locations/suffolk-county/brookhaven-suffolk-county-ny-welcome-sign.webp',
+  'town-of-riverhead': '/images/locations/suffolk-county/riverhead-suffolk-county-ny-welcome-sign.webp',
+  'town-of-southampton': '/images/locations/suffolk-county/southampton-suffolk-county-ny-welcome-sign.webp',
+  'town-of-east-hampton': '/images/locations/suffolk-county/east-hampton-suffolk-county-ny-welcome-sign.webp',
+  'town-of-southold': '/images/locations/suffolk-county/southold-suffolk-county-ny-welcome-sign.webp',
+  'town-of-shelter-island': '/images/locations/suffolk-county/shelter-island-suffolk-county-ny-welcome-sign.webp',
 };
 
 function resolveLocationImagePath(loc: LocationRoute): string {
@@ -122,26 +122,26 @@ function resolveLocationImagePath(loc: LocationRoute): string {
         loc.Region_Slug === 'new-york-city'
           ? loc.Municipality_Slug.replace(/^the-/, '')
           : loc.Region_Slug;
-      return `/247 havc/service-areas/${folder}/${loc.Location_Slug}-${suffix}-ny-welcome-sign.webp`;
+      return `/images/locations/${folder}/${loc.Location_Slug}-${suffix}-ny-welcome-sign.webp`;
     }
   }
   return HUB_LOCATION_IMAGES[loc.Location_Slug] || loc.Image_Public_Path;
 }
 
 const VERIFIED_SERVICE_IMAGE_OVERRIDES: Record<string, string> = {
-  'SRV-001': '/247 havc/boiler-water-heater/278da669-a5fc-4950-8e6f-8bd0a60a9768.jpg',
-  'SRV-003': '/247 havc/ac-installation/128065ad-e5a2-4695-97ae-351af26869c3.jpg',
-  'SRV-004': '/247 havc/home/eecd853d-8982-4fca-bfef-5eec6f43619f.jpg',
-  'SRV-015': '/247 havc/boiler-water-heater/2f303983-60b4-4a2e-ac64-4018be61207e.jpg',
-  'SRV-016': '/247 havc/boiler-water-heater/8483fee8-b421-4e93-8caa-1ba9a4452e42.jpg',
-  'SRV-023': '/247 havc/boiler-water-heater/a9fb462a-f83a-4438-ba04-66a5e476bd68.jpg',
-  'SRV-024': '/247 havc/boiler-water-heater/bd0759d8-c0e6-4373-853b-87104409370e.jpg',
-  'SRV-051': '/247 havc/boiler-water-heater/caeec357-8b06-4b52-bc29-4e69484c3882.jpg',
-  'SRV-054': '/247 havc/ac-installation/6f4b8f70-314c-47ec-9ad0-74fb984ad2e9.jpg',
-  'SRV-072': '/247 havc/heat-pump-repair/55f4dfda-dd29-4407-828c-4b37c1f22c20.jpg',
-  'SRV-073': '/247 havc/heat-pump-repair/707f2c5c-38c7-46dd-a437-5326f87d7269.jpg',
-  'SRV-082': '/247 havc/heating-and-controls/1baf5bc4-68a6-4acf-9d68-ef07c099e101.jpg',
-  'SRV-087': '/247 havc/boiler-water-heater/e4530e79-2715-4272-bc27-de76ee87e960.jpg',
+  'SRV-001': '/images/services/boilers-water-heaters/boilers-water-heaters-image-10.jpg',
+  'SRV-003': '/images/services/air-conditioning-installation/air-conditioning-installation-image-10.jpg',
+  'SRV-004': '/images/shared/homepage/homepage-image.jpg',
+  'SRV-015': '/images/services/boilers-water-heaters/boilers-water-heaters-image-2.jpg',
+  'SRV-016': '/images/services/boilers-water-heaters/boilers-water-heaters-image-3.jpg',
+  'SRV-023': '/images/services/boilers-water-heaters/boilers-water-heaters-image-4.jpg',
+  'SRV-024': '/images/services/boilers-water-heaters/boilers-water-heaters-image-5.jpg',
+  'SRV-051': '/images/services/boilers-water-heaters/boilers-water-heaters-image-6.jpg',
+  'SRV-054': '/images/services/air-conditioning-installation/air-conditioning-installation-image-11.jpg',
+  'SRV-072': '/images/services/heat-pump-repair/heat-pump-repair-image-13.jpg',
+  'SRV-073': '/images/services/heat-pump-repair/heat-pump-repair-image-16.jpg',
+  'SRV-082': '/images/services/heating-controls/heating-controls-image-10.jpg',
+  'SRV-087': '/images/services/boilers-water-heaters/boilers-water-heaters-image-7.jpg',
 };
 
 const rawLocations = locationsData as LocationRoute[];

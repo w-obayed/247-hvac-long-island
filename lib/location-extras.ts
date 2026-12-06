@@ -86,7 +86,7 @@ const GENERAL_HVAC_SERVICE_GALLERY: ServiceGalleryItem[] = [
     title: 'Air Conditioning Systems',
     description:
       'Central air conditioning installation, replacement, and cooling system upgrades for residential and commercial spaces.',
-    image: '/247 havc/ac-installation/985ad274-26be-4bb1-82d3-8973d451568c.jpg',
+    image: '/images/services/air-conditioning-installation/air-conditioning-installation-image-3.jpg',
     imageAlt:
       'Outdoor central air conditioning condenser unit with louvered metal housing and top fan grille',
     objectPosition: 'center 45%',
@@ -96,7 +96,7 @@ const GENERAL_HVAC_SERVICE_GALLERY: ServiceGalleryItem[] = [
     title: 'Heating Systems',
     description:
       'Multi-zone hydronic heating, precision piping, and high-efficiency heating installations for dependable winter comfort.',
-    image: '/247 havc/boiler-water-heater/8483fee8-b421-4e93-8caa-1ba9a4452e42.jpg',
+    image: '/images/services/boilers-water-heaters/boilers-water-heaters-image-3.jpg',
     imageAlt:
       'Multi-zone hydronic heating system with copper distribution manifold, circulator pumps, zone controls, and indirect storage tank',
     objectPosition: 'center',
@@ -106,7 +106,7 @@ const GENERAL_HVAC_SERVICE_GALLERY: ServiceGalleryItem[] = [
     title: 'Boiler Systems',
     description:
       'High-efficiency condensing boiler installations, zone controls, and indirect hot water heating solutions.',
-    image: '/247 havc/boiler-water-heater/e4530e79-2715-4272-bc27-de76ee87e960.jpg',
+    image: '/images/services/boilers-water-heaters/boilers-water-heaters-image-7.jpg',
     imageAlt:
       'Wall-mounted stainless steel high-efficiency condensing boiler connected to copper piping, expansion tank, and indirect water heaters',
     objectPosition: 'center',
@@ -116,7 +116,7 @@ const GENERAL_HVAC_SERVICE_GALLERY: ServiceGalleryItem[] = [
     title: 'Heat Pumps',
     description:
       'Inverter-driven cold-climate heat pump systems engineered for efficient year-round heating and cooling.',
-    image: '/247 havc/ac-installation/128065ad-e5a2-4695-97ae-351af26869c3.jpg',
+    image: '/images/services/air-conditioning-installation/air-conditioning-installation-image-10.jpg',
     imageAlt:
       'Outdoor inverter heat pump condenser unit installed on an elevated composite mounting pad',
     objectPosition: 'center 30%',
@@ -126,7 +126,7 @@ const GENERAL_HVAC_SERVICE_GALLERY: ServiceGalleryItem[] = [
     title: 'Ductless Mini-Split Systems',
     description:
       'Flexible single- and multi-zone ductless heat pump and air conditioning systems for room-by-room comfort.',
-    image: '/247 havc/ac-installation/b049b3cb-8e69-4094-bae3-e6f9999cc7c7.jpg',
+    image: '/images/services/air-conditioning-installation/air-conditioning-installation-image-4.jpg',
     imageAlt:
       'Dual-fan side-discharge outdoor multi-zone ductless mini-split condenser mounted on exterior wall brackets',
     objectPosition: 'center',
@@ -136,7 +136,7 @@ const GENERAL_HVAC_SERVICE_GALLERY: ServiceGalleryItem[] = [
     title: 'HVAC Repair & Maintenance',
     description:
       'System diagnostics, preventive seasonal tune-ups, and 24/7 repair service across major heating and cooling equipment.',
-    image: '/247 havc/heat-pump-repair/23788f14-5d4f-4c4f-852b-2023d1705c81.jpg',
+    image: '/images/services/heat-pump-repair/heat-pump-repair-image-11.jpg',
     imageAlt:
       'Two HVAC technicians inspecting wiring and servicing an open outdoor inverter condenser unit',
     objectPosition: 'center',

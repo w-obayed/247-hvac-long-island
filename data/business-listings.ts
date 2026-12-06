@@ -45,7 +45,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "verificationStatus": "needs_review",
     "isDuplicateUrl": false,
     "auditNote": "Uses URL shortener (flm.by) instead of direct bbb.org profile URL",
-    "logo": "/247 havc/company_brand_logos/001_bbb_org.png"
+    "logo": "/images/shared/directory-logos/001_bbb_org.png"
   },
   {
     "id": 2,
@@ -64,7 +64,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Regional & US Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/003_zipleaf_us.png"
+    "logo": "/images/shared/directory-logos/003_zipleaf_us.png"
   },
 
   {
@@ -95,7 +95,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/007_bizhwy_com.png"
+    "logo": "/images/shared/directory-logos/007_bizhwy_com.png"
   },
   {
     "id": 7,
@@ -105,7 +105,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Regional & US Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/008_Find-us-here_com.jpg"
+    "logo": "/images/shared/directory-logos/008_Find-us-here_com.jpg"
   },
   {
     "id": 8,
@@ -115,7 +115,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/009_Place123_net.png"
+    "logo": "/images/shared/directory-logos/009_Place123_net.png"
   },
   {
     "id": 9,
@@ -143,7 +143,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Regional & US Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/012_Freelistingusa_com.jpg"
+    "logo": "/images/shared/directory-logos/012_Freelistingusa_com.jpg"
   },
   {
     "id": 12,
@@ -153,7 +153,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Regional & US Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/013_A-zbusinessfinder_com.png"
+    "logo": "/images/shared/directory-logos/013_A-zbusinessfinder_com.png"
   },
   {
     "id": 13,
@@ -172,7 +172,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/015_Iformative_com.jpg"
+    "logo": "/images/shared/directory-logos/015_Iformative_com.jpg"
   },
   {
     "id": 15,
@@ -182,7 +182,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/016_issuu_com.png"
+    "logo": "/images/shared/directory-logos/016_issuu_com.png"
   },
   {
     "id": 16,
@@ -192,7 +192,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/017_speakerdeck_com.png"
+    "logo": "/images/shared/directory-logos/017_speakerdeck_com.png"
   },
   {
     "id": 17,
@@ -202,7 +202,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/018_seo-citations_com.png"
+    "logo": "/images/shared/directory-logos/018_seo-citations_com.png"
   },
   {
     "id": 18,
@@ -241,7 +241,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "verificationStatus": "needs_review",
     "isDuplicateUrl": false,
     "auditNote": "Uses URL shortener (flm.by) instead of direct CityLocalPro.com profile URL",
-    "logo": "/247 havc/company_brand_logos/022_CityLocalPro_com.png"
+    "logo": "/images/shared/directory-logos/022_CityLocalPro_com.png"
   },
   {
     "id": 22,
@@ -269,7 +269,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/025_telegra_ph.png"
+    "logo": "/images/shared/directory-logos/025_telegra_ph.png"
   },
   {
     "id": 25,
@@ -279,7 +279,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Regional & US Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/026_justpaste_it.svg"
+    "logo": "/images/shared/directory-logos/026_justpaste_it.svg"
   },
   {
     "id": 26,
@@ -289,7 +289,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/027_4shared_com.png"
+    "logo": "/images/shared/directory-logos/027_4shared_com.png"
   },
   {
     "id": 27,
@@ -299,7 +299,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/028_getlisteduae_com.jpg"
+    "logo": "/images/shared/directory-logos/028_getlisteduae_com.jpg"
   },
   {
     "id": 28,
@@ -327,7 +327,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/031_supplyautonomy_com.png"
+    "logo": "/images/shared/directory-logos/031_supplyautonomy_com.png"
   },
   {
     "id": 31,
@@ -346,7 +346,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/033_linkcentre_com.png"
+    "logo": "/images/shared/directory-logos/033_linkcentre_com.png"
   },
   {
     "id": 33,
@@ -365,7 +365,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/035_pastelink_net.png"
+    "logo": "/images/shared/directory-logos/035_pastelink_net.png"
   },
   {
     "id": 35,
@@ -384,7 +384,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/037_cally_com.png"
+    "logo": "/images/shared/directory-logos/037_cally_com.png"
   },
   {
     "id": 37,
@@ -394,7 +394,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Social & Content Platforms",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/038_pearltrees_com.png"
+    "logo": "/images/shared/directory-logos/038_pearltrees_com.png"
   },
   {
     "id": 38,
@@ -413,7 +413,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/040_startupxplore_com.png"
+    "logo": "/images/shared/directory-logos/040_startupxplore_com.png"
   },
   {
     "id": 40,
@@ -432,7 +432,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/042_mapfling_com.png"
+    "logo": "/images/shared/directory-logos/042_mapfling_com.png"
   },
   {
     "id": 42,
@@ -451,7 +451,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/044_classifiedads_com.png"
+    "logo": "/images/shared/directory-logos/044_classifiedads_com.png"
   },
   {
     "id": 44,
@@ -461,7 +461,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/045_penzu_com.png"
+    "logo": "/images/shared/directory-logos/045_penzu_com.png"
   },
   {
     "id": 45,
@@ -498,7 +498,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/049_livejournal_com.png"
+    "logo": "/images/shared/directory-logos/049_livejournal_com.png"
   },
   {
     "id": 49,
@@ -526,7 +526,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/052_scribblemaps_com.png"
+    "logo": "/images/shared/directory-logos/052_scribblemaps_com.png"
   },
   {
     "id": 52,
@@ -554,7 +554,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/055_ikeanded_com.jpg"
+    "logo": "/images/shared/directory-logos/055_ikeanded_com.jpg"
   },
   {
     "id": 55,
@@ -565,7 +565,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "verificationStatus": "needs_review",
     "isDuplicateUrl": false,
     "auditNote": "Domain mismatch: platform is blogger.com but URL points to processserver12.blogspot.com",
-    "logo": "/247 havc/company_brand_logos/056_blogger_com.jpg"
+    "logo": "/images/shared/directory-logos/056_blogger_com.jpg"
   },
   {
     "id": 56,
@@ -575,7 +575,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/057_igotbiz_com.png"
+    "logo": "/images/shared/directory-logos/057_igotbiz_com.png"
   },
   {
     "id": 57,
@@ -594,7 +594,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/059_Choice_Directory.png"
+    "logo": "/images/shared/directory-logos/059_Choice_Directory.png"
   },
   {
     "id": 59,
@@ -613,7 +613,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Regional & US Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/061_surfyourtown_com.png"
+    "logo": "/images/shared/directory-logos/061_surfyourtown_com.png"
   },
   {
     "id": 61,
@@ -659,7 +659,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/066_ehbact_com.webp"
+    "logo": "/images/shared/directory-logos/066_ehbact_com.webp"
   },
   {
     "id": 66,
@@ -687,7 +687,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/069_caribconec_com.jpg"
+    "logo": "/images/shared/directory-logos/069_caribconec_com.jpg"
   },
   {
     "id": 69,
@@ -706,7 +706,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/071_discover247_directoryup_com.png"
+    "logo": "/images/shared/directory-logos/071_discover247_directoryup_com.png"
   },
   {
     "id": 71,
@@ -725,7 +725,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/073_padzee_com.png"
+    "logo": "/images/shared/directory-logos/073_padzee_com.png"
   },
   {
     "id": 73,
@@ -807,7 +807,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Social & Content Platforms",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/082_pinterest_com.png"
+    "logo": "/images/shared/directory-logos/082_pinterest_com.png"
   },
   {
     "id": 82,
@@ -817,7 +817,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/083_ctxt_io.png"
+    "logo": "/images/shared/directory-logos/083_ctxt_io.png"
   },
   {
     "id": 83,
@@ -827,7 +827,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/084_writexo_com.jpg"
+    "logo": "/images/shared/directory-logos/084_writexo_com.jpg"
   },
   {
     "id": 84,
@@ -846,7 +846,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/086_rentry_co.png"
+    "logo": "/images/shared/directory-logos/086_rentry_co.png"
   },
   {
     "id": 86,
@@ -856,7 +856,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/087_ultimate-guitar_com.png"
+    "logo": "/images/shared/directory-logos/087_ultimate-guitar_com.png"
   },
   {
     "id": 87,
@@ -866,7 +866,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/088_zumvu_com.png"
+    "logo": "/images/shared/directory-logos/088_zumvu_com.png"
   },
   {
     "id": 88,
@@ -1848,7 +1848,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/197_relevantdirectories_com.png"
+    "logo": "/images/shared/directory-logos/197_relevantdirectories_com.png"
   },
   {
     "id": 197,
@@ -1867,7 +1867,7 @@ export const ALL_BUSINESS_LISTINGS: BusinessListing[] = [
     "category": "Local & Business Directories",
     "verificationStatus": "verified",
     "isDuplicateUrl": false,
-    "logo": "/247 havc/company_brand_logos/199_relevantdirectory_biz.png"
+    "logo": "/images/shared/directory-logos/199_relevantdirectory_biz.png"
   },
   {
     "id": 199,

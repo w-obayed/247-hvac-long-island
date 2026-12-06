@@ -182,12 +182,13 @@ export default function AirDuctCleaningPage() {
       >
         <div className="absolute right-0 top-0 bottom-0 w-full lg:w-2/3 h-full z-0 opacity-60 sm:opacity-75 lg:opacity-85 overflow-hidden pointer-events-none">
           <Image
-            src="/247 havc/heat-pump-repair/55f4dfda-dd29-4407-828c-4b37c1f22c20.jpg"
+            src="/images/services/heat-pump-repair/heat-pump-repair-image-13.jpg"
             alt=""
             fill
             priority
+            fetchPriority="high"
             className="object-cover object-center lg:object-right"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw"
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0055E7] via-[#0055E7]/60 sm:via-[#0055E7]/40 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0055E7] sm:from-[#0055E7]/80 via-transparent to-transparent" />
@@ -361,7 +362,7 @@ export default function AirDuctCleaningPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-lg border border-slate-200 bg-white">
                 <div className="relative h-64 sm:h-80 w-full">
                   <Image
-                    src="/247 havc/heat-pump-repair/55f4dfda-dd29-4407-828c-4b37c1f22c20.jpg"
+                    src="/images/services/heat-pump-repair/heat-pump-repair-image-13.jpg"
                     alt="Technician performing air duct, blower, and ventilation cleaning service on Long Island"
                     fill
                     className="object-cover"

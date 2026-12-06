@@ -62,7 +62,7 @@ export default function RegionHubTemplate({
   const introImage =
     imageAvailable && route.Image_Public_Path
       ? route.Image_Public_Path
-      : '/247 havc/service-areas/Nassau County/mineola-nassau-county-ny-welcome-sign.webp';
+      : '/images/locations/nassau-county/mineola-nassau-county-ny-welcome-sign.webp';
   const introAlt =
     route.Image_ALT_Text ||
     `247 HVAC technician servicing heating and cooling systems in ${route.Location_Name}, NY`;

@@ -62,7 +62,7 @@ interface ApprovedLocationTemplateProps {
 }
 
 const FALLBACK_HERO_IMAGE =
-  '/247 havc/service-areas/Nassau County/mineola-nassau-county-ny-welcome-sign.webp';
+  '/images/locations/nassau-county/mineola-nassau-county-ny-welcome-sign.webp';
 
 export default function ApprovedLocationTemplate({
   route,

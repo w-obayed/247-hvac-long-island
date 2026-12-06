@@ -117,7 +117,7 @@ export default function AboutSection({ onOpenBooking, onOpenQuote }: AboutSectio
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100">
               <div className="relative h-64 xs:h-72 sm:h-80 md:h-96 lg:h-[450px] w-full">
                 <Image
-                  src="/247 havc/heat-pump-repair/c98c57cd-add0-413a-8189-83b193f35eff.jpg"
+                  src="/images/services/heat-pump-repair/heat-pump-repair-image-20.jpg"
                   alt="24/7 HVAC technicians servicing an outdoor heat pump unit on Long Island"
                   fill
                   className="object-cover object-center"

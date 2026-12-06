@@ -140,8 +140,9 @@ export default function ServicePageBlueprint({
               alt={content.bannerImageAlt}
               fill
               priority
+              fetchPriority="high"
               className="object-cover object-center lg:object-right"
-              sizes="(max-width: 1024px) 100vw, 66vw"
+              sizes="100vw"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#0055E7] via-[#0055E7]/65 sm:via-[#0055E7]/45 to-transparent" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0055E7] sm:from-[#0055E7]/80 via-transparent to-transparent" />

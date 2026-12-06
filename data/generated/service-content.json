@@ -1,7 +1,7 @@
 [
   {
     "serviceId": "SRV-001",
-    "bannerImage": "/247 havc/about-team/214eb770-6595-41e2-826e-ae8d53277708.jpg",
+    "bannerImage": "/images/brand/team/team-image-3.jpg",
     "bannerImageAlt": "Plumbing Hub service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 residential and commercial plumbing repair, drain clearing, leak detection, water heater service, and gas line work across Nassau County, Suffolk County, and NYC.",
     "introHeading": "Complete Plumbing Solutions for Long Island & NYC Homes and Businesses",
@@ -169,7 +169,7 @@
   },
   {
     "serviceId": "SRV-002",
-    "bannerImage": "/247 havc/heating-and-controls/5a5cf338-f6b9-403b-891c-c140c8118b7e.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-3.jpg",
     "bannerImageAlt": "Heating Hub service banner background for Long Island and NYC",
     "heroIntro": "Fast, reliable heating repair, boiler and furnace replacement, cold-climate heat pumps, and seasonal heating tune-ups across Long Island and New York City.",
     "introHeading": "Dependable Heating Services Built for Northeast Winters",
@@ -337,7 +337,7 @@
   },
   {
     "serviceId": "SRV-003",
-    "bannerImage": "/image-website/air-con-installation.jpg",
+    "bannerImage": "/images/services/reference-images/air-con-installation.jpg",
     "bannerImageAlt": "Cooling Hub service banner background for Long Island and NYC",
     "heroIntro": "24/7 air conditioning repair, high-SEER2 central AC installation, ductless mini-splits, and commercial cooling service across Long Island and NYC.",
     "introHeading": "High-Efficiency Cooling Services for Humid Long Island Summers",
@@ -505,7 +505,7 @@
   },
   {
     "serviceId": "SRV-004",
-    "bannerImage": "/247 havc/about-team/55670794-f053-4a82-8081-ebf169b4fcb7.jpg",
+    "bannerImage": "/images/brand/team/team-image-4.jpg",
     "bannerImageAlt": "Residential Hub service banner background for Long Island and NYC",
     "heroIntro": "Complete home HVAC, indoor air quality, 24/7 emergency repair, duct sealing, financing, and utility rebate support for Long Island and NYC homeowners.",
     "introHeading": "Complete Home Comfort & Indoor Air Quality for Long Island Families",
@@ -661,7 +661,7 @@
   },
   {
     "serviceId": "SRV-005",
-    "bannerImage": "/247 havc/about-team/64995b95-c5ca-495b-b639-a3fb9c492de2.jpg",
+    "bannerImage": "/images/brand/team/team-image-5.jpg",
     "bannerImageAlt": "Commercial Hub service banner background for Long Island and NYC",
     "heroIntro": "Commercial HVAC, rooftop packaged units, VRF/VRV zoning, commercial boilers, chillers, refrigeration, and preventive maintenance contracts.",
     "introHeading": "Reliable Commercial HVAC & Refrigeration for Long Island & NYC Businesses",
@@ -809,7 +809,7 @@
   },
   {
     "serviceId": "SRV-006",
-    "bannerImage": "/247 havc/about-team/9f21b549-8cc1-4fcf-a110-4d0dfb822e0f.jpg",
+    "bannerImage": "/images/brand/team/team-image-6.jpg",
     "bannerImageAlt": "Maintenance Hub service banner background for Long Island and NYC",
     "heroIntro": "Preventive HVAC maintenance plans, seasonal heating and cooling tune-ups, brand-specific equipment care, and diagnostic troubleshooting guides.",
     "introHeading": "Protect Comfort & Equipment Longevity With Preventive Maintenance",
@@ -960,7 +960,7 @@
   },
   {
     "serviceId": "SRV-007",
-    "bannerImage": "/247 havc/about-team/ab8907ce-a62b-4cba-92fe-791b1218ed51.jpg",
+    "bannerImage": "/images/brand/team/team-image.jpg",
     "bannerImageAlt": "Plumbing service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 plumbing across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Plumbing Services on Long Island",
@@ -1118,7 +1118,7 @@
   },
   {
     "serviceId": "SRV-008",
-    "bannerImage": "/247 havc/service-areas-contact/310d713b-6a5f-4942-9cca-55fcba938c20.jpg",
+    "bannerImage": "/images/locations/contact/contact-image-2.jpg",
     "bannerImageAlt": "Plumbing Repair service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 plumbing repair across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Plumbing Repair Services on Long Island",
@@ -1276,7 +1276,7 @@
   },
   {
     "serviceId": "SRV-009",
-    "bannerImage": "/247 havc/service-areas-contact/3bf2001a-25c1-4bf6-a812-013ef3f0c952.jpg",
+    "bannerImage": "/images/locations/contact/contact-image-3.jpg",
     "bannerImageAlt": "Plumbing Installation & Replacements service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 plumbing installation & replacements across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Plumbing Installation & Replacements Services on Long Island",
@@ -1434,7 +1434,7 @@
   },
   {
     "serviceId": "SRV-010",
-    "bannerImage": "/247 havc/service-areas-contact/eeabad23-ce4e-4055-9950-f99d8dbf0611.jpg",
+    "bannerImage": "/images/locations/contact/contact-image.jpg",
     "bannerImageAlt": "Plumbing Maintenance service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 plumbing maintenance across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Plumbing Maintenance Services on Long Island",
@@ -1592,7 +1592,7 @@
   },
   {
     "serviceId": "SRV-011",
-    "bannerImage": "/247 havc/home/eecd853d-8982-4fca-bfef-5eec6f43619f.jpg",
+    "bannerImage": "/images/shared/homepage/homepage-image.jpg",
     "bannerImageAlt": "Plumbing Emergency service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 plumbing emergency across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Plumbing Emergency Services on Long Island",
@@ -1750,7 +1750,7 @@
   },
   {
     "serviceId": "SRV-012",
-    "bannerImage": "/images/technician-service.jpg",
+    "bannerImage": "/images/brand/team/team-image.jpg",
     "bannerImageAlt": "Plumbing Fixtures service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 plumbing fixtures across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Plumbing Fixtures Services on Long Island",
@@ -1908,7 +1908,7 @@
   },
   {
     "serviceId": "SRV-013",
-    "bannerImage": "/images/technician-repair.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image.jpg",
     "bannerImageAlt": "Commercial Plumbing service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial plumbing across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Plumbing Services on Long Island",
@@ -2066,7 +2066,7 @@
   },
   {
     "serviceId": "SRV-014",
-    "bannerImage": "/247 havc/about-team/18e27d9e-abbd-42a6-871b-8790e7f26557.jpg",
+    "bannerImage": "/images/brand/team/team-image-2.jpg",
     "bannerImageAlt": "Plumbing FAQ service banner background for Long Island and NYC",
     "heroIntro": "Expert answers, troubleshooting tips, and professional guidance on Plumbing FAQ for homeowners and businesses in NYC, Nassau & Suffolk County.",
     "introHeading": "Plumbing FAQ: Practical Guidance for Long Island Property Owners",
@@ -2219,7 +2219,7 @@
   },
   {
     "serviceId": "SRV-015",
-    "bannerImage": "/247 havc/about-team/214eb770-6595-41e2-826e-ae8d53277708.jpg",
+    "bannerImage": "/images/brand/team/team-image-3.jpg",
     "bannerImageAlt": "Drain Cleaning service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 drain cleaning across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Drain Cleaning Services on Long Island",
@@ -2377,7 +2377,7 @@
   },
   {
     "serviceId": "SRV-016",
-    "bannerImage": "/247 havc/about-team/55670794-f053-4a82-8081-ebf169b4fcb7.jpg",
+    "bannerImage": "/images/brand/team/team-image-4.jpg",
     "bannerImageAlt": "Clogs & Backup Services service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 clogs & backup services across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Clogs & Backup Services Services on Long Island",
@@ -2535,7 +2535,7 @@
   },
   {
     "serviceId": "SRV-017",
-    "bannerImage": "/247 havc/about-team/64995b95-c5ca-495b-b639-a3fb9c492de2.jpg",
+    "bannerImage": "/images/brand/team/team-image-5.jpg",
     "bannerImageAlt": "Water Leak Detection service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 water leak detection across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Water Leak Detection Services on Long Island",
@@ -2693,7 +2693,7 @@
   },
   {
     "serviceId": "SRV-018",
-    "bannerImage": "/247 havc/about-team/9f21b549-8cc1-4fcf-a110-4d0dfb822e0f.jpg",
+    "bannerImage": "/images/brand/team/team-image-6.jpg",
     "bannerImageAlt": "Leak Detection and Repairs service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 leak detection and repairs across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Leak Detection and Repairs Services on Long Island",
@@ -2851,7 +2851,7 @@
   },
   {
     "serviceId": "SRV-019",
-    "bannerImage": "/247 havc/about-team/ab8907ce-a62b-4cba-92fe-791b1218ed51.jpg",
+    "bannerImage": "/images/brand/team/team-image.jpg",
     "bannerImageAlt": "Frozen Pipes service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 frozen pipes across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Frozen Pipes Services on Long Island",
@@ -3009,7 +3009,7 @@
   },
   {
     "serviceId": "SRV-020",
-    "bannerImage": "/247 havc/service-areas-contact/310d713b-6a5f-4942-9cca-55fcba938c20.jpg",
+    "bannerImage": "/images/locations/contact/contact-image-2.jpg",
     "bannerImageAlt": "Water Pressure service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 water pressure across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Water Pressure Services on Long Island",
@@ -3167,7 +3167,7 @@
   },
   {
     "serviceId": "SRV-021",
-    "bannerImage": "/247 havc/service-areas-contact/3bf2001a-25c1-4bf6-a812-013ef3f0c952.jpg",
+    "bannerImage": "/images/locations/contact/contact-image-3.jpg",
     "bannerImageAlt": "Backflow Prevention service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 backflow prevention across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Backflow Prevention Services on Long Island",
@@ -3325,7 +3325,7 @@
   },
   {
     "serviceId": "SRV-022",
-    "bannerImage": "/247 havc/service-areas-contact/eeabad23-ce4e-4055-9950-f99d8dbf0611.jpg",
+    "bannerImage": "/images/locations/contact/contact-image.jpg",
     "bannerImageAlt": "Gas Line Repair and Installation service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 gas line repair and installation across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Gas Line Repair and Installation Services on Long Island",
@@ -3483,7 +3483,7 @@
   },
   {
     "serviceId": "SRV-023",
-    "bannerImage": "/image-website/water-heater-installation.jpg",
+    "bannerImage": "/images/services/reference-images/water-heater-installation.jpg",
     "bannerImageAlt": "Water Heaters service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 water heaters across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Water Heaters Services on Long Island",
@@ -3641,7 +3641,7 @@
   },
   {
     "serviceId": "SRV-024",
-    "bannerImage": "/247 havc/boiler-water-heater/278da669-a5fc-4950-8e6f-8bd0a60a9768.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-10.jpg",
     "bannerImageAlt": "Tankless Water Heaters service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 tankless water heaters across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Tankless Water Heaters Services on Long Island",
@@ -3799,7 +3799,7 @@
   },
   {
     "serviceId": "SRV-025",
-    "bannerImage": "/247 havc/boiler-water-heater/2f303983-60b4-4a2e-ac64-4018be61207e.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-2.jpg",
     "bannerImageAlt": "Water Heater Installation and Replacement service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 water heater installation and replacement across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Water Heater Installation and Replacement Services on Long Island",
@@ -3957,7 +3957,7 @@
   },
   {
     "serviceId": "SRV-026",
-    "bannerImage": "/247 havc/home/eecd853d-8982-4fca-bfef-5eec6f43619f.jpg",
+    "bannerImage": "/images/shared/homepage/homepage-image.jpg",
     "bannerImageAlt": "Water Filtration service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 water filtration across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Water Filtration Services on Long Island",
@@ -4115,7 +4115,7 @@
   },
   {
     "serviceId": "SRV-027",
-    "bannerImage": "/images/technician-service.jpg",
+    "bannerImage": "/images/brand/team/team-image.jpg",
     "bannerImageAlt": "Water Filtration Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 water filtration systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Water Filtration Systems Services on Long Island",
@@ -4273,7 +4273,7 @@
   },
   {
     "serviceId": "SRV-028",
-    "bannerImage": "/247 havc/boiler-water-heater/8483fee8-b421-4e93-8caa-1ba9a4452e42.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-3.jpg",
     "bannerImageAlt": "Pool Heaters service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 pool heaters across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Pool Heaters Services on Long Island",
@@ -4431,7 +4431,7 @@
   },
   {
     "serviceId": "SRV-029",
-    "bannerImage": "/247 havc/heating-and-controls/79b57758-e133-4c55-aa12-bb5c0f713914.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-4.jpg",
     "bannerImageAlt": "Heating Repair service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 heating repair across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Heating Repair Services on Long Island",
@@ -4589,7 +4589,7 @@
   },
   {
     "serviceId": "SRV-030",
-    "bannerImage": "/247 havc/heating-and-controls/8a67c0de-e353-4895-b285-5636e33719fe.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-5.jpg",
     "bannerImageAlt": "Heating Installation service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 heating installation across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Heating Installation Services on Long Island",
@@ -4747,7 +4747,7 @@
   },
   {
     "serviceId": "SRV-031",
-    "bannerImage": "/247 havc/heating-and-controls/92a4b011-f74f-47a3-b72a-faa3b1f6f416.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-6.jpg",
     "bannerImageAlt": "Heating Maintenance service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 heating maintenance across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Heating Maintenance Services on Long Island",
@@ -4905,7 +4905,7 @@
   },
   {
     "serviceId": "SRV-032",
-    "bannerImage": "/247 havc/heating-and-controls/9c5c6fb1-1cf9-428f-b13b-40cdb76bc5fe.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-7.jpg",
     "bannerImageAlt": "Heating Emergency service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 heating emergency across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Heating Emergency Services on Long Island",
@@ -5063,7 +5063,7 @@
   },
   {
     "serviceId": "SRV-033",
-    "bannerImage": "/247 havc/heating-and-controls/b6b2e363-be7c-4237-826d-42fa15ed795d.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-8.jpg",
     "bannerImageAlt": "Heating Repairs & Service service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 heating repairs & service across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Heating Repairs & Service Services on Long Island",
@@ -5221,7 +5221,7 @@
   },
   {
     "serviceId": "SRV-034",
-    "bannerImage": "/247 havc/heating-and-controls/d1b426fa-9ec5-45af-9feb-ba543d98c780.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-9.jpg",
     "bannerImageAlt": "ACIQ Heating Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 aciq heating systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional ACIQ Heating Systems Services on Long Island",
@@ -5379,7 +5379,7 @@
   },
   {
     "serviceId": "SRV-035",
-    "bannerImage": "/247 havc/boiler-water-heater/a9fb462a-f83a-4438-ba04-66a5e476bd68.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-4.jpg",
     "bannerImageAlt": "Oil to Gas Conversion service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 oil to gas conversion across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Oil to Gas Conversion Services on Long Island",
@@ -5537,7 +5537,7 @@
   },
   {
     "serviceId": "SRV-036",
-    "bannerImage": "/247 havc/boiler-water-heater/bd0759d8-c0e6-4373-853b-87104409370e.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-5.jpg",
     "bannerImageAlt": "Boilers service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 boilers across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Boilers Services on Long Island",
@@ -5695,7 +5695,7 @@
   },
   {
     "serviceId": "SRV-037",
-    "bannerImage": "/247 havc/boiler-water-heater/caeec357-8b06-4b52-bc29-4e69484c3882.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-6.jpg",
     "bannerImageAlt": "Boiler Services service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 boiler services across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Boiler Services Services on Long Island",
@@ -5853,7 +5853,7 @@
   },
   {
     "serviceId": "SRV-038",
-    "bannerImage": "/247 havc/boiler-water-heater/e4530e79-2715-4272-bc27-de76ee87e960.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-7.jpg",
     "bannerImageAlt": "Gas Boiler Repair & Replacement service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 gas boiler repair & replacement across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Gas Boiler Repair & Replacement Services on Long Island",
@@ -6011,7 +6011,7 @@
   },
   {
     "serviceId": "SRV-039",
-    "bannerImage": "/247 havc/boiler-water-heater/ec2663e6-2ab5-443f-a29e-ccf132cad99c.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-8.jpg",
     "bannerImageAlt": "Oil Boiler Repair & Replacement service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 oil boiler repair & replacement across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Oil Boiler Repair & Replacement Services on Long Island",
@@ -6169,7 +6169,7 @@
   },
   {
     "serviceId": "SRV-040",
-    "bannerImage": "/247 havc/boiler-water-heater/f23c42ec-a040-404f-9e77-2b4778c6b5e6.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-9.jpg",
     "bannerImageAlt": "Steam Boiler Services service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 steam boiler services across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Steam Boiler Services Services on Long Island",
@@ -6327,7 +6327,7 @@
   },
   {
     "serviceId": "SRV-041",
-    "bannerImage": "/247 havc/boiler-water-heater/f821fd8d-d675-46d6-9ef7-629fc836a5cd.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image.jpg",
     "bannerImageAlt": "Commercial Boiler Services service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial boiler services across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Boiler Services Services on Long Island",
@@ -6485,7 +6485,7 @@
   },
   {
     "serviceId": "SRV-042",
-    "bannerImage": "/images/boiler.jpg",
+    "bannerImage": "/images/services/reference-images/boiller-installation-repair-e1661179456943.jpg",
     "bannerImageAlt": "Tankless Combi service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 tankless combi across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Tankless Combi Services on Long Island",
@@ -6643,7 +6643,7 @@
   },
   {
     "serviceId": "SRV-043",
-    "bannerImage": "/247 havc/heating-and-controls/f1894b86-7219-4155-a981-1765ecccf37c.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image.jpg",
     "bannerImageAlt": "Furnaces service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 furnaces across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Furnaces Services on Long Island",
@@ -6801,7 +6801,7 @@
   },
   {
     "serviceId": "SRV-044",
-    "bannerImage": "/images/hero-hvac.jpg",
+    "bannerImage": "/images/shared/homepage/homepage-image.jpg",
     "bannerImageAlt": "Furnace Replacement service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 furnace replacement across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Furnace Replacement Services on Long Island",
@@ -6959,7 +6959,7 @@
   },
   {
     "serviceId": "SRV-045",
-    "bannerImage": "/247 havc/heat-pump-repair/6085ddc1-72b5-4260-8550-5e08e749e7cc.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-15.jpg",
     "bannerImageAlt": "Heat Pump Installation & Repair service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 heat pump installation & repair across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Heat Pump Installation & Repair Services on Long Island",
@@ -7117,7 +7117,7 @@
   },
   {
     "serviceId": "SRV-046",
-    "bannerImage": "/247 havc/heat-pump-repair/707f2c5c-38c7-46dd-a437-5326f87d7269.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-16.jpg",
     "bannerImageAlt": "Cold-Climate Heat Pumps service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 cold-climate heat pumps across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Cold-Climate Heat Pumps Services on Long Island",
@@ -7275,7 +7275,7 @@
   },
   {
     "serviceId": "SRV-047",
-    "bannerImage": "/247 havc/heat-pump-repair/76ecb7ff-c205-4870-89c2-1a635b45a88c.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-17.jpg",
     "bannerImageAlt": "Ductless Mini Split AC Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ductless mini split ac systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Ductless Mini Split AC Systems Services on Long Island",
@@ -7433,7 +7433,7 @@
   },
   {
     "serviceId": "SRV-048",
-    "bannerImage": "/247 havc/heat-pump-repair/95cf13c6-c71e-4076-84da-bb31df278797.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-18.jpg",
     "bannerImageAlt": "Multi-Zone HVAC Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 multi-zone hvac systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Multi-Zone HVAC Systems Services on Long Island",
@@ -7591,7 +7591,7 @@
   },
   {
     "serviceId": "SRV-049",
-    "bannerImage": "/images/water-heater.jpg",
+    "bannerImage": "/images/services/reference-images/water-heater-installation.jpg",
     "bannerImageAlt": "Hydronic Heating Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 hydronic heating systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Hydronic Heating Systems Services on Long Island",
@@ -7749,7 +7749,7 @@
   },
   {
     "serviceId": "SRV-050",
-    "bannerImage": "/image-website/boiller-installation-repair-e1661179456943.jpg",
+    "bannerImage": "/images/services/reference-images/boiller-installation-repair-e1661179456943.jpg",
     "bannerImageAlt": "Radiant Floor Heating service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 radiant floor heating across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Radiant Floor Heating Services on Long Island",
@@ -7907,7 +7907,7 @@
   },
   {
     "serviceId": "SRV-051",
-    "bannerImage": "/image-website/water-heater-installation.jpg",
+    "bannerImage": "/images/services/reference-images/water-heater-installation.jpg",
     "bannerImageAlt": "Snowmelt Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 snowmelt systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Snowmelt Systems Services on Long Island",
@@ -8065,7 +8065,7 @@
   },
   {
     "serviceId": "SRV-052",
-    "bannerImage": "/247 havc/heating-and-controls/1baf5bc4-68a6-4acf-9d68-ef07c099e101.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-10.jpg",
     "bannerImageAlt": "WiFi Thermostats service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 wifi thermostats across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional WiFi Thermostats Services on Long Island",
@@ -8211,7 +8211,7 @@
   },
   {
     "serviceId": "SRV-053",
-    "bannerImage": "/247 havc/heating-and-controls/2dad1420-7e83-404b-aa44-baf903476bbc.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-11.jpg",
     "bannerImageAlt": "Chimney Cleaning service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 chimney cleaning across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Chimney Cleaning Services on Long Island",
@@ -8357,7 +8357,7 @@
   },
   {
     "serviceId": "SRV-054",
-    "bannerImage": "/247 havc/ac-installation/128065ad-e5a2-4695-97ae-351af26869c3.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-10.jpg",
     "bannerImageAlt": "AC Repair service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ac repair across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional AC Repair Services on Long Island",
@@ -8515,7 +8515,7 @@
   },
   {
     "serviceId": "SRV-055",
-    "bannerImage": "/247 havc/ac-installation/6f4b8f70-314c-47ec-9ad0-74fb984ad2e9.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-11.jpg",
     "bannerImageAlt": "AC Installation service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ac installation across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional AC Installation Services on Long Island",
@@ -8673,7 +8673,7 @@
   },
   {
     "serviceId": "SRV-056",
-    "bannerImage": "/247 havc/ac-installation/856ca808-1ac2-41ad-9d1c-50b581adcb53.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-12.jpg",
     "bannerImageAlt": "AC Maintenance service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ac maintenance across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional AC Maintenance Services on Long Island",
@@ -8831,7 +8831,7 @@
   },
   {
     "serviceId": "SRV-057",
-    "bannerImage": "/247 havc/ac-installation/9856fec1-ea36-4959-8046-f43e588af0a5.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-2.jpg",
     "bannerImageAlt": "AC Emergency Repair service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ac emergency repair across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional AC Emergency Repair Services on Long Island",
@@ -8989,7 +8989,7 @@
   },
   {
     "serviceId": "SRV-058",
-    "bannerImage": "/247 havc/ac-installation/985ad274-26be-4bb1-82d3-8973d451568c.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-3.jpg",
     "bannerImageAlt": "Cooling Repairs & Service service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 cooling repairs & service across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Cooling Repairs & Service Services on Long Island",
@@ -9147,7 +9147,7 @@
   },
   {
     "serviceId": "SRV-059",
-    "bannerImage": "/247 havc/ac-installation/b049b3cb-8e69-4094-bae3-e6f9999cc7c7.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-4.jpg",
     "bannerImageAlt": "Air Conditioning Installation & Replacements service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 air conditioning installation & replacements across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Air Conditioning Installation & Replacements Services on Long Island",
@@ -9305,7 +9305,7 @@
   },
   {
     "serviceId": "SRV-060",
-    "bannerImage": "/247 havc/heat-pump-repair/a4e19a30-9e29-4a01-820b-2ace92fd9bb7.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-19.jpg",
     "bannerImageAlt": "Ductless HVAC service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ductless hvac across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Ductless HVAC Services on Long Island",
@@ -9463,7 +9463,7 @@
   },
   {
     "serviceId": "SRV-061",
-    "bannerImage": "/247 havc/ac-installation/b118cccb-1503-498c-9162-e34f127a1192.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-5.jpg",
     "bannerImageAlt": "ACIQ Cooling Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 aciq cooling systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional ACIQ Cooling Systems Services on Long Island",
@@ -9621,7 +9621,7 @@
   },
   {
     "serviceId": "SRV-062",
-    "bannerImage": "/247 havc/ac-installation/b1e3945e-e91e-4aa1-ad5c-848b1f3ff592.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-6.jpg",
     "bannerImageAlt": "Coil Services service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 coil services across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Coil Services Services on Long Island",
@@ -9779,7 +9779,7 @@
   },
   {
     "serviceId": "SRV-063",
-    "bannerImage": "/247 havc/ac-installation/c2d9d119-34dd-4a44-8e28-b5c3b7baec70.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-7.jpg",
     "bannerImageAlt": "Commercial Cooling service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial cooling across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Cooling Services on Long Island",
@@ -9937,7 +9937,7 @@
   },
   {
     "serviceId": "SRV-064",
-    "bannerImage": "/images/technician-repair.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image.jpg",
     "bannerImageAlt": "Commercial HVAC service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial hvac across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial HVAC Services on Long Island",
@@ -10095,7 +10095,7 @@
   },
   {
     "serviceId": "SRV-065",
-    "bannerImage": "/247 havc/ac-installation/d15da339-7a3d-483e-97b4-ddcf34115191.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-8.jpg",
     "bannerImageAlt": "Commercial Rooftop HVAC Units service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial rooftop hvac units across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Rooftop HVAC Units Services on Long Island",
@@ -10253,7 +10253,7 @@
   },
   {
     "serviceId": "SRV-066",
-    "bannerImage": "/247 havc/ac-installation/d39adc84-bc93-4741-a776-95b68aec1153.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image-9.jpg",
     "bannerImageAlt": "Commercial Refrigeration service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial refrigeration across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Refrigeration Services on Long Island",
@@ -10411,7 +10411,7 @@
   },
   {
     "serviceId": "SRV-067",
-    "bannerImage": "/247 havc/ac-installation/e1e4675a-355c-4088-9692-539a4ea99a17.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image.jpg",
     "bannerImageAlt": "Commercial Chillers service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial chillers across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Chillers Services on Long Island",
@@ -10569,7 +10569,7 @@
   },
   {
     "serviceId": "SRV-068",
-    "bannerImage": "/247 havc/heat-pump-repair/abe36bb2-3e21-4ef9-b6dd-bbc497dc71e3.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-2.jpg",
     "bannerImageAlt": "VRF & VRV Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 vrf & vrv systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional VRF & VRV Systems Services on Long Island",
@@ -10727,7 +10727,7 @@
   },
   {
     "serviceId": "SRV-069",
-    "bannerImage": "/247 havc/about-team/18e27d9e-abbd-42a6-871b-8790e7f26557.jpg",
+    "bannerImage": "/images/brand/team/team-image-2.jpg",
     "bannerImageAlt": "Residential HVAC service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 residential hvac across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Residential HVAC Services on Long Island",
@@ -10873,7 +10873,7 @@
   },
   {
     "serviceId": "SRV-070",
-    "bannerImage": "/images/ac-repair.jpg",
+    "bannerImage": "/images/services/air-conditioning/air-conditioning-condenser-125.jpeg",
     "bannerImageAlt": "24/7 Emergency HVAC Repair service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 24/7 emergency hvac repair across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional 24/7 Emergency HVAC Repair Services on Long Island",
@@ -11031,7 +11031,7 @@
   },
   {
     "serviceId": "SRV-071",
-    "bannerImage": "/images/air-conditioner.jpg",
+    "bannerImage": "/images/services/reference-images/ac-installation.jpg",
     "bannerImageAlt": "HVAC Electrical Diagnostics service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 hvac electrical diagnostics across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional HVAC Electrical Diagnostics Services on Long Island",
@@ -11189,7 +11189,7 @@
   },
   {
     "serviceId": "SRV-072",
-    "bannerImage": "/247 havc/about-team/214eb770-6595-41e2-826e-ae8d53277708.jpg",
+    "bannerImage": "/images/brand/team/team-image-3.jpg",
     "bannerImageAlt": "Indoor Air Quality service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 indoor air quality across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Indoor Air Quality Services on Long Island",
@@ -11347,7 +11347,7 @@
   },
   {
     "serviceId": "SRV-073",
-    "bannerImage": "/247 havc/about-team/55670794-f053-4a82-8081-ebf169b4fcb7.jpg",
+    "bannerImage": "/images/brand/team/team-image-4.jpg",
     "bannerImageAlt": "UV Lights service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 uv lights across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional UV Lights Services on Long Island",
@@ -11505,7 +11505,7 @@
   },
   {
     "serviceId": "SRV-074",
-    "bannerImage": "/247 havc/about-team/64995b95-c5ca-495b-b639-a3fb9c492de2.jpg",
+    "bannerImage": "/images/brand/team/team-image-5.jpg",
     "bannerImageAlt": "Air Humidifiers & Dehumidifiers service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 air humidifiers & dehumidifiers across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Air Humidifiers & Dehumidifiers Services on Long Island",
@@ -11663,7 +11663,7 @@
   },
   {
     "serviceId": "SRV-075",
-    "bannerImage": "/247 havc/about-team/9f21b549-8cc1-4fcf-a110-4d0dfb822e0f.jpg",
+    "bannerImage": "/images/brand/team/team-image-6.jpg",
     "bannerImageAlt": "Aeroseal Duct Sealing service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 aeroseal duct sealing across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Aeroseal Duct Sealing Services on Long Island",
@@ -11821,7 +11821,7 @@
   },
   {
     "serviceId": "SRV-076",
-    "bannerImage": "/247 havc/about-team/ab8907ce-a62b-4cba-92fe-791b1218ed51.jpg",
+    "bannerImage": "/images/brand/team/team-image.jpg",
     "bannerImageAlt": "MERV 13 Filters service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 merv 13 filters across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional MERV 13 Filters Services on Long Island",
@@ -11979,7 +11979,7 @@
   },
   {
     "serviceId": "SRV-077",
-    "bannerImage": "/247 havc/service-areas-contact/310d713b-6a5f-4942-9cca-55fcba938c20.jpg",
+    "bannerImage": "/images/locations/contact/contact-image-2.jpg",
     "bannerImageAlt": "Air Duct Cleaning service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 air duct cleaning across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Air Duct Cleaning Services on Long Island",
@@ -12137,7 +12137,7 @@
   },
   {
     "serviceId": "SRV-078",
-    "bannerImage": "/247 havc/service-areas-contact/3bf2001a-25c1-4bf6-a812-013ef3f0c952.jpg",
+    "bannerImage": "/images/locations/contact/contact-image-3.jpg",
     "bannerImageAlt": "Ventilation Systems service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 ventilation systems across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Ventilation Systems Services on Long Island",
@@ -12295,7 +12295,7 @@
   },
   {
     "serviceId": "SRV-079",
-    "bannerImage": "/image-website/ac-installation.jpg",
+    "bannerImage": "/images/services/reference-images/ac-installation.jpg",
     "bannerImageAlt": "Residential HVAC Maintenance service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 residential hvac maintenance across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Residential HVAC Maintenance Services on Long Island",
@@ -12453,7 +12453,7 @@
   },
   {
     "serviceId": "SRV-080",
-    "bannerImage": "/image-website/ac-installation-bd.jpg",
+    "bannerImage": "/images/services/air-conditioning-installation/air-conditioning-installation-image.jpg",
     "bannerImageAlt": "HVAC Financing service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 hvac financing across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional HVAC Financing Services on Long Island",
@@ -12599,7 +12599,7 @@
   },
   {
     "serviceId": "SRV-081",
-    "bannerImage": "/247 havc/service-areas-contact/eeabad23-ce4e-4055-9950-f99d8dbf0611.jpg",
+    "bannerImage": "/images/locations/contact/contact-image.jpg",
     "bannerImageAlt": "Utility Rebates & Energy-Efficiency Incentives service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 utility rebates & energy-efficiency incentives across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Utility Rebates & Energy-Efficiency Incentives Services on Long Island",
@@ -12745,7 +12745,7 @@
   },
   {
     "serviceId": "SRV-082",
-    "bannerImage": "/247 havc/heating-and-controls/30ad8c9f-e002-4454-a38b-7d5e2adb9e08.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-2.jpg",
     "bannerImageAlt": "Commercial Heating service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial heating across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial Heating Services on Long Island",
@@ -12903,7 +12903,7 @@
   },
   {
     "serviceId": "SRV-083",
-    "bannerImage": "/image-website/air-con-installation.jpg",
+    "bannerImage": "/images/services/reference-images/air-con-installation.jpg",
     "bannerImageAlt": "Commercial HVAC Maintenance service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 commercial hvac maintenance across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional Commercial HVAC Maintenance Services on Long Island",
@@ -13061,7 +13061,7 @@
   },
   {
     "serviceId": "SRV-084",
-    "bannerImage": "/247 havc/home/eecd853d-8982-4fca-bfef-5eec6f43619f.jpg",
+    "bannerImage": "/images/shared/homepage/homepage-image.jpg",
     "bannerImageAlt": "ACIQ Maintenance Plan service banner background for Long Island and NYC",
     "heroIntro": "Licensed 24/7 aciq maintenance plan across Nassau County, Suffolk County, and all 5 NYC boroughs. Upfront pricing & fast dispatch.",
     "introHeading": "Professional ACIQ Maintenance Plan Services on Long Island",
@@ -13207,7 +13207,7 @@
   },
   {
     "serviceId": "SRV-085",
-    "bannerImage": "/247 havc/heat-pump-repair/c98c57cd-add0-413a-8189-83b193f35eff.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-20.jpg",
     "bannerImageAlt": "Bosch Inverter Ducted Split Heat Pumps service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Bosch Inverter Ducted Split Heat Pumps across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Bosch Inverter Ducted Split Heat Pumps Services on Long Island",
@@ -13365,7 +13365,7 @@
   },
   {
     "serviceId": "SRV-086",
-    "bannerImage": "/247 havc/heat-pump-repair/c9c7cd93-2d59-42cc-8f0f-cbd1c1954eaa.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-3.jpg",
     "bannerImageAlt": "Fujitsu Mini-Split Error Codes service banner background for Long Island and NYC",
     "heroIntro": "Expert answers, troubleshooting tips, and professional guidance on Fujitsu Mini-Split Error Codes for homeowners and businesses in NYC, Nassau & Suffolk County.",
     "introHeading": "Fujitsu Mini-Split Error Codes: Practical Guidance for Long Island Property Owners",
@@ -13518,7 +13518,7 @@
   },
   {
     "serviceId": "SRV-087",
-    "bannerImage": "/247 havc/boiler-water-heater/278da669-a5fc-4950-8e6f-8bd0a60a9768.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-10.jpg",
     "bannerImageAlt": "Burnham Cast-Iron Boilers service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Burnham Cast-Iron Boilers across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Burnham Cast-Iron Boilers Services on Long Island",
@@ -13676,7 +13676,7 @@
   },
   {
     "serviceId": "SRV-088",
-    "bannerImage": "/247 havc/boiler-water-heater/2f303983-60b4-4a2e-ac64-4018be61207e.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-2.jpg",
     "bannerImageAlt": "Weil-McLain Gas Boilers service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Weil-McLain Gas Boilers across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Weil-McLain Gas Boilers Services on Long Island",
@@ -13834,7 +13834,7 @@
   },
   {
     "serviceId": "SRV-089",
-    "bannerImage": "/247 havc/heating-and-controls/5a5cf338-f6b9-403b-891c-c140c8118b7e.jpg",
+    "bannerImage": "/images/services/heating-controls/heating-controls-image-3.jpg",
     "bannerImageAlt": "Rheem Gas Furnaces service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Rheem Gas Furnaces across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Rheem Gas Furnaces Services on Long Island",
@@ -13992,7 +13992,7 @@
   },
   {
     "serviceId": "SRV-090",
-    "bannerImage": "/247 havc/heat-pump-repair/d0e0d940-f6e0-4383-9ba8-5416396c64bb.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image-4.jpg",
     "bannerImageAlt": "Rheem Heat Pumps service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Rheem Heat Pumps across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Rheem Heat Pumps Services on Long Island",
@@ -14150,7 +14150,7 @@
   },
   {
     "serviceId": "SRV-091",
-    "bannerImage": "/247 havc/boiler-water-heater/8483fee8-b421-4e93-8caa-1ba9a4452e42.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-3.jpg",
     "bannerImageAlt": "Rheem Water Heaters service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Rheem Water Heaters across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Rheem Water Heaters Services on Long Island",
@@ -14308,7 +14308,7 @@
   },
   {
     "serviceId": "SRV-092",
-    "bannerImage": "/247 havc/boiler-water-heater/a9fb462a-f83a-4438-ba04-66a5e476bd68.jpg",
+    "bannerImage": "/images/services/boilers-water-heaters/boilers-water-heaters-image-4.jpg",
     "bannerImageAlt": "AO Smith Water Heaters service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for AO Smith Water Heaters across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional AO Smith Water Heaters Services on Long Island",
@@ -14466,7 +14466,7 @@
   },
   {
     "serviceId": "SRV-093",
-    "bannerImage": "/images/technician-service.jpg",
+    "bannerImage": "/images/brand/team/team-image.jpg",
     "bannerImageAlt": "TOTO Toilets service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for TOTO Toilets across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional TOTO Toilets Services on Long Island",
@@ -14624,7 +14624,7 @@
   },
   {
     "serviceId": "SRV-094",
-    "bannerImage": "/images/technician-repair.jpg",
+    "bannerImage": "/images/services/heat-pump-repair/heat-pump-repair-image.jpg",
     "bannerImageAlt": "Moen Faucets service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Moen Faucets across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Moen Faucets Services on Long Island",
@@ -14782,7 +14782,7 @@
   },
   {
     "serviceId": "SRV-095",
-    "bannerImage": "/247 havc/about-team/18e27d9e-abbd-42a6-871b-8790e7f26557.jpg",
+    "bannerImage": "/images/brand/team/team-image-2.jpg",
     "bannerImageAlt": "Kohler Kitchen Faucets service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Kohler Kitchen Faucets across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Kohler Kitchen Faucets Services on Long Island",
@@ -14940,7 +14940,7 @@
   },
   {
     "serviceId": "SRV-096",
-    "bannerImage": "/247 havc/about-team/214eb770-6595-41e2-826e-ae8d53277708.jpg",
+    "bannerImage": "/images/brand/team/team-image-3.jpg",
     "bannerImageAlt": "Kohler Toilets service banner background for Long Island and NYC",
     "heroIntro": "Professional installation, repair, and maintenance services for Kohler Toilets across Nassau County, Suffolk County, and all 5 NYC boroughs.",
     "introHeading": "Professional Kohler Toilets Services on Long Island",
@@ -15098,7 +15098,7 @@
   },
   {
     "serviceId": "SRV-097",
-    "bannerImage": "/247 havc/about-team/55670794-f053-4a82-8081-ebf169b4fcb7.jpg",
+    "bannerImage": "/images/brand/team/team-image-4.jpg",
     "bannerImageAlt": "TOTO Washlet vs. Traditional Toilet service banner background for Long Island and NYC",
     "heroIntro": "Expert answers, troubleshooting tips, and professional guidance on TOTO Washlet vs. Traditional Toilet for homeowners and businesses in NYC, Nassau & Suffolk County.",
     "introHeading": "TOTO Washlet vs. Traditional Toilet: Practical Guidance for Long Island Property Owners",

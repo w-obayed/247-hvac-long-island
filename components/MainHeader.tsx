@@ -7,8 +7,8 @@ import { Phone, Clock, FileText, Wrench } from "lucide-react";
 import Image from "next/image";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/utils";
 
-const MANUFACTURER_LOGOS = [1, 2, 3, 4, 5, 6].map((n) => ({
-  src: `/247 havc/logo/logo-${n}.jpg`,
+const MANUFACTURER_LOGOS = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({
+  src: `/images/brand/manufacturer-logos/logo-${n}.${n >= 7 ? "webp" : "jpg"}`,
   alt: `HVAC manufacturer logo ${n}`,
 }));
 
@@ -32,7 +32,7 @@ export default function MainHeader({
               className="hover:opacity-95 transition-opacity"
               aria-label="247 HVAC of Long Island Home"
             >
-              <BrandLogo size="md" />
+              <BrandLogo size="md" priority />
             </Link>
 
             {/* Mobile quick call icon */}
@@ -47,9 +47,9 @@ export default function MainHeader({
             </div>
           </div>
 
-          {/* Center: Six manufacturer logos */}
+          {/* Center: Eight manufacturer logos */}
           <div
-            className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-2 sm:gap-2.5 lg:gap-3.5 xl:gap-5 w-full lg:w-auto lg:flex-1 min-w-0"
+            className="grid grid-cols-4 gap-2.5 w-fit mx-auto lg:flex lg:flex-nowrap lg:items-center lg:justify-center sm:gap-3.5 lg:gap-3.5 xl:gap-5 lg:w-auto lg:mx-0 lg:flex-1 min-w-0"
             aria-label="HVAC manufacturer brands we service"
           >
             {MANUFACTURER_LOGOS.map((logo) => (
@@ -62,7 +62,7 @@ export default function MainHeader({
                   alt={logo.alt}
                   fill
                   sizes="64px"
-                  className="object-center"
+                  className="object-contain object-center"
                 />
               </div>
             ))}

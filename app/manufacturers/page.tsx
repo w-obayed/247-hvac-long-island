@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       'Explore Bosch, Fujitsu, Daikin, Mitsubishi, Carrier, Trane, Amana, Goodman, TCL, Rheem, Navien, Weil-McLain, Williamson, and A. O. Smith services.',
     url: '/manufacturers',
-    images: [{ url: '/image-website/ac-installation.jpg', alt: `${BUSINESS_NAME} Manufacturers` }],
+    images: [{ url: '/images/services/reference-images/ac-installation.jpg', alt: `${BUSINESS_NAME} Manufacturers` }],
   },
   twitter: {
     card: 'summary_large_image',

@@ -10,28 +10,28 @@ import type {
 import type { LocationRoute, ServiceRoute } from '@/types/routing';
 
 const MANUFACTURER_HERO_OVERRIDES: Record<string, string> = {
-  bosch: '/image-website/heat-pump-installation.jpg',
-  fujitsu: '/247 havc/heat-pump-repair/76ecb7ff-c205-4870-89c2-1a635b45a88c.jpg',
-  daikin: '/image-website/ac-installation.jpg',
-  mitsubishi: '/247 havc/heat-pump-repair/0534fe6f-9e80-4a28-b54a-52e0613d1633.jpg',
-  carrier: '/image-website/air-con-installation.jpg',
-  trane: '/image-website/furnace-installation.jpg',
-  amana: '/247 havc/heating-and-controls/b6b2e363-be7c-4237-826d-42fa15ed795d.jpg',
-  goodman: '/image-website/ac-installation-bd.jpg',
-  tcl: '/247 havc/ac-installation/d15da339-7a3d-483e-97b4-ddcf34115191.jpg',
-  rheem: '/image-website/water-heater-installation.jpg',
-  navien: '/image-website/boiller-installation-repair-e1661179456943.jpg',
-  'weil-mclain': '/247 havc/boiler-water-heater/e4530e79-2715-4272-bc27-de76ee87e960.jpg',
-  williamson: '/247 havc/heating-and-controls/9c5c6fb1-1cf9-428f-b13b-40cdb76bc5fe.jpg',
-  'a-o-smith': '/247 havc/boiler-water-heater/278da669-a5fc-4950-8e6f-8bd0a60a9768.jpg',
+  bosch: '/images/services/reference-images/heat-pump-installation.jpg',
+  fujitsu: '/images/services/heat-pump-repair/heat-pump-repair-image-2.jpg',
+  daikin: '/images/services/reference-images/ac-installation.jpg',
+  mitsubishi: '/images/services/heat-pump-repair/heat-pump-repair-image-3.jpg',
+  carrier: '/images/services/reference-images/air-con-installation.jpg',
+  trane: '/images/services/reference-images/furnace-installation.jpg',
+  amana: '/images/services/heating-controls/heating-controls-image-2.jpg',
+  goodman: '/images/services/air-conditioning-installation/air-conditioning-installation-image.jpg',
+  tcl: '/images/services/air-conditioning-installation/air-conditioning-installation-image-2.jpg',
+  rheem: '/images/services/reference-images/water-heater-installation.jpg',
+  navien: '/images/services/reference-images/boiller-installation-repair-e1661179456943.jpg',
+  'weil-mclain': '/images/services/boilers-water-heaters/boilers-water-heaters-image.jpg',
+  williamson: '/images/services/heating-controls/heating-controls-image-3.jpg',
+  'a-o-smith': '/images/services/boilers-water-heaters/boilers-water-heaters-image-2.jpg',
 };
 
 const MANUFACTURER_LOGO_OVERRIDES: Record<string, string> = {
-  tcl: '/image-website/manufacturers/tcl-logo.svg',
-  navien: '/image-website/manufacturers/navien-logo.svg',
-  'weil-mclain': '/image-website/manufacturers/weil-mclain-logo.svg',
-  williamson: '/image-website/manufacturers/williamson-logo.svg',
-  'a-o-smith': '/image-website/manufacturers/a-o-smith-logo.svg',
+  tcl: '/images/brand/company-logo/tcl-logo.svg',
+  navien: '/images/brand/manufacturer-logos/navien-logo.svg',
+  'weil-mclain': '/images/brand/company-logo/weil-mclain-logo.svg',
+  williamson: '/images/brand/company-logo/williamson-logo.svg',
+  'a-o-smith': '/images/brand/company-logo/a-o-smith-logo.svg',
 };
 
 const manufacturers = (manufacturersData as ManufacturerRecord[])

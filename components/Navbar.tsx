@@ -3,9 +3,10 @@
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, Star, X } from "lucide-react";
 import { PHONE_NUMBER, PHONE_TEL } from "@/lib/utils";
 import { getNavbarPillars, getNavbarServiceAreas } from "@/lib/routing";
+import { GALLERY_NAV_ITEMS } from "@/data/gallery";
 
 interface NavbarProps {
   onSelectService?: (serviceName: string) => void;
@@ -41,6 +42,12 @@ export default function Navbar({
   const isAreasActive =
     pathname === "/service-areas" || pathname.startsWith("/service-areas/");
 
+  const isGalleryActive =
+    pathname === "/gallery" || pathname.startsWith("/gallery/");
+
+  const isRouteActive = (href: string) =>
+    pathname === href || pathname.startsWith(`${href}/`);
+
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
@@ -50,6 +57,9 @@ export default function Navbar({
   const [mobileAreaRegion, setMobileAreaRegion] = useState<string | null>(
     NAVBAR_REGIONS[0]?.regionSlug || "nassau-county",
   );
+  const [selectedMoreAction, setSelectedMoreAction] = useState<
+    "financing" | "maintenance" | null
+  >(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const navRef = useRef<HTMLDivElement>(null);
 
@@ -196,20 +206,29 @@ export default function Navbar({
                                 {subcat.title}
                               </p>
                               <div className="space-y-0.5">
-                                {subcat.items.map((item) => (
-                                  <Link
-                                    key={item.Menu_Item_ID}
-                                    href={item.Canonical_URL_Path}
-                                    onClick={() => setActiveDropdown(null)}
-                                    className={`block px-2 py-1.5 rounded-md transition-colors text-xs sm:text-sm font-medium font-heading whitespace-normal leading-snug ${
-                                      pathname === item.Canonical_URL_Path
-                                        ? "bg-slate-100 text-royal font-bold"
-                                        : "hover:bg-slate-50 hover:text-royal"
-                                    }`}
-                                  >
-                                    {item.Menu_Label}
-                                  </Link>
-                                ))}
+                                {subcat.items.map((item) => {
+                                  const isItemActive = isRouteActive(
+                                    item.Canonical_URL_Path,
+                                  );
+                                  return (
+                                    <Link
+                                      key={item.Menu_Item_ID}
+                                      href={item.Canonical_URL_Path}
+                                      onClick={() => setActiveDropdown(null)}
+                                      className={`flex items-center gap-2 px-2 py-1.5 rounded-md transition-colors text-xs sm:text-sm font-medium font-heading whitespace-normal leading-snug ${
+                                        isItemActive
+                                          ? "bg-slate-100 text-royal font-bold"
+                                          : "hover:bg-slate-50 hover:text-royal"
+                                      }`}
+                                    >
+                                      <Star
+                                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                                        aria-hidden="true"
+                                      />
+                                      <span>{item.Menu_Label}</span>
+                                    </Link>
+                                  );
+                                })}
                               </div>
                             </div>
                           ))}
@@ -342,25 +361,122 @@ export default function Navbar({
                                   </Link>
                                 </div>
                                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-1">
-                                  {grp.locations.map((loc) => (
-                                    <Link
-                                      key={loc.routeId}
-                                      href={loc.href}
-                                      onClick={() => setActiveDropdown(null)}
-                                      className={`block px-2 py-1 rounded-md transition-colors text-xs font-medium font-heading truncate ${
-                                        pathname === loc.href
-                                          ? "bg-royal text-white font-bold"
-                                          : "hover:bg-white hover:text-royal text-slate-700"
-                                      }`}
-                                      title={loc.name}
-                                    >
-                                      {loc.name}
-                                    </Link>
-                                  ))}
+                                  {grp.locations.map((loc) => {
+                                    const isLocActive = isRouteActive(loc.href);
+                                    return (
+                                      <Link
+                                        key={loc.routeId}
+                                        href={loc.href}
+                                        onClick={() => setActiveDropdown(null)}
+                                        className={`flex items-center gap-1.5 px-2 py-1 rounded-md transition-colors text-xs font-medium font-heading ${
+                                          isLocActive
+                                            ? "bg-royal text-white font-bold"
+                                            : "hover:bg-white hover:text-royal text-slate-700"
+                                        }`}
+                                        title={loc.name}
+                                      >
+                                        <Star
+                                          className="w-3 h-3 flex-shrink-0 transition-colors"
+                                          aria-hidden="true"
+                                        />
+                                        <span className="truncate">
+                                          {loc.name}
+                                        </span>
+                                      </Link>
+                                    );
+                                  })}
                                 </div>
                               </div>
                             ))}
                           </div>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })()}
+
+              {/* Project Photos (Dropdown with 7 Gallery Categories) */}
+              {(() => {
+                const isOpen = activeDropdown === "gallery";
+                return (
+                  <div
+                    className="relative group flex items-center"
+                    onMouseEnter={() => setActiveDropdown("gallery")}
+                  >
+                    <Link
+                      href="/gallery"
+                      onClick={(e) => {
+                        if (!isOpen) {
+                          e.preventDefault();
+                          toggleDropdown("gallery");
+                        } else {
+                          setActiveDropdown(null);
+                        }
+                      }}
+                      className={`px-2 2xl:px-3 py-2 rounded-md flex items-center gap-1.5 hover:text-electric transition-colors relative whitespace-nowrap ${
+                        isGalleryActive
+                          ? "text-white font-bold"
+                          : isOpen
+                            ? "text-electric"
+                            : "text-slate-100"
+                      }`}
+                      aria-expanded={isOpen}
+                    >
+                      <span>Project Photos</span>
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 text-white transition-transform duration-200 ${
+                          isOpen ? "rotate-180 text-electric" : ""
+                        }`}
+                      />
+                      {isGalleryActive && (
+                        <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
+                      )}
+                    </Link>
+
+                    {isOpen && (
+                      <div
+                        onMouseLeave={() => setActiveDropdown(null)}
+                        className="absolute right-0 top-full mt-1 w-64 bg-white rounded-xl shadow-2xl border border-slate-100 py-2 text-slate-800 z-50 animate-fadeIn"
+                      >
+                        <div className="px-4 py-2 border-b border-slate-100 bg-slate-50/70 flex items-center justify-between">
+                          <p className="text-xs font-bold uppercase tracking-wider text-royal font-heading">
+                            Project Photos
+                          </p>
+                          <Link
+                            href="/gallery"
+                            onClick={() => setActiveDropdown(null)}
+                            className={`text-[11px] font-bold font-heading hover:underline ${
+                              pathname === "/gallery"
+                                ? "text-electric underline"
+                                : "text-royal"
+                            }`}
+                          >
+                            View All &raquo;
+                          </Link>
+                        </div>
+                        <div className="py-1">
+                          {GALLERY_NAV_ITEMS.map((item) => {
+                            const isItemActive = isRouteActive(item.href);
+                            return (
+                              <Link
+                                key={item.href}
+                                href={item.href}
+                                onClick={() => setActiveDropdown(null)}
+                                className={`flex items-center gap-2 px-4 py-2 text-sm font-medium transition-colors font-heading ${
+                                  isItemActive
+                                    ? "bg-slate-100 text-royal font-bold"
+                                    : "hover:bg-slate-50 hover:text-royal text-slate-700"
+                                }`}
+                              >
+                                <Star
+                                  className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                                  aria-hidden="true"
+                                />
+                                <span>{item.label}</span>
+                              </Link>
+                            );
+                          })}
                         </div>
                       </div>
                     )}
@@ -397,43 +513,96 @@ export default function Navbar({
                   >
                     <Link
                       href="/24-7-emergency-hvac-services"
-                      onClick={() => setActiveDropdown(null)}
-                      className="block px-4 py-2.5 hover:bg-slate-50 text-sm font-bold text-brightRed transition-colors font-heading"
+                      onClick={() => {
+                        setSelectedMoreAction(null);
+                        setActiveDropdown(null);
+                      }}
+                      className={`flex items-center gap-2 px-4 py-2.5 text-sm font-bold transition-colors font-heading ${
+                        isRouteActive("/24-7-emergency-hvac-services")
+                          ? "bg-slate-100 text-royal"
+                          : "hover:bg-slate-50 text-brightRed hover:text-royal"
+                      }`}
                     >
-                      24/7 Emergency HVAC Services
+                      <Star
+                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                        aria-hidden="true"
+                      />
+                      <span>24/7 Emergency HVAC Services</span>
                     </Link>
                     <Link
                       href="/air-duct-and-ventilation-cleaning-service"
-                      onClick={() => setActiveDropdown(null)}
-                      className="block px-4 py-2 hover:bg-slate-50 hover:text-royal text-sm font-medium text-slate-700 font-heading"
+                      onClick={() => {
+                        setSelectedMoreAction(null);
+                        setActiveDropdown(null);
+                      }}
+                      className={`flex items-center gap-2 px-4 py-2 text-sm font-medium transition-colors font-heading ${
+                        isRouteActive(
+                          "/air-duct-and-ventilation-cleaning-service",
+                        )
+                          ? "bg-slate-100 text-royal font-bold"
+                          : "hover:bg-slate-50 hover:text-royal text-slate-700"
+                      }`}
                     >
-                      Air Duct & Ventilation Cleaning
+                      <Star
+                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                        aria-hidden="true"
+                      />
+                      <span>Air Duct & Ventilation Cleaning</span>
                     </Link>
                     <Link
                       href="/chimney-sweep"
-                      onClick={() => setActiveDropdown(null)}
-                      className="block px-4 py-2 hover:bg-slate-50 hover:text-royal text-sm font-medium text-slate-700 font-heading"
+                      onClick={() => {
+                        setSelectedMoreAction(null);
+                        setActiveDropdown(null);
+                      }}
+                      className={`flex items-center gap-2 px-4 py-2 text-sm font-medium transition-colors font-heading ${
+                        isRouteActive("/chimney-sweep")
+                          ? "bg-slate-100 text-royal font-bold"
+                          : "hover:bg-slate-50 hover:text-royal text-slate-700"
+                      }`}
                     >
-                      Chimney Sweep
+                      <Star
+                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                        aria-hidden="true"
+                      />
+                      <span>Chimney Sweep</span>
                     </Link>
                     <div className="my-1 border-t border-slate-100" />
                     <button
                       onClick={() => {
+                        setSelectedMoreAction("financing");
                         onOpenFinancing?.();
                         setActiveDropdown(null);
                       }}
-                      className="w-full text-left block px-4 py-2 hover:bg-slate-50 hover:text-royal text-sm font-medium text-slate-700 font-heading"
+                      className={`w-full text-left flex items-center gap-2 px-4 py-2 text-sm font-medium transition-colors font-heading ${
+                        selectedMoreAction === "financing"
+                          ? "bg-slate-100 text-royal font-bold"
+                          : "hover:bg-slate-50 hover:text-royal text-slate-700"
+                      }`}
                     >
-                      Financing Options
+                      <Star
+                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                        aria-hidden="true"
+                      />
+                      <span>Financing Options</span>
                     </button>
                     <button
                       onClick={() => {
+                        setSelectedMoreAction("maintenance");
                         onOpenMaintenance?.();
                         setActiveDropdown(null);
                       }}
-                      className="w-full text-left block px-4 py-2 hover:bg-slate-50 hover:text-royal text-sm font-medium text-slate-700 font-heading"
+                      className={`w-full text-left flex items-center gap-2 px-4 py-2 text-sm font-medium transition-colors font-heading ${
+                        selectedMoreAction === "maintenance"
+                          ? "bg-slate-100 text-royal font-bold"
+                          : "hover:bg-slate-50 hover:text-royal text-slate-700"
+                      }`}
                     >
-                      Service Agreements
+                      <Star
+                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                        aria-hidden="true"
+                      />
+                      <span>Service Agreements</span>
                     </button>
                   </div>
                 )}
@@ -577,20 +746,29 @@ export default function Navbar({
                           {subcat.title}
                         </p>
                         <div className="space-y-0.5">
-                          {subcat.items.map((item) => (
-                            <Link
-                              key={item.Menu_Item_ID}
-                              href={item.Canonical_URL_Path}
-                              onClick={() => setMobileMenuOpen(false)}
-                              className={`block px-3 py-1.5 text-sm rounded ${
-                                pathname === item.Canonical_URL_Path
-                                  ? "text-white font-bold bg-navy-light/40"
-                                  : "text-slate-300 hover:text-white"
-                              }`}
-                            >
-                              {item.Menu_Label}
-                            </Link>
-                          ))}
+                          {subcat.items.map((item) => {
+                            const isItemActive = isRouteActive(
+                              item.Canonical_URL_Path,
+                            );
+                            return (
+                              <Link
+                                key={item.Menu_Item_ID}
+                                href={item.Canonical_URL_Path}
+                                onClick={() => setMobileMenuOpen(false)}
+                                className={`flex items-center gap-2 px-3 py-1.5 text-sm rounded transition-colors ${
+                                  isItemActive
+                                    ? "text-white font-bold bg-navy-light/40"
+                                    : "text-slate-300 hover:text-white"
+                                }`}
+                              >
+                                <Star
+                                  className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                                  aria-hidden="true"
+                                />
+                                <span>{item.Menu_Label}</span>
+                              </Link>
+                            );
+                          })}
                         </div>
                       </div>
                     ))}
@@ -702,26 +880,104 @@ export default function Navbar({
                                 </Link>
                               </div>
                               <div className="grid grid-cols-1 sm:grid-cols-2 gap-0.5 pl-1">
-                                {grp.locations.map((loc) => (
-                                  <Link
-                                    key={loc.routeId}
-                                    href={loc.href}
-                                    onClick={() => setMobileMenuOpen(false)}
-                                    className={`block px-2 py-1 text-xs rounded truncate ${
-                                      pathname === loc.href
-                                        ? "text-white font-bold bg-navy-light/40"
-                                        : "text-slate-300 hover:text-white"
-                                    }`}
-                                  >
-                                    {loc.name}
-                                  </Link>
-                                ))}
+                                {grp.locations.map((loc) => {
+                                  const isLocActive = isRouteActive(loc.href);
+                                  return (
+                                    <Link
+                                      key={loc.routeId}
+                                      href={loc.href}
+                                      onClick={() => setMobileMenuOpen(false)}
+                                      className={`flex items-center gap-1.5 px-2 py-1 text-xs rounded transition-colors ${
+                                        isLocActive
+                                          ? "text-white font-bold bg-navy-light/40"
+                                          : "text-slate-300 hover:text-white"
+                                      }`}
+                                    >
+                                      <Star
+                                        className="w-3 h-3 flex-shrink-0 transition-colors"
+                                        aria-hidden="true"
+                                      />
+                                      <span className="truncate">
+                                        {loc.name}
+                                      </span>
+                                    </Link>
+                                  );
+                                })}
                               </div>
                             </div>
                           ))}
                         </div>
                       )}
                     </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+
+          {/* Project Photos Submenu (Mobile & Tablet) */}
+          <div>
+            <div
+              className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
+                isGalleryActive
+                  ? "text-electric bg-navy-light/60 font-black"
+                  : "text-slate-200 hover:text-electric hover:bg-navy-light"
+              }`}
+            >
+              <button
+                type="button"
+                onClick={() => toggleMobileSubmenu("gallery")}
+                className="flex-1 text-left"
+              >
+                Project Photos
+              </button>
+              <button
+                type="button"
+                onClick={() => toggleMobileSubmenu("gallery")}
+                className="p-1.5 focus:outline-hidden"
+                aria-label="Toggle Project Photos Submenu"
+                aria-expanded={mobileSubmenu === "gallery"}
+              >
+                <ChevronDown
+                  className={`w-5 h-5 text-white transition-transform ${
+                    mobileSubmenu === "gallery" ? "rotate-180 text-electric" : ""
+                  }`}
+                />
+              </button>
+            </div>
+
+            {mobileSubmenu === "gallery" && (
+              <div className="pl-4 pr-2 py-2 space-y-1 bg-navy-dark/60 rounded-lg my-1">
+                <Link
+                  href="/gallery"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`block px-3 py-2 text-sm sm:text-base font-bold ${
+                    pathname === "/gallery"
+                      ? "text-electric font-black"
+                      : "text-electric hover:text-white"
+                  }`}
+                >
+                  All Project Photos &raquo;
+                </Link>
+                {GALLERY_NAV_ITEMS.map((item) => {
+                  const isItemActive = isRouteActive(item.href);
+                  return (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={`flex items-center gap-2 px-3 py-1.5 text-sm rounded transition-colors ${
+                        isItemActive
+                          ? "text-white font-bold bg-navy-light/40"
+                          : "text-slate-300 hover:text-white"
+                      }`}
+                    >
+                      <Star
+                        className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                        aria-hidden="true"
+                      />
+                      <span>{item.label}</span>
+                    </Link>
                   );
                 })}
               </div>
@@ -745,42 +1001,93 @@ export default function Navbar({
               <div className="pl-6 pr-2 py-1 space-y-1 bg-navy-dark/60 rounded-lg my-1">
                 <Link
                   href="/24-7-emergency-hvac-services"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3 py-2 text-sm sm:text-base text-brightRed font-bold hover:text-white"
+                  onClick={() => {
+                    setSelectedMoreAction(null);
+                    setMobileMenuOpen(false);
+                  }}
+                  className={`flex items-center gap-2 px-3 py-2 text-sm sm:text-base font-bold rounded transition-colors ${
+                    isRouteActive("/24-7-emergency-hvac-services")
+                      ? "text-white bg-navy-light/40"
+                      : "text-brightRed hover:text-white"
+                  }`}
                 >
-                  24/7 Emergency HVAC Services
+                  <Star
+                    className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                    aria-hidden="true"
+                  />
+                  <span>24/7 Emergency HVAC Services</span>
                 </Link>
                 <Link
                   href="/air-duct-and-ventilation-cleaning-service"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3 py-2 text-sm sm:text-base text-slate-300 hover:text-white"
+                  onClick={() => {
+                    setSelectedMoreAction(null);
+                    setMobileMenuOpen(false);
+                  }}
+                  className={`flex items-center gap-2 px-3 py-2 text-sm sm:text-base rounded transition-colors ${
+                    isRouteActive("/air-duct-and-ventilation-cleaning-service")
+                      ? "text-white font-bold bg-navy-light/40"
+                      : "text-slate-300 hover:text-white"
+                  }`}
                 >
-                  Air Duct & Ventilation Cleaning
+                  <Star
+                    className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                    aria-hidden="true"
+                  />
+                  <span>Air Duct & Ventilation Cleaning</span>
                 </Link>
                 <Link
                   href="/chimney-sweep"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3 py-2 text-sm sm:text-base text-slate-300 hover:text-white"
+                  onClick={() => {
+                    setSelectedMoreAction(null);
+                    setMobileMenuOpen(false);
+                  }}
+                  className={`flex items-center gap-2 px-3 py-2 text-sm sm:text-base rounded transition-colors ${
+                    isRouteActive("/chimney-sweep")
+                      ? "text-white font-bold bg-navy-light/40"
+                      : "text-slate-300 hover:text-white"
+                  }`}
                 >
-                  Chimney Sweep
+                  <Star
+                    className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                    aria-hidden="true"
+                  />
+                  <span>Chimney Sweep</span>
                 </Link>
                 <button
                   onClick={() => {
+                    setSelectedMoreAction("financing");
                     onOpenFinancing?.();
                     setMobileMenuOpen(false);
                   }}
-                  className="w-full text-left block px-3 py-2 text-sm text-slate-300 hover:text-white"
+                  className={`w-full text-left flex items-center gap-2 px-3 py-2 text-sm rounded transition-colors ${
+                    selectedMoreAction === "financing"
+                      ? "text-white font-bold bg-navy-light/40"
+                      : "text-slate-300 hover:text-white"
+                  }`}
                 >
-                  Financing Options
+                  <Star
+                    className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                    aria-hidden="true"
+                  />
+                  <span>Financing Options</span>
                 </button>
                 <button
                   onClick={() => {
+                    setSelectedMoreAction("maintenance");
                     onOpenMaintenance?.();
                     setMobileMenuOpen(false);
                   }}
-                  className="w-full text-left block px-3 py-2 text-sm text-slate-300 hover:text-white"
+                  className={`w-full text-left flex items-center gap-2 px-3 py-2 text-sm rounded transition-colors ${
+                    selectedMoreAction === "maintenance"
+                      ? "text-white font-bold bg-navy-light/40"
+                      : "text-slate-300 hover:text-white"
+                  }`}
                 >
-                  Service Agreements
+                  <Star
+                    className="w-3.5 h-3.5 flex-shrink-0 transition-colors"
+                    aria-hidden="true"
+                  />
+                  <span>Service Agreements</span>
                 </button>
               </div>
             )}

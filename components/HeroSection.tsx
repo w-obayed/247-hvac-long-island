@@ -36,12 +36,13 @@ export default function HeroSection({
       {/* Background Hero Image - Increased visibility and reduced overlay darkness */}
       <div className="absolute right-0 top-0 bottom-0 w-full lg:w-2/3 h-full z-0 opacity-60 sm:opacity-75 lg:opacity-85 overflow-hidden pointer-events-none">
         <Image
-          src="/247 havc/heat-pump-repair/23788f14-5d4f-4c4f-852b-2023d1705c81.jpg"
+          src="/images/services/heat-pump-repair/heat-pump-repair-image-11.jpg"
           alt=""
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center lg:object-right"
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw"
+          sizes="100vw"
         />
         {/* Soft edge blend for smooth transition into brand navy background */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#0055E7] via-[#0055E7]/60 sm:via-[#0055E7]/40 to-transparent" />

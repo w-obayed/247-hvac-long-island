@@ -146,12 +146,13 @@ export default function ChimneySweepPage() {
       >
         <div className="absolute right-0 top-0 bottom-0 w-full lg:w-2/3 h-full z-0 opacity-60 sm:opacity-75 lg:opacity-85 overflow-hidden pointer-events-none">
           <Image
-            src="/247 havc/heating-and-controls/d1b426fa-9ec5-45af-9feb-ba543d98c780.jpg"
+            src="/images/services/heating-controls/heating-controls-image-9.jpg"
             alt=""
             fill
             priority
+            fetchPriority="high"
             className="object-cover object-center lg:object-right"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw"
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0055E7] via-[#0055E7]/60 sm:via-[#0055E7]/40 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0055E7] sm:from-[#0055E7]/80 via-transparent to-transparent" />
@@ -325,7 +326,7 @@ export default function ChimneySweepPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-lg border border-slate-200 bg-white">
                 <div className="relative h-64 sm:h-80 w-full">
                   <Image
-                    src="/247 havc/heating-and-controls/9c5c6fb1-1cf9-428f-b13b-40cdb76bc5fe.jpg"
+                    src="/images/services/heating-controls/heating-controls-image-7.jpg"
                     alt="Heating system flue and chimney sweep inspection on Long Island"
                     fill
                     className="object-cover"

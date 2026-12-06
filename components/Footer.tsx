@@ -1,9 +1,9 @@
-'use client';
+"use client";
 
-import React, { useState } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
-import BrandLogo from './BrandLogo';
+import React, { useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import BrandLogo from "./BrandLogo";
 import {
   Phone,
   Mail,
@@ -14,46 +14,69 @@ import {
   ChevronRight,
   ExternalLink,
   ArrowRight,
-} from 'lucide-react';
-import { PHONE_NUMBER, PHONE_TEL, BUSINESS_EMAIL, BUSINESS_NAME } from '@/lib/utils';
-import { CURATED_FOOTER_DIRECTORY_LISTINGS } from '@/data/business-listings';
+} from "lucide-react";
+import {
+  PHONE_NUMBER,
+  PHONE_TEL,
+  BUSINESS_EMAIL,
+  BUSINESS_NAME,
+} from "@/lib/utils";
+import { CURATED_FOOTER_DIRECTORY_LISTINGS } from "@/data/business-listings";
+import { GALLERY_PAGES } from "@/data/gallery";
+
+const FOOTER_GALLERY_THUMBS = GALLERY_PAGES.index.photos.slice(0, 6);
+
+const FOOTER_SERVICE_CATEGORIES = [
+  { title: "Heating", href: "/heating-service" },
+  { title: "Plumbing", href: "/plumbing-service" },
+  { title: "Cooling", href: "/cooling-service" },
+  { title: "Maintenance", href: "/maintenance-service" },
+  { title: "Residential", href: "/residential-service" },
+  { title: "Commercial", href: "/commercial-service" },
+];
+
+const FOOTER_SERVICE_AREAS = [
+  { title: "Nassau County", href: "/service-areas/nassau-county" },
+  { title: "Suffolk County", href: "/service-areas/suffolk-county" },
+  { title: "New York City", href: "/service-areas/new-york-city" },
+];
 
 const TRUSTED_VERIFIED_COMPANIES = [
   {
-    name: 'Birdeye',
-    logo: '/image-website/birdeye-logo-white.png',
-    url: 'https://reviews.birdeye.com/24-7-hvac-local-of-long-island-166791886507722',
-    alt: 'Birdeye - 247 HVAC of Long Island Verified Customer Reviews',
+    name: "Birdeye",
+    logo: "/images/brand/company-logo/birdeye-logo-white.png",
+    url: "https://reviews.birdeye.com/24-7-hvac-local-of-long-island-166791886507722",
+    alt: "Birdeye - 247 HVAC of Long Island Verified Customer Reviews",
   },
   {
-    name: 'Manta',
-    logo: '/image-website/manta-logo.png',
-    url: 'https://www.manta.com/c/m1r0hpq/247-hvac-of-long-island#reviews',
-    alt: 'Manta - 247 HVAC of Long Island Verified Business Profile',
+    name: "Manta",
+    logo: "/images/brand/company-logo/manta-logo.png",
+    url: "https://www.manta.com/c/m1r0hpq/247-hvac-of-long-island#reviews",
+    alt: "Manta - 247 HVAC of Long Island Verified Business Profile",
   },
   {
-    name: 'Chamber of Commerce',
-    logo: '/image-website/chamber-of-commerce-logo.svg',
-    url: 'https://www.bestprosintown.com/ny/lawrence/24-7-hvac-local-of-long-island-/',
-    alt: 'Chamber of Commerce - Verified Business Directory',
+    name: "Chamber of Commerce",
+    logo: "/images/brand/company-logo/chamber-of-commerce-logo.svg",
+    url: "https://www.uschamber.com/",
+    alt: "Chamber of Commerce - Verified Business Directory",
   },
   {
-    name: 'BestProsInTown',
-    logo: '/image-website/bestprosintown-logo.png',
-    url: 'https://www.bestprosintown.com/ny/lawrence/24-7-hvac-local-of-long-island-/',
-    alt: 'BestProsInTown - Verified Local HVAC Contractor Rating',
+    name: "BestProsInTown",
+    logo: "/images/brand/company-logo/bestprosintown-logo.png",
+    url: "https://www.bestprosintown.com/ny/lawrence/24-7-hvac-local-of-long-island-/",
+    alt: "BestProsInTown - Verified Local HVAC Contractor Rating",
   },
   {
-    name: 'Cylex',
-    logo: '/image-website/cylex-logo.webp',
-    url: 'https://www.cylex.us.com/company/24-7-hvac-37229291.html',
-    alt: 'Cylex - Verified Business Directory Profile',
+    name: "Cylex",
+    logo: "/images/brand/company-logo/cylex-logo.webp",
+    url: "https://www.cylex.us.com/company/24-7-hvac-37229291.html",
+    alt: "Cylex - Verified Business Directory Profile",
   },
   {
-    name: 'ProvenExpert',
-    logo: '/image-website/provenexpert-logo.png',
-    url: 'https://www.provenexpert.com/en-us/247-hvac-local-of-long-island/',
-    alt: 'ProvenExpert - Independent Customer Satisfaction Ratings',
+    name: "ProvenExpert",
+    logo: "/images/brand/company-logo/provenexpert-logo.png",
+    url: "https://www.provenexpert.com/en-us/247-hvac-local-of-long-island/",
+    alt: "ProvenExpert - Independent Customer Satisfaction Ratings",
   },
 ];
 
@@ -84,7 +107,9 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
   const activeItems = carouselSlides[carouselSlide] || carouselSlides[0];
 
   const handlePrevSlide = () => {
-    setCarouselSlide((prev) => (prev - 1 + carouselSlides.length) % carouselSlides.length);
+    setCarouselSlide(
+      (prev) => (prev - 1 + carouselSlides.length) % carouselSlides.length,
+    );
   };
 
   const handleNextSlide = () => {
@@ -92,17 +117,27 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
   };
 
   return (
-    <footer id="contact" className="bg-[#003399] text-slate-300 pt-16 pb-28 md:pb-12 border-t border-navy-light select-none">
+    <footer
+      id="contact"
+      className="bg-[#003399] text-slate-300 pt-16 pb-28 md:pb-12 border-t border-navy-light select-none"
+    >
       <div className="mx-auto w-full max-w-screen-2xl px-4 sm:px-6 lg:px-8">
         {/* 5-Column Desktop Layout */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-14">
-          {/* Column 1 — Company Information */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-14">
+          {/* Column 1 — Brand, Description & Social Icons */}
           <div className="lg:col-span-1 flex flex-col items-start">
-            <Link href="/" className="mb-4 inline-block hover:opacity-95 transition-opacity" aria-label="247 HVAC of Long Island Home">
+            <Link
+              href="/"
+              className="mb-4 inline-block hover:opacity-95 transition-opacity"
+              aria-label="247 HVAC of Long Island Home"
+            >
               <BrandLogo variant="dark" size="md" />
             </Link>
-            <p className="text-base text-slate-300 leading-relaxed mb-6 font-body">
-              Your trusted HVAC experts in Long Island, NY. Providing reliable heating, cooling, and air conditioning services for homes and businesses with upfront pricing and 24/7 emergency dispatch.
+            <p className="text-sm sm:text-base text-slate-300 leading-relaxed mb-6 font-body">
+              Your trusted HVAC &amp; plumbing experts in Long Island &amp; NYC.
+              Providing reliable heating, cooling, and plumbing services for
+              homes and businesses with upfront pricing and 24/7 emergency
+              dispatch.
             </p>
             {/* Social Media Icons */}
             <div className="flex items-center gap-2.5">
@@ -135,7 +170,7 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full bg-navy-light flex items-center justify-center text-slate-300 hover:text-white hover:bg-royal transition-colors"
-                aria-label="Twitter"
+                aria-label="X (Twitter)"
               >
                 <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                   <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -156,23 +191,14 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
             </div>
           </div>
 
-          {/* Column 2 — Heating Services */}
+          {/* Column 2 — Services (All 6 Core Categories) */}
           <div>
-            <Link
-              href="/heating-service"
-              className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading block hover:text-electric transition-colors"
-            >
-              Heating Services »
-            </Link>
-            <ul className="space-y-2 text-sm sm:text-xs font-body">
-              {[
-                { title: 'All Heating Services', href: '/heating-service' },
-                { title: 'Furnace Services', href: '/heating-service/furnaces' },
-                { title: 'Boiler Services', href: '/heating-service/boiler-services' },
-                { title: 'Water Heater Services', href: '/plumbing-service/water-heater-installation-and-replacement' },
-                { title: 'Heating Repairs', href: '/heating-service/furnaces' },
-              ].map((item) => (
-                <li key={item.title}>
+            <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading">
+              Services &raquo;
+            </h4>
+            <ul className="space-y-2.5 text-sm font-body">
+              {FOOTER_SERVICE_CATEGORIES.map((item) => (
+                <li key={item.href}>
                   <Link
                     href={item.href}
                     className="hover:text-electric transition-colors"
@@ -184,68 +210,63 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
             </ul>
           </div>
 
-          {/* Column 3 — Cooling Services */}
-          <div>
-            <Link
-              href="/cooling-service"
-              className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading block hover:text-electric transition-colors"
-            >
-              Cooling Services »
-            </Link>
-            <ul className="space-y-2 text-sm sm:text-xs font-body">
-              {[
-                { title: 'All Cooling Services', href: '/cooling-service' },
-                { title: 'AC Installation', href: '/cooling-service/air-conditioning-installation-and-replacements' },
-                { title: 'AC Repair', href: '/cooling-service/ac-repair' },
-                { title: 'Mini-Split Systems', href: '/heating-service/ductless-mini-split-ac-systems' },
-                { title: 'AC Maintenance', href: '/cooling-service/ac-repair' },
-                { title: 'Commercial Cooling', href: '/commercial-service' },
-              ].map((item) => (
-                <li key={item.title}>
-                  <Link
-                    href={item.href}
-                    className="hover:text-electric transition-colors"
-                  >
-                    {item.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Column 4 — Service Areas */}
+          {/* Column 3 — Service Areas (3 Counties / Regions) */}
           <div>
             <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading">
               Service Areas
             </h4>
-            <ul className="space-y-2 text-sm sm:text-xs font-body">
-              <li>
-                <Link href="/service-areas/baldwin" className="hover:text-electric transition-colors text-brightYellow font-bold flex items-center gap-1">
-                  <span>★ Baldwin, NY</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/service-areas/nassau-county" className="hover:text-electric transition-colors">
-                  Nassau County (27 Towns)
-                </Link>
-              </li>
-              <li>
-                <Link href="/service-areas/new-york-city/queens" className="hover:text-electric transition-colors">
-                  Queens (8 Towns)
-                </Link>
-              </li>
-              <li>
-                <Link href="/service-areas/suffolk-county" className="hover:text-electric transition-colors">
-                  Suffolk County, NY
-                </Link>
-              </li>
+            <ul className="space-y-2.5 text-sm font-body">
+              {FOOTER_SERVICE_AREAS.map((area) => (
+                <li key={area.href}>
+                  <Link
+                    href={area.href}
+                    className="hover:text-electric transition-colors"
+                  >
+                    {area.title}
+                  </Link>
+                </li>
+              ))}
             </ul>
             <div className="mt-4 pt-3 border-t border-navy-light/60 font-heading">
               <Link
                 href="/service-areas"
-                className="text-xs sm:text-xs font-bold text-electric hover:underline block uppercase tracking-wider"
+                className="text-xs font-bold text-electric hover:text-brightYellow hover:underline block uppercase tracking-wider transition-colors"
               >
                 View All Service Areas &rarr;
+              </Link>
+            </div>
+          </div>
+
+          {/* Column 4 — Project Photos (3x2 Thumbnail Grid) */}
+          <div>
+            <h4 className="text-white font-bold text-sm uppercase tracking-wider mb-4 border-b border-navy-light pb-2 font-heading">
+              Project Photos
+            </h4>
+            <div className="grid grid-cols-3 gap-2">
+              {FOOTER_GALLERY_THUMBS.map((photo) => (
+                <Link
+                  key={photo.id}
+                  href="/gallery"
+                  className="group relative aspect-[4/3] w-full overflow-hidden rounded border border-white/15 bg-navy-light/40 hover:border-electric transition-colors"
+                  aria-label={`View ${photo.caption} in Project Photos Gallery`}
+                >
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    sizes="96px"
+                    loading="lazy"
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-300"
+                  />
+                </Link>
+              ))}
+            </div>
+            <div className="mt-4 pt-3 border-t border-navy-light/60 font-heading">
+              <Link
+                href="/gallery"
+                className="text-xs font-bold text-electric hover:text-brightYellow hover:underline block uppercase tracking-wider transition-colors"
+              >
+                View Full Gallery &rarr;
               </Link>
             </div>
           </div>
@@ -257,29 +278,43 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
             </h4>
             <div className="space-y-3 text-sm sm:text-xs">
               <div>
-                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">Direct Phone</span>
-                <a href={PHONE_TEL} className="text-base font-black text-brightYellow hover:underline font-heading">
+                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">
+                  Direct Phone
+                </span>
+                <a
+                  href={PHONE_TEL}
+                  className="text-base font-black text-[#FACC15] hover:underline font-heading"
+                >
                   {PHONE_NUMBER}
                 </a>
               </div>
 
               <div>
-                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">Availability</span>
+                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">
+                  Availability
+                </span>
                 <span className="font-semibold text-white flex items-center gap-1.5 mt-0.5 font-body">
-                  <Clock className="w-3.5 h-3.5 text-brightRed" />
+                  <Clock className="w-3.5 h-3.5 text-brightRed flex-shrink-0" />
                   24 Hours — 7 Days
                 </span>
               </div>
 
               <div>
-                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">Email Inquiries</span>
-                <a href={`mailto:${BUSINESS_EMAIL}`} className="hover:text-electric transition-colors break-all font-body">
+                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">
+                  Email Inquiries
+                </span>
+                <a
+                  href={`mailto:${BUSINESS_EMAIL}`}
+                  className="hover:text-electric transition-colors break-all font-body"
+                >
                   {BUSINESS_EMAIL}
                 </a>
               </div>
 
               <div>
-                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">Headquarters</span>
+                <span className="text-slate-400 block text-[11px] sm:text-[10px] uppercase font-bold font-heading">
+                  Headquarters
+                </span>
                 <span className="flex items-center gap-1.5 text-slate-300 font-body">
                   <MapPin className="w-3.5 h-3.5 text-royal flex-shrink-0" />
                   Long Island, New York
@@ -338,22 +373,26 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group relative flex items-center justify-center h-16 sm:h-18 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/25 active:scale-98 transition-all duration-200 focus:outline-hidden focus:ring-2 focus:ring-electric focus:ring-offset-2 focus:ring-offset-[#003399]"
-                style={{ position: 'relative', overflow: 'hidden' }}
+                style={{ position: "relative", overflow: "hidden" }}
                 aria-label={`View 247 HVAC of Long Island profile on ${company.name} (opens in a new tab)`}
                 title={`View profile on ${company.name}`}
               >
                 {company.logo ? (
                   <div
                     className="relative w-full h-full flex items-center justify-center p-1"
-                    style={{ position: 'relative', width: '100%', height: '100%' }}
+                    style={{
+                      position: "relative",
+                      width: "100%",
+                      height: "100%",
+                    }}
                   >
                     <Image
                       src={company.logo}
                       alt={company.alt}
                       fill
                       className="object-contain transition-transform duration-200 group-hover:scale-105"
-                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
-                      unoptimized={company.logo.endsWith('.svg')}
+                      sizes="(max-width: 768px) 120px, 160px"
+                      unoptimized={company.logo.endsWith(".svg")}
                     />
                   </div>
                 ) : (
@@ -361,7 +400,10 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
                     <span className="text-xs sm:text-sm font-bold text-white truncate font-heading">
                       {company.name}
                     </span>
-                    <ExternalLink className="w-3.5 h-3.5 text-electric flex-shrink-0" aria-hidden="true" />
+                    <ExternalLink
+                      className="w-3.5 h-3.5 text-electric flex-shrink-0"
+                      aria-hidden="true"
+                    />
                   </div>
                 )}
               </a>

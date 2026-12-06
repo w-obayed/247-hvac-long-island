@@ -125,7 +125,6 @@ export default function CouponModal({
             alt="247 HVAC of Long Island"
             width={180}
             height={60}
-            priority
             className="h-12 sm:h-14 w-auto object-contain"
           />
         </div>

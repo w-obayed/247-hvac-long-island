@@ -173,10 +173,11 @@ export default function AboutUsPage() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100">
                 <div className="relative h-80 sm:h-96 md:h-[460px] lg:h-[540px] w-full">
                   <Image
-                    src="/247 havc/about-team/18e27d9e-abbd-42a6-871b-8790e7f26557.jpg"
+                    src="/images/brand/team/team-image-2.jpg"
                     alt="Two-person 247 HVAC of Long Island technician team portrait ready for residential and commercial HVAC service"
                     fill
                     priority
+                    fetchPriority="high"
                     className="object-cover object-center"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 42vw"
                   />

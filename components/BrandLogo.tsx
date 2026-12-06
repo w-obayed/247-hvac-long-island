@@ -5,11 +5,13 @@ interface BrandLogoProps {
   variant?: 'light' | 'dark';
   size?: 'sm' | 'md' | 'lg';
   showTagline?: boolean;
+  priority?: boolean;
   className?: string;
 }
 
 export default function BrandLogo({
   size = 'md',
+  priority = false,
   className = '',
 }: BrandLogoProps) {
   // Proportional responsive sizing matching the exact 1024x682 aspect ratio (1.5:1)
@@ -26,7 +28,8 @@ export default function BrandLogo({
         alt="247 HVAC of Long Island"
         width={1024}
         height={682}
-        priority
+        priority={priority}
+        fetchPriority={priority ? 'high' : undefined}
         className={`${sizeClasses[size]} w-auto max-w-full object-contain`}
       />
     </div>

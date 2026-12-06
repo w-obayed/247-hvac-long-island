@@ -72,7 +72,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'HVACBusiness',
     name: '247 HVAC of Long Island',
-    image: 'https://www.247hvaclongisland.com/image-website/ac-installation.jpg',
+    image: 'https://www.247hvaclongisland.com/images/services/reference-images/ac-installation.jpg',
     logo: 'https://www.247hvaclongisland.com/logo.png',
     telephone: '+1-516-717-7515',
     email: 'info@247hvaclongisland.com',

@@ -85,56 +85,56 @@ export default function ServiceAreasPage() {
   // Curated work gallery
   const GALLERY_IMAGES = [
     {
-      src: '/247 havc/heat-pump-repair/23788f14-5d4f-4c4f-852b-2023d1705c81.jpg',
+      src: '/images/services/heat-pump-repair/heat-pump-repair-image-11.jpg',
       alt: 'Outdoor HVAC Condenser and Heat Pump System in Long Island',
       title: 'High-Efficiency Dual AC & Heat Pump',
       category: 'Cooling Installation',
       location: 'Nassau County, NY',
     },
     {
-      src: '/247 havc/heat-pump-repair/55f4dfda-dd29-4407-828c-4b37c1f22c20.jpg',
+      src: '/images/services/heat-pump-repair/heat-pump-repair-image-13.jpg',
       alt: 'Licensed HVAC technician inspecting electrical and control circuits',
       title: 'Precision Diagnostics & Electrical Testing',
       category: 'Diagnostic Service',
       location: 'Queens, NY',
     },
     {
-      src: '/247 havc/boiler-water-heater/ec2663e6-2ab5-443f-a29e-ccf132cad99c.jpg',
+      src: '/images/services/boilers-water-heaters/boilers-water-heaters-image-8.jpg',
       alt: 'Boiler and mechanical piping installation in a Suffolk County mechanical room',
       title: 'High-Efficiency Hydronic Boiler System',
       category: 'Heating Installation',
       location: 'Suffolk County, NY',
     },
     {
-      src: '/247 havc/heat-pump-repair/6085ddc1-72b5-4260-8550-5e08e749e7cc.jpg',
+      src: '/images/services/heat-pump-repair/heat-pump-repair-image-15.jpg',
       alt: '247 HVAC technicians servicing outdoor heat-pump and condenser equipment',
       title: 'Emergency Condenser Motor Repair',
       category: 'Emergency Repair',
       location: 'Brooklyn, NY',
     },
     {
-      src: '/247 havc/heat-pump-repair/76ecb7ff-c205-4870-89c2-1a635b45a88c.jpg',
+      src: '/images/services/heat-pump-repair/heat-pump-repair-image-17.jpg',
       alt: 'Multi-zone ductless mini split heat pump indoor unit mounted neatly on wall',
       title: 'Multi-Zone Ductless Mini-Split System',
       category: 'Ductless Heat Pumps',
       location: 'Baldwin, NY',
     },
     {
-      src: '/247 havc/heating-and-controls/9c5c6fb1-1cf9-428f-b13b-40cdb76bc5fe.jpg',
+      src: '/images/services/heating-controls/heating-controls-image-7.jpg',
       alt: 'High-efficiency gas furnace and mechanical room piping installation in Manhattan',
       title: 'Modulating Gas Furnace Replacement',
       category: 'Furnace Services',
       location: 'Manhattan, NY',
     },
     {
-      src: '/247 havc/ac-installation/985ad274-26be-4bb1-82d3-8973d451568c.jpg',
+      src: '/images/services/air-conditioning-installation/air-conditioning-installation-image-3.jpg',
       alt: 'Outdoor central air conditioner condenser unit installed in Garden City, NY',
       title: 'Central Air Conditioner Dual Condenser Unit',
       category: 'Central Air Conditioning',
       location: 'Garden City, NY',
     },
     {
-      src: '/247 havc/boiler-water-heater/caeec357-8b06-4b52-bc29-4e69484c3882.jpg',
+      src: '/images/services/boilers-water-heaters/boilers-water-heaters-image-6.jpg',
       alt: 'Boiler and water-heating equipment with copper piping in a Rockville Centre mechanical room',
       title: 'Rapid-Recovery Commercial & Home Water Heater',
       category: 'Water Heating',
@@ -177,12 +177,13 @@ export default function ServiceAreasPage() {
         {/* Background Hero Image */}
         <div className="absolute right-0 top-0 bottom-0 w-full lg:w-2/3 h-full z-0 opacity-60 sm:opacity-75 lg:opacity-85 overflow-hidden pointer-events-none">
           <Image
-            src="/247 havc/heat-pump-repair/23788f14-5d4f-4c4f-852b-2023d1705c81.jpg"
+            src="/images/services/heat-pump-repair/heat-pump-repair-image-11.jpg"
             alt=""
             fill
             priority
+            fetchPriority="high"
             className="object-cover object-center lg:object-right"
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw"
+            sizes="100vw"
           />
           {/* Soft edge blend into brand navy background */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#0055E7] via-[#0055E7]/60 sm:via-[#0055E7]/40 to-transparent" />
