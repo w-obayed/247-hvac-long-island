@@ -208,6 +208,14 @@ export default function Footer({ onSelectService, onOpenArea }: FooterProps) {
                 </li>
               ))}
             </ul>
+            <div className="mt-4 pt-3 border-t border-navy-light/60 font-heading">
+              <Link
+                href="/learning-center"
+                className="text-xs font-bold text-electric hover:text-brightYellow hover:underline block uppercase tracking-wider transition-colors"
+              >
+                Learning Center &rarr;
+              </Link>
+            </div>
           </div>
 
           {/* Column 3 — Service Areas (3 Counties / Regions) */}

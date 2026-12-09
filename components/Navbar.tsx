@@ -45,6 +45,9 @@ export default function Navbar({
   const isGalleryActive =
     pathname === "/gallery" || pathname.startsWith("/gallery/");
 
+  const isLearningCenterActive =
+    pathname === "/learning-center" || pathname.startsWith("/learning-center/");
+
   const isRouteActive = (href: string) =>
     pathname === href || pathname.startsWith(`${href}/`);
 
@@ -105,7 +108,7 @@ export default function Navbar({
           {/* ========================================================= */}
           {/* 1. LARGE DESKTOP (Above 1280px / xl:): Single Horizontal Row */}
           {/* ========================================================= */}
-          <div className="hidden xl:flex items-center justify-between w-full text-[14px] 2xl:text-[16px] font-semibold tracking-wide">
+          <div className="hidden xl:flex items-center justify-between w-full text-[13px] 2xl:text-[15px] font-semibold tracking-wide">
             {/* Left Nav items */}
             <div className="flex items-center space-x-0.5 2xl:space-x-1.5 whitespace-nowrap">
               {/* Home */}
@@ -483,6 +486,19 @@ export default function Navbar({
                   </div>
                 );
               })()}
+
+              {/* Learning Center */}
+              <Link
+                href="/learning-center"
+                className={`px-1.5 2xl:px-2.5 py-2 rounded-md hover:text-electric transition-colors relative group whitespace-nowrap ${
+                  isLearningCenterActive ? "text-white font-bold" : "text-slate-100"
+                }`}
+              >
+                <span>Learning Center</span>
+                {isLearningCenterActive && (
+                  <span className="absolute bottom-1 left-2 right-2 h-0.5 bg-electric rounded-full" />
+                )}
+              </Link>
 
               {/* More (Dropdown with Arrow Icon ONLY) */}
               <div className="relative group">
@@ -983,6 +999,19 @@ export default function Navbar({
               </div>
             )}
           </div>
+
+          {/* Learning Center (Mobile & Tablet) */}
+          <Link
+            href="/learning-center"
+            onClick={() => setMobileMenuOpen(false)}
+            className={`block px-3 py-2.5 rounded-lg text-[18px] font-bold transition-colors ${
+              isLearningCenterActive
+                ? "text-electric bg-navy-light/60 font-black"
+                : "text-slate-200 hover:text-electric hover:bg-navy-light"
+            }`}
+          >
+            Learning Center
+          </Link>
 
           {/* More Submenu */}
           <div>

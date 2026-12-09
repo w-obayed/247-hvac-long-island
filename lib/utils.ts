@@ -15,3 +15,11 @@ export const BUSINESS_EMAIL = 'info@247hvaclongisland.com';
 export const BUSINESS_NAME = '247 HVAC of Long Island';
 export const BUSINESS_TAGLINE = 'Heating • Cooling • Air Conditioners';
 export const BUSINESS_LOCATION = 'Long Island, New York';
+
+/**
+ * Dynamically resolve the site base URL from NEXT_PUBLIC_SITE_URL with a local fallback.
+ */
+export function getSiteUrl(): string {
+  const raw = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  return raw.replace(/\/+$/, '');
+}

@@ -4,8 +4,10 @@ import type { MetadataRoute } from 'next';
 import redirectsData from '@/data/generated/redirects.json';
 import { getAllLocations, getAllServices } from '@/lib/routing';
 import { getAllManufacturers } from '@/lib/manufacturers';
+import { getAllArticles } from '@/data/learning-center';
+import { getSiteUrl } from '@/lib/utils';
 
-const SITE_URL = 'https://www.247hvaclongisland.com';
+const SITE_URL = getSiteUrl();
 
 function getFileMtime(relativePath: string, fallback: Date): Date {
   try {
@@ -42,6 +44,7 @@ const ROUTE_PRIORITY_OVERRIDES: Record<
 > = {
   '': { priority: 1.0, changeFrequency: 'weekly' },
   '/service-areas': { priority: 0.9, changeFrequency: 'weekly' },
+  '/learning-center': { priority: 0.9, changeFrequency: 'weekly' },
   '/manufacturers': { priority: 0.85, changeFrequency: 'weekly' },
   '/24-7-emergency-hvac-services': { priority: 0.85, changeFrequency: 'weekly' },
   '/business-listings': { priority: 0.6, changeFrequency: 'monthly' },
@@ -107,6 +110,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 3. 14 published manufacturer pages (0.8)
   for (const mfg of getAllManufacturers()) {
     addEntry(mfg.canonicalPath, 'weekly', 0.8, manufacturersMtime);
+  }
+
+  // 3b. Learning Center articles (0.8)
+  for (const article of getAllArticles()) {
+    addEntry(
+      `/learning-center/${article.slug}`,
+      'monthly',
+      0.8,
+      new Date(article.updatedAt || article.publishedAt)
+    );
   }
 
   // 4. Location routes (3 regions, 19 municipality hubs, 605 individual location pages)

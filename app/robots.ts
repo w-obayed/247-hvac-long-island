@@ -1,8 +1,9 @@
 import type { MetadataRoute } from 'next';
-
-const SITE_URL = 'https://www.247hvaclongisland.com';
+import { getSiteUrl } from '@/lib/utils';
 
 export default function robots(): MetadataRoute.Robots {
+  const siteUrl = getSiteUrl();
+
   return {
     rules: [
       {
@@ -11,7 +12,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/'],
       },
     ],
-    sitemap: `${SITE_URL}/sitemap.xml`,
-    host: SITE_URL,
+    sitemap: `${siteUrl}/sitemap.xml`,
+    host: siteUrl,
   };
 }

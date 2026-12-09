@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Inter, Roboto_Condensed } from 'next/font/google';
 import './globals.css';
+import { getSiteUrl } from '@/lib/utils';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -18,7 +19,7 @@ const robotoCondensed = Roboto_Condensed({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.247hvaclongisland.com'),
+  metadataBase: new URL(getSiteUrl()),
   title: '247 HVAC of Long Island | Heating • Cooling • Air Conditioners Repair',
   description:
     'Trusted HVAC repair, replacement, and installation in Long Island, NY. Serving Nassau County, Queens, Suffolk County, Brooklyn & Manhattan 24/7. Call (516) 717-7515 for emergency service & free quotes.',
